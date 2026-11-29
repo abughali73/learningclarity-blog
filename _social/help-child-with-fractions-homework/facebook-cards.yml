@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "\"That's not how my teacher does it.\""
+    points: ["You learned fractions a different way", "Homework turns into an evening argument"]
+    alt: "A boy pushing a worksheet away across the kitchen table while his mum holds a pencil, with the words: That's not how my teacher does it."
+  - art: scene-4
+    kicker: "How LearningClarity helps"
+    headline: "Same topic, two lessons: one for you, one for your child."
+    points: ["Each lesson pitched at the learner's age", "Simplify any paragraph that loses you", "An Illustration shows the idea as a picture"]
+    alt: "A mum and her son on the sofa with two laptops, comparing a drawing of a fraction, with the words: Same topic, two lessons: one for you, one for your child."
+  - art: hero
+    kicker: "What you get"
+    headline: "Shorter homework evenings, and a child who explains it to you."
+    points: ["Safe to be wrong in Knowledge Checks", "Progress reports by email", "Start with a free first week"]
+    alt: "A boy explaining fractions to his smiling mum at the dinner table with a folded paper strip, with the words: Shorter homework evenings, and a child who explains it to you."
