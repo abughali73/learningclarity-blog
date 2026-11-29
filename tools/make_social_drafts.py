@@ -1,26 +1,15 @@
 #!/usr/bin/env python3
-"""Build the social-media drafts for one post and check them (AGENT.md step 9b).
+"""Check the social drafts and build the LinkedIn article (AGENT.md, "Social media").
 
 Usage:
-  python3 tools/make_social_drafts.py 2026-11-05-my-slug.md
+  python3 tools/make_social_drafts.py facebook YYYY-MM-DD-<slug>.md
+      checks _social/<ref>/facebook.md and _social/<ref>/facebook-cards.yml for that blog post
+  python3 tools/make_social_drafts.py linkedin YYYY-MM-DD-<idea-id>
+      checks _social/linkedin/YYYY-MM-DD-<idea-id>/ (meta.yml, linkedin-page.md, linkedin-personal.md) and
+      writes linkedin-article.md (the linked blog post as a LinkedIn article, same structure) and README.md
 
-From the English post it writes, in _social/<ref>/ (Jekyll ignores folders that start with "_",
-so nothing here is published on the blog):
-  linkedin-article.md  the LinkedIn article, structured exactly like the blog post: lead (description),
-                       the same ## sections in the same order, every scene picture with its caption at the
-                       same place, the FAQ, the hashtags and a link back to the original post
-  README.md            the publishing checklist: title, cover picture, picture files, and the three posts
-
-The agent writes these files itself, in English, before running this script (AGENT.md step 8b):
-  meta.yml              linkedin_audience: young-professional | seasoned-professional | parent | none
-                        linkedin_idea: <id from _data/linkedin_library.yml> (empty when the audience is none)
-  facebook.md           the caption of the Facebook album post (every post)
-  facebook-cards.yml    the 1 to 3 Facebook picture cards (tools/make_facebook_cards.py draws them in GitHub Actions)
-  linkedin-page.md      the post for the LearningClarity LinkedIn page       (only when linkedin_audience is not none)
-  linkedin-personal.md  the post for Maher's personal LinkedIn profile        (only when linkedin_audience is not none)
-
-linkedin-article.md is only written when the post goes on LinkedIn. The script checks everything and exits with
-code 1 on any problem. Picture copies sized for LinkedIn and Facebook are made in GitHub Actions.
+Exits with code 1 on any problem. Jekyll ignores folders that start with "_", so nothing here is published on
+the blog. The Facebook cards are drawn by tools/make_facebook_cards.py in GitHub Actions.
 """
 import re
 import sys
@@ -30,12 +19,6 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://blog.learningclarity.ai"
-POSTS = {
-    "linkedin-page.md": ("LearningClarity LinkedIn page", 3000),
-    "linkedin-personal.md": ("Maher's personal LinkedIn profile", 3000),
-    "facebook.md": ("LearningClarity Facebook Page", 3000),
-}
-LINKEDIN_FILES = ("linkedin-page.md", "linkedin-personal.md")
 AUDIENCES = ("young-professional", "seasoned-professional", "parent")
 CARD_LIMITS = {"kicker": 30, "headline": 70}
 POINT_LIMIT, MAX_POINTS = 45, 3
@@ -94,55 +77,22 @@ def article(fm, body, url):
     return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip() + "\n"
 
 
-def readme(fm, url, folder, linkedin, cards):
-    hero = fm["hero_image"]["src"]
-    ref = fm["ref"]
-    lines = [
-        f"# Social drafts: {fm['title']}", "",
-        f"Blog post: {url}", "",
-        "The LinkedIn page post and the Facebook album are posted automatically through Buffer (AGENT.md step 9b).", "",
-    ]
-    if not linkedin:
-        lines += ["This post is not for LinkedIn (its audience is not professionals or parents), so there is no "
-                  "LinkedIn article or LinkedIn post.", ""]
-    else:
-        lines += _linkedin_readme(fm, hero, folder)
-    lines += ["## Facebook album", "",
-              (folder / "facebook.md").read_text(encoding="utf-8").strip(), "", "Cards (1080 x 1350):", ""]
-    for i, c in enumerate(cards, 1):
-        lines.append(f"- Card {i}: [{ref}-fb-{i}.jpg]({SITE}/assets/img/posts/{ref}-fb-{i}.jpg): {c.get('headline')}")
-    lines += ["", "Pictures appear a few minutes after the image workflow has run.", ""]
-    return "\n".join(lines)
+def post_url(name):
+    m = re.match(r"(\d{4})-(\d{2})-\d{2}-(.+?)(\.md)?$", name)
+    return f"{SITE}/en/{m.group(1)}/{m.group(2)}/{m.group(3)}/"
 
 
-def _linkedin_readme(fm, hero, folder):
-    lines = [
-        "## 1. LinkedIn article (LearningClarity page and personal profile)", "",
-        "LinkedIn does not allow articles to be published automatically, so publish it by hand: "
-        "Write article (from the page's admin view for the LearningClarity page, or from your profile), then:", "",
-        f"1. **Cover picture** (1920 x 1080, 16:9 JPEG, as LinkedIn recommends): [{Path(jpg(hero, '-linkedin')).name}]({jpg(hero, '-linkedin')})",
-        f"2. **Title**: {fm['title']}",
-        "3. **Body**: open [linkedin-article.md](linkedin-article.md), copy the rendered text and paste it under the title. "
-        "Where a picture appears, upload the JPEG listed below at that place and paste its caption.",
-        "4. Publish once on the LearningClarity page and once on your profile (or publish on one and share it from the other).", "",
-        "Pictures, in order:", "",
-    ]
-    for i, s in enumerate(fm.get("scenes") or [], 1):
-        lines.append(f"- Scene {i}: [{Path(jpg(s['src'])).name}]({jpg(s['src'])}): *{s['caption']}*")
-    lines += ["", "## 2. LinkedIn posts", "",
-              f"Feed picture (1200 x 627, 1.91:1 JPEG): [{Path(jpg(hero, '-feed')).name}]({jpg(hero, '-feed')})", ""]
-    for name in LINKEDIN_FILES:
-        lines += [f"### {POSTS[name][0]}", "", (folder / name).read_text(encoding="utf-8").strip(), ""]
-    lines.append("The page post goes out automatically; post the personal one by hand.")
-    lines.append("")
-    return lines
+def fictional_names(fm):
+    """Names in the post's ad.footnote ("Bruno, Kasia and Hester are fictional."): a social text that uses one
+    of them must say the people are fictional."""
+    foot = (fm.get("ad") or {}).get("footnote") or ""
+    return [w for w in re.findall(r"\b[A-Z][a-z]+\b", foot.split(" are ")[0]) if w not in ("The", "And")]
 
 
-def check_text(folder, name, url):
-    where, limit = POSTS[name]
-    path = folder / name
+def check_text(path, url, fm, limit=3000):
+    name = path.name
     if not path.exists():
-        return [f"{name} is missing (the post for the {where})"]
+        return [f"{name} is missing"]
     problems = []
     text = path.read_text(encoding="utf-8").strip()
     if not 300 <= len(text) <= limit:
@@ -153,47 +103,17 @@ def check_text(folder, name, url):
         problems.append(f"{name}: use 3 to 6 hashtags")
     if re.search(r"(?i)\bAI study app\b", text):
         problems.append(f'{name}: say "study platform", not "AI study app"')
-    if "fictional" not in text.lower():
-        problems.append(f"{name}: say that the people in the story are fictional")
+    if re.search(r"^#+ ", text, re.M):
+        problems.append(f"{name}: no Markdown headings; plain text only")
+    names = [n for n in fictional_names(fm) if re.search(rf"\b{n}\b", text)]
+    if names and "fictional" not in text.lower():
+        problems.append(f"{name}: it mentions {', '.join(names)}; say that the people in the story are fictional")
     return problems
 
 
-def check_meta(folder):
-    """meta.yml decides whether the post goes on LinkedIn (AGENT.md step 8b)."""
-    path = folder / "meta.yml"
+def check_cards(path, fm):
     if not path.exists():
-        return None, None, ["meta.yml is missing (linkedin_audience and linkedin_idea)"]
-    meta = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
-    audience, idea = meta.get("linkedin_audience"), meta.get("linkedin_idea")
-    problems = []
-    if audience not in AUDIENCES + ("none",):
-        return None, None, [f"meta.yml: linkedin_audience must be one of {', '.join(AUDIENCES)} or none"]
-    if audience == "none":
-        if idea:
-            problems.append("meta.yml: leave linkedin_idea empty when linkedin_audience is none")
-        for name in LINKEDIN_FILES:
-            if (folder / name).exists():
-                problems.append(f"{name}: delete it; this post is not for LinkedIn (linkedin_audience: none)")
-        return False, meta, problems
-    lib = yaml.safe_load((ROOT / "_data" / "linkedin_library.yml").read_text(encoding="utf-8")) or {}
-    ideas = {i.get("id"): i for i in lib.get("ideas") or []}
-    if idea not in ideas:
-        problems.append(f"meta.yml: linkedin_idea {idea!r} is not an idea in _data/linkedin_library.yml")
-    elif ideas[idea].get("audience") != audience:
-        problems.append(f"meta.yml: idea {idea!r} is for {ideas[idea].get('audience')}, not {audience}")
-    else:
-        for other in (ROOT / "_social").glob("*/meta.yml"):
-            if other.parent != folder:
-                o = yaml.safe_load(other.read_text(encoding="utf-8")) or {}
-                if o.get("linkedin_idea") == idea:
-                    problems.append(f"meta.yml: idea {idea!r} was already used by _social/{other.parent.name}/")
-    return True, meta, problems
-
-
-def check_cards(folder, fm):
-    path = folder / "facebook-cards.yml"
-    if not path.exists():
-        return [], ["facebook-cards.yml is missing (the Facebook picture cards)"]
+        return ["facebook-cards.yml is missing (the Facebook picture cards)"]
     cards = (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("cards") or []
     problems = []
     if not 1 <= len(cards) <= 3:
@@ -204,9 +124,9 @@ def check_cards(folder, fm):
         m = re.fullmatch(r"scene-(\d+)", art)
         if art != "hero" and not (m and 1 <= int(m.group(1)) <= n_scenes):
             problems.append(f"card {i}: art must be hero or scene-1 to scene-{n_scenes}")
+        if not c.get("headline"):
+            problems.append(f"card {i}: headline is missing")
         for key, limit in CARD_LIMITS.items():
-            if key == "headline" and not c.get(key):
-                problems.append(f"card {i}: headline is missing")
             if len(str(c.get(key) or "")) > limit:
                 problems.append(f"card {i}: {key} is {len(str(c.get(key)))} characters ({limit} max)")
         points = c.get("points") or []
@@ -217,39 +137,75 @@ def check_cards(folder, fm):
         text = " ".join(str(x) for x in [c.get("kicker"), c.get("headline")] + list(points))
         if re.search(r"(?i)\bAI study app\b", text):
             problems.append(f'card {i}: say "study platform", not "AI study app"')
-    return cards, problems
+    return problems
 
 
-def main(name):
+def facebook(name):
     path = ROOT / "_posts" / "en" / name
     if not path.exists():
-        sys.exit(f"{path.relative_to(ROOT)} not found")
-    fm, body = load(path)
-    m = re.match(r"(\d{4})-(\d{2})-\d{2}-(.+)\.md$", name)
-    url = f"{SITE}/en/{m.group(1)}/{m.group(2)}/{m.group(3)}/"
+        return [f"{path.relative_to(ROOT)} not found"], None
+    fm, _ = load(path)
     folder = ROOT / "_social" / fm["ref"]
-    folder.mkdir(parents=True, exist_ok=True)
-    linkedin, _meta, problems = check_meta(folder)
-    problems += check_text(folder, "facebook.md", url)
-    cards, card_problems = check_cards(folder, fm)
-    problems += card_problems
-    article_path = folder / "linkedin-article.md"
-    if linkedin:
-        for f in LINKEDIN_FILES:
-            problems += check_text(folder, f, url)
-        article_path.write_text(article(fm, body, url), encoding="utf-8")
-    elif article_path.exists():
-        article_path.unlink()
+    problems = check_text(folder / "facebook.md", post_url(name), fm)
+    problems += check_cards(folder / "facebook-cards.yml", fm)
+    return problems, f"Facebook drafts for {name} are in _social/{fm['ref']}/"
+
+
+def linkedin(folder_name):
+    folder = ROOT / "_social" / "linkedin" / folder_name
+    m = re.fullmatch(r"(\d{4}-\d{2}-\d{2})-(.+)", folder_name)
+    if not m or not folder.is_dir():
+        return [f"_social/linkedin/{folder_name}/ not found (name it YYYY-MM-DD-<idea-id>)"], None
+    idea_id = m.group(2)
+    lib = yaml.safe_load((ROOT / "_data" / "linkedin_library.yml").read_text(encoding="utf-8")) or {}
+    ideas = {i.get("id"): i for i in lib.get("ideas") or []}
+    problems = []
+    if idea_id not in ideas:
+        return [f"{idea_id!r} is not an idea in _data/linkedin_library.yml"], None
+    if ideas[idea_id].get("audience") not in AUDIENCES:
+        problems.append(f"idea {idea_id!r}: audience must be one of {', '.join(AUDIENCES)}")
+    for other in (ROOT / "_social" / "linkedin").iterdir():
+        if other.is_dir() and other.name != folder_name and other.name[11:] == idea_id:
+            problems.append(f"idea {idea_id!r} was already posted in _social/linkedin/{other.name}/")
+    meta_path = folder / "meta.yml"
+    meta = yaml.safe_load(meta_path.read_text(encoding="utf-8")) if meta_path.exists() else {}
+    blog_ref = (meta or {}).get("blog_ref") or ideas[idea_id].get("blog_ref")
+    if not blog_ref:
+        return problems + ["meta.yml: set blog_ref to the blog post this LinkedIn post links to (YYYY-MM-DD-<slug>)"], None
+    post = ROOT / "_posts" / "en" / f"{blog_ref}.md"
+    if not post.exists():
+        return problems + [f"meta.yml: blog_ref {blog_ref!r} is not a post in _posts/en/"], None
+    fm, body = load(post)
+    url = post_url(blog_ref)
+    for f in ("linkedin-page.md", "linkedin-personal.md"):
+        problems += check_text(folder / f, url, fm)
+    if problems:
+        return problems, None
+    (folder / "linkedin-article.md").write_text(article(fm, body, url), encoding="utf-8")
+    hero = fm["hero_image"]["src"]
+    lines = [f"# LinkedIn: {ideas[idea_id]['angle']}", "",
+             f"Audience: {ideas[idea_id]['audience']} · Idea: {idea_id} · Blog post: {url}", "",
+             "## 1. LearningClarity page (posted automatically through Buffer)", "",
+             (folder / "linkedin-page.md").read_text(encoding="utf-8").strip(), "",
+             f"Picture: {jpg(hero, '-feed')}", "",
+             "## 2. Your personal profile (post by hand)", "",
+             (folder / "linkedin-personal.md").read_text(encoding="utf-8").strip(), "",
+             "## 3. Optional LinkedIn article (publish by hand; LinkedIn does not allow articles to be automated)", "",
+             f"Title: {fm['title']} · Cover: {jpg(hero, '-linkedin')} · Body: [linkedin-article.md](linkedin-article.md)", ""]
+    (folder / "README.md").write_text("\n".join(lines), encoding="utf-8")
+    return [], f"LinkedIn drafts are in _social/linkedin/{folder_name}/"
+
+
+def main(argv):
+    if len(argv) != 3 or argv[1] not in ("facebook", "linkedin"):
+        sys.exit(__doc__)
+    problems, ok = (facebook(Path(argv[2]).name) if argv[1] == "facebook" else linkedin(argv[2].strip("/").split("/")[-1]))
     if problems:
         print("Problems:\n- " + "\n- ".join(problems))
         return 1
-    (folder / "README.md").write_text(readme(fm, url, folder, linkedin, cards), encoding="utf-8")
-    where = "LinkedIn and Facebook" if linkedin else "Facebook only"
-    print(f"OK: social drafts for {name} are in _social/{fm['ref']}/ ({where})")
+    print(f"OK: {ok}")
     return 0
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        sys.exit(__doc__)
-    sys.exit(main(Path(sys.argv[1]).name))
+    sys.exit(main(sys.argv))
