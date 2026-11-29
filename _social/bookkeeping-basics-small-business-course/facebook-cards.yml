@@ -1,0 +1,16 @@
+cards:
+  - art: hero
+    kicker: "The situation"
+    headline: "Great at your craft. Lost in your own numbers?"
+    points: ["Receipts piling up", "Questions that feel too basic to ask"]
+    alt: "A baker at his counter at dawn beside a biscuit tin, with the words: Great at your craft. Lost in your own numbers?"
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Describe what you need. Get a course in the right order."
+    points: ["Related topics, with a suggested order", "Lessons read aloud while you work", "A short quiz shows what stuck"]
+    alt: "A baker listening to a lesson while cleaning a mixer, with the words: Describe what you need. Get a course in the right order."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "20 minutes a day. Better questions for your accountant."
+    points: ["You understand why each receipt matters", "Start with a free first week"]
+    alt: "A baker handing three folders to his accountant, with the words: 20 minutes a day. Better questions for your accountant."
