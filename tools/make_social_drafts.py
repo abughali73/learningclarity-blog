@@ -3,7 +3,8 @@
 
 Usage:
   python3 tools/make_social_drafts.py facebook YYYY-MM-DD-<slug>.md
-      checks _social/<ref>/facebook.md and _social/<ref>/facebook-cards.yml for that blog post
+      checks the English album (_social/<ref>/facebook.md, facebook-cards.yml) and the Arabic album
+      (facebook-ar.md, facebook-cards-ar.yml) for that blog post
   python3 tools/make_social_drafts.py linkedin YYYY-MM-DD-<idea-id>
       checks _social/linkedin/YYYY-MM-DD-<idea-id>/ (meta.yml, linkedin-page.md, linkedin-personal.md) and
       writes linkedin-article.md (the linked blog post as a LinkedIn article, same structure) and README.md
@@ -77,9 +78,9 @@ def article(fm, body, url):
     return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip() + "\n"
 
 
-def post_url(name):
+def post_url(name, lang="en"):
     m = re.match(r"(\d{4})-(\d{2})-\d{2}-(.+?)(\.md)?$", name)
-    return f"{SITE}/en/{m.group(1)}/{m.group(2)}/{m.group(3)}/"
+    return f"{SITE}/{lang}/{m.group(1)}/{m.group(2)}/{m.group(3)}/"
 
 
 def fictional_names(fm):
@@ -89,7 +90,7 @@ def fictional_names(fm):
     return [w for w in re.findall(r"\b[A-Z][a-z]+\b", foot.split(" are ")[0]) if w not in ("The", "And")]
 
 
-def check_text(path, url, fm, limit=3000):
+def check_text(path, url, fm, limit=3000, lang="en"):
     name = path.name
     if not path.exists():
         return [f"{name} is missing"]
@@ -105,19 +106,25 @@ def check_text(path, url, fm, limit=3000):
         problems.append(f'{name}: say "study platform", not "AI study app"')
     if re.search(r"^#+ ", text, re.M):
         problems.append(f"{name}: no Markdown headings; plain text only")
+    if lang == "ar":
+        if not re.search(r"[\u0600-\u06FF]", text):
+            problems.append(f"{name}: write it in Arabic")
+        if fm.get("story") and "خيال" not in text:
+            problems.append(f"{name}: say that the people in the story are fictional (خيالي)")
+        return problems
     names = [n for n in fictional_names(fm) if re.search(rf"\b{n}\b", text)]
     if names and "fictional" not in text.lower():
         problems.append(f"{name}: it mentions {', '.join(names)}; say that the people in the story are fictional")
     return problems
 
 
-def check_cards(path, fm):
+def check_cards(path, fm, lang="en"):
     if not path.exists():
-        return ["facebook-cards.yml is missing (the Facebook picture cards)"]
+        return [f"{path.name} is missing (the Facebook picture cards)"]
     cards = (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("cards") or []
     problems = []
     if not 1 <= len(cards) <= 3:
-        problems.append(f"facebook-cards.yml: {len(cards)} cards (1 to 3; 3 is the default album)")
+        problems.append(f"{path.name}: {len(cards)} cards (1 to 3; 3 is the default album)")
     n_scenes = len(fm.get("scenes") or [])
     for i, c in enumerate(cards, 1):
         art = str(c.get("art") or "hero")
@@ -134,6 +141,8 @@ def check_cards(path, fm):
             problems.append(f"card {i}: up to {MAX_POINTS} points of {POINT_LIMIT} characters or fewer")
         if not c.get("alt"):
             problems.append(f"card {i}: alt (the picture description) is missing")
+        if lang == "ar" and not re.search(r"[\u0600-\u06FF]", str(c.get("headline") or "")):
+            problems.append(f"{path.name} card {i}: write the headline in Arabic")
         text = " ".join(str(x) for x in [c.get("kicker"), c.get("headline")] + list(points))
         if re.search(r"(?i)\bAI study app\b", text):
             problems.append(f'card {i}: say "study platform", not "AI study app"')
@@ -148,7 +157,16 @@ def facebook(name):
     folder = ROOT / "_social" / fm["ref"]
     problems = check_text(folder / "facebook.md", post_url(name), fm)
     problems += check_cards(folder / "facebook-cards.yml", fm)
-    return problems, f"Facebook drafts for {name} are in _social/{fm['ref']}/"
+    if not (ROOT / "_posts" / "ar" / name).exists():
+        problems.append(f"_posts/ar/{name} not found (the Arabic album links to the Arabic post)")
+    problems += check_text(folder / "facebook-ar.md", post_url(name, "ar"), fm, lang="ar")
+    problems += check_cards(folder / "facebook-cards-ar.yml", fm, lang="ar")
+    if (folder / "facebook-cards.yml").exists() and (folder / "facebook-cards-ar.yml").exists():
+        n_en = len((yaml.safe_load((folder / "facebook-cards.yml").read_text(encoding="utf-8")) or {}).get("cards") or [])
+        n_ar = len((yaml.safe_load((folder / "facebook-cards-ar.yml").read_text(encoding="utf-8")) or {}).get("cards") or [])
+        if n_en != n_ar:
+            problems.append(f"the English album has {n_en} cards and the Arabic one {n_ar}; use the same cards")
+    return problems, f"Facebook drafts (English and Arabic) for {name} are in _social/{fm['ref']}/"
 
 
 def linkedin(folder_name):

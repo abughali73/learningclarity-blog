@@ -37,12 +37,17 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pyyaml "pillow>=11.3"
-      - name: Fetch the brand fonts for the Facebook cards (Poppins)
+      - name: Fetch the fonts for the Facebook cards (Poppins, Tajawal for Arabic) and the Arabic text shaper
         run: |
+          sudo apt-get install -y -qq libfribidi0 >/dev/null || true
           mkdir -p "$RUNNER_TEMP/fonts"
           for f in Poppins-Bold Poppins-SemiBold Poppins-Medium; do
             curl -sSfL -o "$RUNNER_TEMP/fonts/$f.ttf" "https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/$f.ttf" || true
           done
+          for f in Tajawal-ExtraBold Tajawal-Bold Tajawal-Medium; do
+            curl -sSfL -o "$RUNNER_TEMP/fonts/$f.ttf" "https://raw.githubusercontent.com/google/fonts/main/ofl/tajawal/$f.ttf" || true
+          done
+          python -c "from PIL import features; print('raqm:', features.check('raqm'))"
       - name: Generate images in batches, saving each batch as it is done
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
