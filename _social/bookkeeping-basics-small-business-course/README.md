@@ -2,6 +2,8 @@
 
 Blog post: https://blog.learningclarity.ai/en/2026/11/bookkeeping-basics-small-business-course/
 
+The LinkedIn page post and the Facebook album are posted automatically through Buffer (AGENT.md step 9b).
+
 ## 1. LinkedIn article (LearningClarity page and personal profile)
 
 LinkedIn does not allow articles to be published automatically, so publish it by hand: Write article (from the page's admin view for the LearningClarity page, or from your profile), then:
@@ -19,9 +21,9 @@ Pictures, in order:
 - Scene 4: [bookkeeping-basics-small-business-course-scene-4.jpg](https://blog.learningclarity.ai/assets/img/posts/bookkeeping-basics-small-business-course-scene-4.jpg): *Weeks three and four: the tin gets lighter.*
 - Scene 5: [bookkeeping-basics-small-business-course-scene-5.jpg](https://blog.learningclarity.ai/assets/img/posts/bookkeeping-basics-small-business-course-scene-5.jpg): *Meeting day: a better kind of question.*
 
-## 2. Posts
+## 2. LinkedIn posts
 
-Feed picture for all three posts (1200 x 627, 1.91:1 JPEG): [bookkeeping-basics-small-business-course-cinematic-feed.jpg](https://blog.learningclarity.ai/assets/img/posts/bookkeeping-basics-small-business-course-cinematic-feed.jpg)
+Feed picture (1200 x 627, 1.91:1 JPEG): [bookkeeping-basics-small-business-course-cinematic-feed.jpg](https://blog.learningclarity.ai/assets/img/posts/bookkeeping-basics-small-business-course-cinematic-feed.jpg)
 
 ### LearningClarity LinkedIn page
 
@@ -65,7 +67,9 @@ The full story: https://blog.learningclarity.ai/en/2026/11/bookkeeping-basics-sm
 
 #SmallBusiness #LifelongLearning #EdTech #AIinEducation #LearningClarity
 
-### LearningClarity Facebook Page
+The page post goes out automatically; post the personal one by hand.
+
+## Facebook album
 
 5:40 AM. Rye bread cooling on the rack. And an email from the accountant: "Could you bring your receipts sorted this time?" ðŸ˜¬
 
@@ -80,5 +84,11 @@ Bruno and his bakery are fictional, but that biscuit tin might look familiar. ðŸ
 Read his month here: https://blog.learningclarity.ai/en/2026/11/bookkeeping-basics-small-business-course/
 
 #LearningClarity #SmallBusiness #Bookkeeping #Bakery
+
+Cards (1080 x 1350):
+
+- Card 1: [bookkeeping-basics-small-business-course-fb-1.jpg](https://blog.learningclarity.ai/assets/img/posts/bookkeeping-basics-small-business-course-fb-1.jpg): Great at your craft. Lost in your own numbers?
+- Card 2: [bookkeeping-basics-small-business-course-fb-2.jpg](https://blog.learningclarity.ai/assets/img/posts/bookkeeping-basics-small-business-course-fb-2.jpg): Describe what you need. Get a course in the right order.
+- Card 3: [bookkeeping-basics-small-business-course-fb-3.jpg](https://blog.learningclarity.ai/assets/img/posts/bookkeeping-basics-small-business-course-fb-3.jpg): 20 minutes a day. Better questions for your accountant.
 
 Pictures appear a few minutes after the image workflow has run.

@@ -3,7 +3,7 @@ name: Generate post images
 on:
   push:
     branches: [main]
-    paths: ["_posts/**", "_social/**", "tools/generate_images.py"]
+    paths: ["_posts/**", "_social/**", "tools/generate_images.py", "tools/make_facebook_cards.py"]
   workflow_dispatch:
     inputs:
       limit:
@@ -37,6 +37,12 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install pyyaml "pillow>=11.3"
+      - name: Fetch the brand fonts for the Facebook cards (Poppins)
+        run: |
+          mkdir -p "$RUNNER_TEMP/fonts"
+          for f in Poppins-Bold Poppins-SemiBold Poppins-Medium; do
+            curl -sSfL -o "$RUNNER_TEMP/fonts/$f.ttf" "https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/$f.ttf" || true
+          done
       - name: Generate images in batches, saving each batch as it is done
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -46,6 +52,7 @@ jobs:
           IMAGE_RESTYLE_LIMIT: ${{ inputs.limit || '40' }}
           IMAGE_ONLY: ${{ inputs.only }}
           GH_TOKEN: ${{ github.token }}
+          FONT_DIR: ${{ runner.temp }}/fonts
         run: |
           git config user.name "LearningClarity Image Bot"
           git config user.email "actions@users.noreply.github.com"
@@ -58,6 +65,8 @@ jobs:
             status=${PIPESTATUS[0]}
             set -e
             [ "$status" != 0 ] && failed=1
+            # Facebook picture cards (AGENT.md step 8b): drawn from the post pictures once they exist.
+            python tools/make_facebook_cards.py || failed=1
             git add assets/img/posts
             if ! git diff --cached --quiet; then
               git commit -q -m "images: generate and restyle post illustrations"
