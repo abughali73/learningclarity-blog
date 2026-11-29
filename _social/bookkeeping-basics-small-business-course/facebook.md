@@ -1,13 +1,14 @@
-5:40 AM. Rye bread cooling on the rack. And an email from the accountant: "Could you bring your receipts sorted this time?" 😬
+Brilliant at your craft, but your own numbers feel like fog? 🧾
 
-The receipts lived in a biscuit tin under the till. The biscuit tin was winning.
+Many small business owners know their product inside out and still dread the accountant's questions. The problem usually isn't effort. It's not knowing what to learn first.
 
-In our new story, Bruno the baker stops putting it off. He describes what he wants to learn in one sentence, LearningClarity builds him a course with a suggested order, and he gives it 20 minutes a day after the morning bake. Listen reads the lessons aloud while he cleans the mixer, and a Friday quiz (plus a few honest "I don't know" answers) shows him exactly what to revise.
+Here's how LearningClarity helps:
+• Describe what you need in one sentence, for example "bookkeeping basics for a small food business", and it builds a course of related topics with a suggested order to study them.
+• Lessons go page by page, and Listen reads them aloud while your hands are busy.
+• A short quiz shows what stuck, and "I don't know" is a perfectly good answer: it shows you exactly what to revise.
 
-Four weeks later he walks into the meeting with three folders and a much better question. 🥖📁
+Twenty minutes a day is enough to walk into your next meeting with better questions.
 
-Bruno and his bakery are fictional, but that biscuit tin might look familiar. 🙂
+Our blog story follows Bruno, a fictional baker, and the biscuit tin full of receipts he finally tamed: https://blog.learningclarity.ai/en/2026/11/bookkeeping-basics-small-business-course/
 
-Read his month here: https://blog.learningclarity.ai/en/2026/11/bookkeeping-basics-small-business-course/
-
-#LearningClarity #SmallBusiness #Bookkeeping #Bakery
+#LearningClarity #SmallBusiness #Bookkeeping #LifelongLearning
