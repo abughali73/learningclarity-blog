@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Exam in three weeks. Your lecturer's reader won't upload."
+    points: ["300 pages of his own chosen cases", "Summary books cover other courses"]
+    alt: "A student frowning at her laptop at night beside a thick printed course reader, with the words: Exam in three weeks. Your lecturer's reader won't upload."
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Photograph the printed pages. Study the lessons built from them."
+    points: ["Phone photos, scans, PDF, Word or slides", "Subtopics follow your reader's headings", "Explain Mode teaches it page by page"]
+    alt: "A student photographing a page of her printed reader with her phone by a sunny window, with the words: Photograph the printed pages. Study the lessons built from them."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "You find what you only recognise, and fix it before the exam."
+    points: ["\"I don't know\" in Quiz Mode, not a guess", "Revise works through weak subtopics", "A timed practice in Exam Mode"]
+    alt: "A student concentrating during a timed practice exam, pen at her lips, with the words: You find what you only recognise, and fix it before the exam."
