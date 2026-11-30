@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "No free evening to study. Just eleven minutes here and there."
+    points: ["A bus stop, a lunch break, a bit after dinner", "Each gap too short to find your place again"]
+    alt: "A woman in a safety vest typing on her phone at a bus stop at dawn, with the words: No free evening to study. Just eleven minutes here and there."
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "One account on web, iPhone and Android. Same place on every screen."
+    points: ["Library, progress and plan shared", "Lessons reopen where you stopped", "Talk to This on the phone, speak or type"]
+    alt: "A woman at a break-room computer at lunch with a sandwich beside the keyboard, with the words: One account on web, iPhone and Android. Same place on every screen."
+  - art: scene-4
+    kicker: "What you get"
+    headline: "Short gaps that add up, and a clear fix for what you missed."
+    points: ["\"I don't know\" in Quiz Mode, not a guess", "Revise turns misses into new questions", "Listen reads lessons aloud off-screen"]
+    alt: "A woman at her kitchen table at night with a laptop, a notebook and tea, smiling with relief, with the words: Short gaps that add up, and a clear fix for what you missed."

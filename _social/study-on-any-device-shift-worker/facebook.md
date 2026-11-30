@@ -1,11 +1,17 @@
-Eleven minutes at a bus stop. Twenty minutes at lunch. Half an hour after dinner. Can that really add up to learning something new?
+No free evening to study? Most people who are learning something new for work don't have one. They have eleven minutes at a bus stop and twenty at lunch. 🚌
 
-Ewa thinks so. She's a warehouse team lead with four weeks to learn planning before she runs her team's weekly meeting. In our new story she keeps a diary of one Tuesday: chatting with Talk to This on her phone on the bus, picking up her lesson exactly where she stopped on the break-room computer, a quiz that doesn't go well, and Revise at the kitchen table to fix it.
+The problem with short gaps is not the time. It's losing your place every time you switch screens, so each gap starts with scrolling back.
 
-Same account on the web, iPhone and Android, so nothing gets lost between screens.
+Here's how LearningClarity makes short gaps count:
+• One account on the web, iPhone and Android. Your library, progress and plan are shared across devices.
+• Unfinished lessons in Explain Mode reopen at the page where you stopped (the new lesson experience is in the web app for now).
+• Talk to This, the live voice tutor, works on the phone too: speak or type, and the tutor replies aloud.
+• In Quiz Mode, an honest "I don't know" gives a truer picture than a guess.
+• Revise then works through what you missed with new questions and instant feedback (in the web app for now).
+• Listen reads the explanation aloud while you do something else.
 
-Ewa is fictional, but the tools in her day are real.
+Every new account starts with a free first week.
 
-Read her day here: https://blog.learningclarity.ai/en/2026/11/study-on-any-device-shift-worker/
+Our blog story follows Ewa, a fictional warehouse team lead, through one day of learning planning in short gaps: https://blog.learningclarity.ai/en/2026/11/study-on-any-device-shift-worker/
 
-#LearningClarity #StudyTips #MobileLearning #LifelongLearning
+#LearningClarity #Microlearning #MobileLearning #Upskilling #LifelongLearning
