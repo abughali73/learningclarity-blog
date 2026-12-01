@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Back to work after years away, and the job advert reads like code?"
+    points: ["Seven skills listed, three names you know", "Twelve tutorial tabs and no order"]
+    alt: "A woman alone at her kitchen table in the evening holding a job advert, a cold coffee beside her, with the words: Back to work after years away, and the job advert reads like code?"
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Type your goal in one sentence. Get a plan of courses in order."
+    points: ["AI Learning Plan: courses, topics, subtopics", "Lessons written for the level you choose", "Progress tracked up to the whole plan"]
+    alt: "A woman typing at her laptop at the kitchen table in the morning, a notebook list beside her, with the words: Type your goal in one sentence. Get a plan of courses in order."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "One course at a time, and a clear fix when an exam pushes back."
+    points: ["Exam Mode on a whole course", "Strengths and areas to revisit", "Revise all: new questions on what you missed"]
+    alt: "A woman at the same kitchen table weeks later, relaxed in the morning sun, reading the job advert, with the words: One course at a time, and a clear fix when an exam pushes back."
