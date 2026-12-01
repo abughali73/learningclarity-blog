@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Zoom to 300% and the Next button disappears?"
+    points: ["Tiny icons and pale grey text", "A headache before the learning starts"]
+    alt: "A woman leaning close to her laptop late at night, rubbing her tired eyes, with the words: Zoom to 300% and the Next button disappears?"
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Move around by keyboard. Let Listen read the lesson aloud."
+    points: ["Keyboard navigation, labelled elements", "Strong contrast, one page at a time", "Listen reads explanations aloud"]
+    alt: "A woman on a sofa at dusk with headphones on and her eyes closed, listening, with the words: Move around by keyboard. Let Listen read the lesson aloud."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "Your energy goes on learning, not on fighting the page."
+    points: ["\"I don't know\" instead of guessing", "Revise marks the pages you missed", "A free first week to try it"]
+    alt: "The same woman at her desk at night, relaxed, hands on the keyboard and headphones around her neck, with the words: Your energy goes on learning, not on fighting the page."
