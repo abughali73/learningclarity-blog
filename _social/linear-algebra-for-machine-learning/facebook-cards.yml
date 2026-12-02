@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "You can run the model. Can you explain the maths under it?"
+    points: ["Matrices that feel like another language", "An exam getting closer every week"]
+    alt: "A student in a lecture hall frowning at a projected grid of arrows, with the words: You can run the model. Can you explain the maths under it?"
+  - art: scene-4
+    kicker: "How LearningClarity helps"
+    headline: "Thirty minutes a day, and a nudge when you're about to skip."
+    points: ["Describe the topic, get the subtopics", "Explain Mode teaches page by page", "Optional streak reminders"]
+    alt: "A student at his desk in the evening glancing at his phone, one hand still on the keyboard, with the words: Thirty minutes a day, and a nudge when you're about to skip."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "A habit you keep, and maths that finally makes sense."
+    points: ["Current and longest streak tracked", "Achievements like 7-Day Streak", "A free first week to try it"]
+    alt: "The same student jumping up from his chair with both arms raised in a sunlit room, with the words: A habit you keep, and maths that finally makes sense."
