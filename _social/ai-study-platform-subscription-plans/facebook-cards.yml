@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "You study a little every day. Your bill should be just as simple."
+    points: ["No more watching a balance run down", "Not sure yet how much you'll study"]
+    alt: "A woman on her sofa in the evening with a laptop on her knees, with the words: You study a little every day. Your bill should be just as simple."
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "A free first week, then plans from $3.99 a month."
+    points: ["Bronze, Silver and Gold plans", "See the % of your allowance used", "Every feature labelled when it counts"]
+    alt: "A woman at her kitchen table at night planning her week in a paper diary, with the words: A free first week, then plans from $3.99 a month."
+  - art: scene-4
+    kicker: "What you get"
+    headline: "One small, predictable price. No surprises in exam week."
+    points: ["Need more? Upgrade any time", "Or a one-off $4.99 top-up", "Yearly costs less than 12 months"]
+    alt: "A woman walking out of an exam centre in the afternoon sun, relieved and smiling, with the words: One small, predictable price. No surprises in exam week."
