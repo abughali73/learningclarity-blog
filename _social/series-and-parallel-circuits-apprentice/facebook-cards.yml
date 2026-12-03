@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Good with your hands. Frozen by one theory question?"
+    points: ["You knew it once, at college", "Now someone asks, and your mind goes blank"]
+    alt: "A supervisor pointing at a string of work lights with one lamp dark while a young apprentice stares, unsure, with the words: Good with your hands. Frozen by one theory question?"
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "See the idea, then redraw it yourself."
+    points: ["Visualize draws an Illustration of it", "Worked example in Explain Further", "Quiz Mode with an I don't know option"]
+    alt: "Close-up of a hand drawing two simple circuits side by side in a notebook, with the words: See the idea, then redraw it yourself."
+  - art: scene-6
+    kicker: "What you get"
+    headline: "An answer you can explain in your own words."
+    points: ["Missed pages marked when you Revise", "New questions with instant feedback", "A free first week to try it"]
+    alt: "A supervisor studying an apprentice's sketch on a delivery note and nodding while he waits, with the words: An answer you can explain in your own words."
