@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Great with ideas. Lost the moment the numbers appear?"
+    points: ["A dataset on screen, no idea where to start", "Formulas that feel like they serve no purpose"]
+    alt: "A business student in a lecture staring blankly at a projected chart of sales figures, with the words: Great with ideas. Lost the moment the numbers appear?"
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Describe your course, your goal and your level."
+    points: ["A topic with subtopics, built for you", "Explain Mode teaches it page by page", "Quiz Mode shows your real weak spots"]
+    alt: "A student at his desk at night pointing at a simple sketch of dots and a rising line with a look of realisation, with the words: Describe your course, your goal and your level."
+  - art: scene-4
+    kicker: "What you get"
+    headline: "Numbers you can turn into a decision."
+    points: ["Exam Mode practice with a full review", "Progress tracked for every subtopic", "A free first week to try it"]
+    alt: "A student calmly working through a dataset question in an exam hall, with the words: Numbers you can turn into a decision."
