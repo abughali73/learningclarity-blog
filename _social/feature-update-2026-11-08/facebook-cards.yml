@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "You study in short breaks. Every minute counts."
+    points: ["Ten minutes between lectures", "A hard paragraph that stops you cold", "Mistakes you never get back to"]
+    alt: "A student on a campus bench between lectures, reading on her laptop, with the words: You study in short breaks. Every minute counts."
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Lessons you can start reading straight away."
+    points: ["Page 1 is ready while the rest is written", "Select a paragraph for a worked example", "Every lesson planned for your level"]
+    alt: "A student at a library table copying a worked example into her notebook, with the words: Lessons you can start reading straight away."
+  - art: scene-3
+    kicker: "What you get"
+    headline: "Know what to do next, and fix what you missed."
+    points: ["Another question after a wrong answer", "A wrap-up suggests your next step", "Revise takes you back to what you missed"]
+    alt: "A student at her desk in the evening smiling after getting a question right on the second try, with the words: Know what to do next, and fix what you missed."
