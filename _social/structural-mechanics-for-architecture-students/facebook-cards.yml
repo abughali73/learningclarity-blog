@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "You can draw the building. Can you explain why it stands?"
+    points: ["Forces and moments that feel abstract", "Reactions that never come out right"]
+    alt: "An architecture student hesitating beside her scale model while a professor inspects it, with the words: You can draw the building. Can you explain why it stands?"
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Learn the load path from things you already know."
+    points: ["Explain Mode teaches it page by page", "Ask for examples: a shelf, a beam", "Quiz insights show what to fix next"]
+    alt: "A student at home looking up at a bookshelf on brackets and sketching a beam with arrows, with the words: Learn the load path from things you already know."
+  - art: scene-4
+    kicker: "What you get"
+    headline: "A study plan that comes from your own results."
+    points: ["Exam insights: strong areas and gaps", "Revise only the subtopics that need it", "A free first week to try it"]
+    alt: "A student calmly drawing a free-body diagram of a cantilever beam in an exam hall, with the words: A study plan that comes from your own results."
