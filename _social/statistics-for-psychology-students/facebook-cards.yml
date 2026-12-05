@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "You chose Psychology for people. Then came the statistics."
+    points: ["p-values that make no sense", "Hypotheses you can't tell apart", "An exam six weeks away"]
+    alt: "A psychology student frozen in a lecture hall as her lecturer points at a chart, with the words: You chose Psychology for people. Then came the statistics."
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Make the numbers answer a question you care about."
+    points: ["Explain Mode gives a real example", "Quiz Mode has an \"I don't know\" option", "Ask why an answer is right or wrong"]
+    alt: "A student on her bed in the evening, pen raised, surprised as an idea clicks, with the words: Make the numbers answer a question you care about."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "An honest picture of what you know, then a plan."
+    points: ["A score, breakdown and mastery level", "Tips on how to improve", "Revise only the weak subtopics"]
+    alt: "A student jumping up from her desk chair with both arms raised in joy, with the words: An honest picture of what you know, then a plan."
