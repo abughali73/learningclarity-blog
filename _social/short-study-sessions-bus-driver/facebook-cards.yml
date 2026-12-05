@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "A big goal, a full-time job and no free evenings."
+    points: ["Shifts that eat your evenings", "A course that needs hours you don't have", "Only short breaks in your day"]
+    alt: "A depot manager pointing at a notice on a noticeboard while a bus driver listens, with the words: A big goal, a full-time job and no free evenings."
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Learn in the gaps: one short session per break."
+    points: ["Listen reads the lesson aloud", "Lessons reopen at the page you stopped", "Same library on phone and laptop"]
+    alt: "A bus driver in his parked bus with the engine off, listening through earbuds, with the words: Learn in the gaps: one short session per break."
+  - art: scene-6
+    kicker: "What you get"
+    headline: "A daily habit that adds up, and no hidden gaps."
+    points: ["A streak that keeps you going", "Quiz Mode shows what you don't know yet", "Revise fixes it with new questions"]
+    alt: "A bus driver calmly answering questions from an interview panel, with the words: A daily habit that adds up, and no hidden gaps."
