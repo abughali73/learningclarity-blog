@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "You follow the lecture. Then the graphs appear."
+    points: ["Utility, elasticity, indifference curves", "Symbols that feel like a wall", "A midterm three weeks away"]
+    alt: "An economics student frowning at a textbook full of graphs at his desk in the evening, with the words: You follow the lecture. Then the graphs appear."
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Turn every graph into a choice you would make."
+    points: ["Explain Mode, one short page at a time", "Simplify when the theory gets dense", "Ask for an everyday example"]
+    alt: "A student in a café sketching a budget line on a napkin next to a coffee, with the words: Turn every graph into a choice you would make."
+  - art: scene-4
+    kicker: "What you get"
+    headline: "Know exactly which concepts to revisit."
+    points: ["Quiz Mode with an honest I don't know", "Ask why each answer is wrong", "Practice exams with a clear summary"]
+    alt: "A student calmly drawing a graph on his answer sheet in an exam hall, with the words: Know exactly which concepts to revisit."
