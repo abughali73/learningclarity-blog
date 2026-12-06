@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Your calculation says one thing. The meter says another."
+    points: ["Kirchhoff, nodes and meshes everywhere", "Equations copied, not understood", "A final exam coming fast"]
+    alt: "An engineering student frowning at a multimeter and a breadboard circuit in a lab, with the words: Your calculation says one thing. The meter says another."
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Understand the principle, then find the mistake yourself."
+    points: ["Explain Mode, one short page at a time", "Quiz Mode shows what is still shaky", "Ask why each answer is right or wrong"]
+    alt: "A student at his desk at night tracing loops on a hand-drawn circuit with a pencil, with the words: Understand the principle, then find the mistake yourself."
+  - art: scene-4
+    kicker: "What you get"
+    headline: "Practice exams that feel like the real one."
+    points: ["Hard or Random, timed or untimed", "A full review of every question", "Strengths and areas to revisit"]
+    alt: "A student in an exam hall methodically writing equations, with the words: Practice exams that feel like the real one."
