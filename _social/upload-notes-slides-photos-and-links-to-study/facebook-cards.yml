@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Your best study material isn't a neat PDF."
+    points: ["Handwritten notes in a notebook", "A slide deck from your course or job", "A good article you found online"]
+    alt: "A student on her bed holding her phone over a notebook to photograph her handwritten notes, with the words: Your best study material isn't a neat PDF."
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Upload it as it is. Get lessons that follow it."
+    points: ["Word, PowerPoint, PDF, text or Markdown", "Photos of notes, one page at a time", "Or paste a link to a web page"]
+    alt: "A new employee at an office desk, relaxed and smiling at his laptop beside a printed welcome pack, with the words: Upload it as it is. Get lessons that follow it."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "A topic, a course or a plan, sized to your material."
+    points: ["Subtopics that match your own headings", "Explain, Quiz and Exam Mode to learn it", "Open to every account, free week included"]
+    alt: "Three learners in three places, each calmly studying on a phone, a laptop and a tablet, with the words: A topic, a course or a plan, sized to your material."
