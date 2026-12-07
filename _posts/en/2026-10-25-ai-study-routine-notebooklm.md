@@ -72,6 +72,10 @@ scenes:
     alt: "Amara walking across campus at sunrise with earbuds in"
     caption: "The same topic, now on the walk to class."
     prompt: "Amara, a fictional 21-year-old university student with short black natural hair in a small puff, round tortoiseshell glasses, small silver hoop earrings, wearing an olive-green hooded sweatshirt over a white T-shirt, with a canvas backpack over one shoulder, walks along a tree-lined campus path in the early morning, wireless earbuds in, listening intently to a lesson and mouthing a word to herself as she remembers it, a phone held loosely at her side with the screen not visible. Low, pale sunrise light filters through autumn leaves, long soft shadows on the path, a few blurred students in the distance. Wide tracking shot at eye level, shallow depth of field. Mood: hopeful, energised, learning on the move."
+  - src: "/assets/img/posts/ai-study-routine-notebooklm-scene-4.webp"
+    alt: "Amara at her desk the next evening, choosing one topic for the session"
+    caption: "One topic, one clear plan for tonight."
+    prompt: "Over-the-shoulder mid-shot of Amara, a fictional 21-year-old university student with short black natural hair in a small puff, round tortoiseshell glasses, small silver hoop earrings, wearing an olive-green hooded sweatshirt over a white T-shirt, sitting down at a tidy desk by a large window in her student flat early the next evening, a laptop open in front of her with its screen facing away from the camera, one paper notebook open beside it with a single short to-do list whose writing is blurred and unreadable, a mug of tea steaming, her finger tapping the notebook as she picks the one topic for tonight's session. Soft blue dusk light from the window mixes with a warm desk lamp, a small plant and a few stacked textbooks around her. Calm, focused, ready-to-start mood."
 faq:
 - q: Why choose Learning Clarity for a daily study routine?
   a: Learning Clarity connects guided explanations, focused quizzes, configurable exams and progress tracking. That gives
@@ -120,6 +124,8 @@ NotebookLM also offers interactive audio. LearningClarity's appeal is how these 
 Your dashboard brings together topic completion, quiz history and mastery indicators. Use those signals to decide where to focus next. Streaks and achievements can support a regular habit. Eligible exams, courses and learning plans can lead to verifiable certificates. Certificates are accredited by the Learning Clarity platform.
 
 ## Make your next session a clear one
+
+{% include scene.html n=4 %}
 
 Choose one topic. Work through a focused explanation. Take a quiz, review one gap and use an exam when you are ready for a wider check. Repeat the cycle: **understand, practise, assess, improve**.
 

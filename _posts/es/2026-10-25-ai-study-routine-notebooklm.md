@@ -72,6 +72,10 @@ scenes:
     alt: "Amara camina por el campus al amanecer con los auriculares puestos"
     caption: "El mismo tema, ahora de camino a clase."
     prompt: "Amara, a fictional 21-year-old university student with short black natural hair in a small puff, round tortoiseshell glasses, small silver hoop earrings, wearing an olive-green hooded sweatshirt over a white T-shirt, with a canvas backpack over one shoulder, walks along a tree-lined campus path in the early morning, wireless earbuds in, listening intently to a lesson and mouthing a word to herself as she remembers it, a phone held loosely at her side with the screen not visible. Low, pale sunrise light filters through autumn leaves, long soft shadows on the path, a few blurred students in the distance. Wide tracking shot at eye level, shallow depth of field. Mood: hopeful, energised, learning on the move."
+  - src: "/assets/img/posts/ai-study-routine-notebooklm-scene-4.webp"
+    alt: "Amara en su escritorio la tarde siguiente, eligiendo un tema para la sesión"
+    caption: "Un tema, un plan claro para esta noche."
+    prompt: "Over-the-shoulder mid-shot of Amara, a fictional 21-year-old university student with short black natural hair in a small puff, round tortoiseshell glasses, small silver hoop earrings, wearing an olive-green hooded sweatshirt over a white T-shirt, sitting down at a tidy desk by a large window in her student flat early the next evening, a laptop open in front of her with its screen facing away from the camera, one paper notebook open beside it with a single short to-do list whose writing is blurred and unreadable, a mug of tea steaming, her finger tapping the notebook as she picks the one topic for tonight's session. Soft blue dusk light from the window mixes with a warm desk lamp, a small plant and a few stacked textbooks around her. Calm, focused, ready-to-start mood."
 faq:
 - q: ¿Por qué elegir LearningClarity para estudiar a diario?
   a: LearningClarity conecta explicaciones guiadas, cuestionarios específicos, exámenes configurables y seguimiento del progreso.
@@ -120,6 +124,8 @@ NotebookLM también ofrece audio interactivo. El atractivo de LearningClarity es
 El panel reúne finalización de temas, historial de cuestionarios e indicadores de dominio. Úsalos para decidir dónde centrarte. Las rachas y los logros pueden apoyar un hábito regular. Los exámenes, cursos y planes de aprendizaje que cumplen los requisitos pueden dar lugar a certificados verificables. Los certificados están acreditados por la plataforma Learning Clarity.
 
 ## Da claridad a tu próxima sesión
+
+{% include scene.html n=4 %}
 
 Elige un tema. Trabaja una explicación concreta. Haz un cuestionario, revisa una laguna y utiliza un examen cuando necesites una evaluación más amplia. Repite el ciclo: **comprender, practicar, evaluar y mejorar**.
 

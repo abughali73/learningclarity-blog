@@ -72,6 +72,10 @@ scenes:
     alt: "Maya junto a la ventana al anochecer, con el cuaderno cerrado, explicando la idea en voz alta"
     caption: "Apuntes cerrados: una definición, un ejemplo y una pregunta abierta."
     prompt: "Low-angle mid-shot of Maya, a fictional university student in her early twenties with warm olive-brown skin and shoulder-length, dark brown wavy hair, wearing a light-blue chambray button-up shirt with the sleeves rolled up over a plain white T-shirt and small stud earrings, standing by the window of her student room at dusk, her notebook closed and held against her chest, speaking out loud mid-sentence and counting points on the fingers of her free hand as she explains the idea to herself without looking at any notes. Purple and orange twilight glows through the window behind her, a warm lamp lights the room from one side, the desk with its papers softly blurred in the background. Determined, confident mood."
+  - src: "/assets/img/posts/study-mental-block-maya-scene-4.webp"
+    alt: "Maya en el seminario, levantando la mano para hacer la pregunta que trajo"
+    caption: "De vuelta en el seminario, con una buena pregunta."
+    prompt: "Wide shot of a bright university seminar room in the late morning, with tall windows letting in clear daylight. Maya, a fictional university student in her early twenties with warm olive-brown skin and shoulder-length, dark brown wavy hair, wearing a light-blue chambray button-up shirt with the sleeves rolled up over a plain white T-shirt and small stud earrings, sits at a long table among a few blurred classmates, raising her hand with a calm, confident half-smile as she asks her question, her notebook open in front of her with the handwriting blurred and unreadable. The tutor is a soft, out-of-focus figure at the front of the room. Eye-level shot from across the table, shallow depth of field. Mood: prepared, curious, the moment the open question gets asked."
 faq:
 - q: ¿Qué hace Simplify?
   a: Simplify reformula la sección actual de Explain Mode con palabras más sencillas.
@@ -128,5 +132,7 @@ Cierra tus apuntes: da una definición, añade un ejemplo y señala una pregunta
 {% include scene.html n=3 %}
 
 Maya termina con una explicación más clara y una pregunta para el seminario. La película ofrece una rutina para probar, sin garantizar resultados. Los canales universitarios, docentes y asociaciones de estudiantes pueden compartir el vídeo y usar la pregunta final para abrir una conversación.
+
+{% include scene.html n=4 %}
 
 [Explora LearningClarity y empieza con un concepto](https://www.learningclarity.ai/).

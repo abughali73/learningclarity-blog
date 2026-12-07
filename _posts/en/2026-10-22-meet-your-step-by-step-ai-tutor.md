@@ -1,6 +1,6 @@
 ---
-title: "Meet Explain Mode: your step-by-step AI tutor"
-description: "How Explain Mode teaches any subject one short section at a time, with Simplify, Explain Further, diagrams and quick checks."
+title: "Meet Explain Mode: your step-by-step AI tutor for any subject"
+description: "How Explain Mode teaches any subject one short section at a time, with Simplify, Explain Further, diagrams and quick checks to see what has landed."
 date: 2026-10-22 09:00:00 +0300
 last_modified_at: 2026-10-27 11:00:00 +0300
 lang: en

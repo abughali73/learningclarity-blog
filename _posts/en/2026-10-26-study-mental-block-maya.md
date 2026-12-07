@@ -72,6 +72,10 @@ scenes:
     alt: "Maya by the window at dusk, notebook closed, explaining the idea out loud"
     caption: "Notes closed: a definition, an example and one open question."
     prompt: "Low-angle mid-shot of Maya, a fictional university student in her early twenties with warm olive-brown skin and shoulder-length, dark brown wavy hair, wearing a light-blue chambray button-up shirt with the sleeves rolled up over a plain white T-shirt and small stud earrings, standing by the window of her student room at dusk, her notebook closed and held against her chest, speaking out loud mid-sentence and counting points on the fingers of her free hand as she explains the idea to herself without looking at any notes. Purple and orange twilight glows through the window behind her, a warm lamp lights the room from one side, the desk with its papers softly blurred in the background. Determined, confident mood."
+  - src: "/assets/img/posts/study-mental-block-maya-scene-4.webp"
+    alt: "Maya in the seminar, raising her hand to ask the question she brought"
+    caption: "Back in the seminar, with one good question."
+    prompt: "Wide shot of a bright university seminar room in the late morning, with tall windows letting in clear daylight. Maya, a fictional university student in her early twenties with warm olive-brown skin and shoulder-length, dark brown wavy hair, wearing a light-blue chambray button-up shirt with the sleeves rolled up over a plain white T-shirt and small stud earrings, sits at a long table among a few blurred classmates, raising her hand with a calm, confident half-smile as she asks her question, her notebook open in front of her with the handwriting blurred and unreadable. The tutor is a soft, out-of-focus figure at the front of the room. Eye-level shot from across the table, shallow depth of field. Mood: prepared, curious, the moment the open question gets asked."
 faq:
 - q: What does Simplify do?
   a: Simplify rephrases the current section in Explain Mode in simpler terms.
@@ -128,5 +132,7 @@ Close your notes and try this: give a definition, add an example, and name one q
 {% include scene.html n=3 %}
 
 Maya finishes with a clearer explanation and a question to take back to the seminar. The film offers a routine to try, not a guaranteed result. University channels, educators and student societies are welcome to share the video and use that closing question as a discussion prompt.
+
+{% include scene.html n=4 %}
 
 [Explore LearningClarity and start with one concept](https://www.learningclarity.ai/).

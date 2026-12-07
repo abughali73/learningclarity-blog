@@ -50,7 +50,7 @@ video:
       end: 430
 ad:
   color: orange
-  eyebrow: "Organization Workspace (espacio de trabajo de la organización)"
+  eyebrow: "Espacio de la organización"
   headline: "Forma a tu equipo y sigue sus resultados"
   highlight: "desde un solo lugar"
   subtitle: "De crear la organización al examen y el certificado, en un recorrido claro."

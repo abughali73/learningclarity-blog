@@ -1,6 +1,6 @@
 ---
-title: "Turn any topic into a podcast you can learn from"
-description: "LearningClarity turns a topic or a single subtopic into a two-voice podcast episode, so you can keep learning on the commute or at the gym."
+title: "Turn any topic into an AI podcast you can learn from on the go"
+description: "LearningClarity turns a topic or a single subtopic into a two-voice podcast episode, so you can keep learning on the commute, on a walk or at the gym."
 date: 2026-10-22 10:00:00 +0300
 last_modified_at: 2026-10-27 11:00:00 +0300
 lang: en

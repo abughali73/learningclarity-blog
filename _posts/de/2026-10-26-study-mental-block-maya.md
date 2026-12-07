@@ -72,6 +72,10 @@ scenes:
     alt: "Maya in der Abenddämmerung am Fenster, das Notizbuch geschlossen, sie erklärt die Idee laut"
     caption: "Unterlagen geschlossen: eine Definition, ein Beispiel und eine offene Frage."
     prompt: "Low-angle mid-shot of Maya, a fictional university student in her early twenties with warm olive-brown skin and shoulder-length, dark brown wavy hair, wearing a light-blue chambray button-up shirt with the sleeves rolled up over a plain white T-shirt and small stud earrings, standing by the window of her student room at dusk, her notebook closed and held against her chest, speaking out loud mid-sentence and counting points on the fingers of her free hand as she explains the idea to herself without looking at any notes. Purple and orange twilight glows through the window behind her, a warm lamp lights the room from one side, the desk with its papers softly blurred in the background. Determined, confident mood."
+  - src: "/assets/img/posts/study-mental-block-maya-scene-4.webp"
+    alt: "Maya im Seminar, wie sie die Hand hebt, um ihre mitgebrachte Frage zu stellen"
+    caption: "Zurück im Seminar, mit einer guten Frage."
+    prompt: "Wide shot of a bright university seminar room in the late morning, with tall windows letting in clear daylight. Maya, a fictional university student in her early twenties with warm olive-brown skin and shoulder-length, dark brown wavy hair, wearing a light-blue chambray button-up shirt with the sleeves rolled up over a plain white T-shirt and small stud earrings, sits at a long table among a few blurred classmates, raising her hand with a calm, confident half-smile as she asks her question, her notebook open in front of her with the handwriting blurred and unreadable. The tutor is a soft, out-of-focus figure at the front of the room. Eye-level shot from across the table, shallow depth of field. Mood: prepared, curious, the moment the open question gets asked."
 faq:
 - q: Was macht Simplify?
   a: Simplify formuliert den aktuellen Abschnitt in Explain Mode mit einfacheren Begriffen neu.
@@ -128,5 +132,7 @@ Schließen Sie Ihre Unterlagen: Nennen Sie eine Definition, ergänzen Sie ein Be
 {% include scene.html n=3 %}
 
 Maya endet mit einer klareren Erklärung und einer Frage für das Seminar. Der Film zeigt einen Ablauf zum Ausprobieren, ohne ein Ergebnis zu garantieren. Hochschulkanäle, Lehrkräfte und studentische Gruppen können das Video teilen und die Schlussfrage als Gesprächseinstieg nutzen.
+
+{% include scene.html n=4 %}
 
 [Entdecken Sie LearningClarity und beginnen Sie mit einem Konzept](https://www.learningclarity.ai/).

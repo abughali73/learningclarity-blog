@@ -49,7 +49,7 @@ video:
       end: 430
 ad:
   color: orange
-  eyebrow: "حساب المؤسسة (Organization Workspace)"
+  eyebrow: "حساب المؤسسة"
   headline: "درّب فريقك وتابِع نتائجه"
   highlight: "من مكان واحد"
   subtitle: "من إنشاء المؤسسة إلى الامتحان والشهادة، في رحلة واحدة واضحة."

@@ -72,6 +72,10 @@ scenes:
     alt: "Amara geht bei Sonnenaufgang mit Kopfhörern über den Campus"
     caption: "Dasselbe Thema, jetzt auf dem Weg zur Vorlesung."
     prompt: "Amara, a fictional 21-year-old university student with short black natural hair in a small puff, round tortoiseshell glasses, small silver hoop earrings, wearing an olive-green hooded sweatshirt over a white T-shirt, with a canvas backpack over one shoulder, walks along a tree-lined campus path in the early morning, wireless earbuds in, listening intently to a lesson and mouthing a word to herself as she remembers it, a phone held loosely at her side with the screen not visible. Low, pale sunrise light filters through autumn leaves, long soft shadows on the path, a few blurred students in the distance. Wide tracking shot at eye level, shallow depth of field. Mood: hopeful, energised, learning on the move."
+  - src: "/assets/img/posts/ai-study-routine-notebooklm-scene-4.webp"
+    alt: "Amara am nächsten Abend an ihrem Schreibtisch, wie sie ein Thema für die Lerneinheit wählt"
+    caption: "Ein Thema, ein klarer Plan für heute Abend."
+    prompt: "Over-the-shoulder mid-shot of Amara, a fictional 21-year-old university student with short black natural hair in a small puff, round tortoiseshell glasses, small silver hoop earrings, wearing an olive-green hooded sweatshirt over a white T-shirt, sitting down at a tidy desk by a large window in her student flat early the next evening, a laptop open in front of her with its screen facing away from the camera, one paper notebook open beside it with a single short to-do list whose writing is blurred and unreadable, a mug of tea steaming, her finger tapping the notebook as she picks the one topic for tonight's session. Soft blue dusk light from the window mixes with a warm desk lamp, a small plant and a few stacked textbooks around her. Calm, focused, ready-to-start mood."
 faq:
 - q: Warum LearningClarity für eine tägliche Lernroutine wählen?
   a: LearningClarity verbindet geführte Erklärungen, gezielte Quizze, konfigurierbare Prüfungen und Fortschrittsverfolgung.
@@ -120,6 +124,8 @@ Auch NotebookLM bietet interaktives Audio. Der Reiz von LearningClarity liegt da
 Das Dashboard bündelt Themenabschluss, Quizverlauf und Kompetenzindikatoren. Nutzen Sie diese Hinweise, um den nächsten Schwerpunkt zu bestimmen. Lernserien und Erfolge können eine regelmäßige Gewohnheit unterstützen. Geeignete Prüfungen, Kurse und Lernpläne können zu überprüfbaren Zertifikaten führen. Die Zertifikate werden von der Plattform Learning Clarity akkreditiert.
 
 ## Geben Sie Ihrer nächsten Lerneinheit eine Richtung
+
+{% include scene.html n=4 %}
 
 Wählen Sie ein Thema, bearbeiten Sie eine gezielte Erklärung und machen Sie ein Quiz. Wiederholen Sie eine Lücke und nutzen Sie eine Prüfung, wenn Sie Ihr Wissen breiter überprüfen möchten. Wiederholen Sie den Ablauf: **verstehen, üben, überprüfen, verbessern**.
 

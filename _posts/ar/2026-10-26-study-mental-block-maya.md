@@ -72,6 +72,10 @@ scenes:
     alt: "مايا قرب النافذة عند الغسق، دفترها مغلق، تشرح الفكرة بصوت مسموع"
     caption: "الملاحظات مغلقة: تعريف ومثال وسؤال واحد لم يُجب عنه بعد."
     prompt: "Low-angle mid-shot of Maya, a fictional university student in her early twenties with warm olive-brown skin and shoulder-length, dark brown wavy hair, wearing a light-blue chambray button-up shirt with the sleeves rolled up over a plain white T-shirt and small stud earrings, standing by the window of her student room at dusk, her notebook closed and held against her chest, speaking out loud mid-sentence and counting points on the fingers of her free hand as she explains the idea to herself without looking at any notes. Purple and orange twilight glows through the window behind her, a warm lamp lights the room from one side, the desk with its papers softly blurred in the background. Determined, confident mood."
+  - src: "/assets/img/posts/study-mental-block-maya-scene-4.webp"
+    alt: "مايا في الحلقة الدراسية ترفع يدها لتطرح السؤال الذي أعدّته"
+    caption: "عودة إلى الحلقة الدراسية بسؤال واحد جيد."
+    prompt: "Wide shot of a bright university seminar room in the late morning, with tall windows letting in clear daylight. Maya, a fictional university student in her early twenties with warm olive-brown skin and shoulder-length, dark brown wavy hair, wearing a light-blue chambray button-up shirt with the sleeves rolled up over a plain white T-shirt and small stud earrings, sits at a long table among a few blurred classmates, raising her hand with a calm, confident half-smile as she asks her question, her notebook open in front of her with the handwriting blurred and unreadable. The tutor is a soft, out-of-focus figure at the front of the room. Eye-level shot from across the table, shallow depth of field. Mood: prepared, curious, the moment the open question gets asked."
 faq:
 - q: ماذا تفعل ميزة التبسيط (Simplify)؟
   a: تعيد صياغة الجزء الحالي في وضع الشرح (Explain Mode) بلغة أبسط.
@@ -127,5 +131,7 @@ faq:
 {% include scene.html n=3 %}
 
 تنهي مايا الجلسة بشرح أوضح وسؤال تعود به إلى الحلقة الدراسية. يعرض الفيلم خطوات يمكنك تجربتها، ولا يَعِد بنتيجة مضمونة. ويمكن لقنوات الجامعات والمعلمين والجمعيات الطلابية مشاركة الفيديو واستخدام السؤال الأخير لبدء النقاش.
+
+{% include scene.html n=4 %}
 
 [اكتشف LearningClarity وابدأ بمفهوم واحد](https://www.learningclarity.ai/).

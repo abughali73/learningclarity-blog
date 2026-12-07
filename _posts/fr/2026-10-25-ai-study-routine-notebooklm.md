@@ -72,6 +72,10 @@ scenes:
     alt: "Amara traverse le campus au lever du soleil, écouteurs aux oreilles"
     caption: "Le même sujet, sur le chemin des cours."
     prompt: "Amara, a fictional 21-year-old university student with short black natural hair in a small puff, round tortoiseshell glasses, small silver hoop earrings, wearing an olive-green hooded sweatshirt over a white T-shirt, with a canvas backpack over one shoulder, walks along a tree-lined campus path in the early morning, wireless earbuds in, listening intently to a lesson and mouthing a word to herself as she remembers it, a phone held loosely at her side with the screen not visible. Low, pale sunrise light filters through autumn leaves, long soft shadows on the path, a few blurred students in the distance. Wide tracking shot at eye level, shallow depth of field. Mood: hopeful, energised, learning on the move."
+  - src: "/assets/img/posts/ai-study-routine-notebooklm-scene-4.webp"
+    alt: "Amara à son bureau le lendemain soir, choisissant un seul sujet pour la séance"
+    caption: "Un sujet, un plan clair pour ce soir."
+    prompt: "Over-the-shoulder mid-shot of Amara, a fictional 21-year-old university student with short black natural hair in a small puff, round tortoiseshell glasses, small silver hoop earrings, wearing an olive-green hooded sweatshirt over a white T-shirt, sitting down at a tidy desk by a large window in her student flat early the next evening, a laptop open in front of her with its screen facing away from the camera, one paper notebook open beside it with a single short to-do list whose writing is blurred and unreadable, a mug of tea steaming, her finger tapping the notebook as she picks the one topic for tonight's session. Soft blue dusk light from the window mixes with a warm desk lamp, a small plant and a few stacked textbooks around her. Calm, focused, ready-to-start mood."
 faq:
 - q: Pourquoi choisir LearningClarity pour étudier chaque jour ?
   a: LearningClarity relie explications guidées, quiz ciblés, examens configurables et suivi des progrès. Ce parcours vous
@@ -120,6 +124,8 @@ NotebookLM propose lui aussi de l’audio interactif. L’intérêt de LearningC
 Le tableau de bord rassemble l’avancement des sujets, l’historique des quiz et les indicateurs de maîtrise. Utilisez-les pour choisir votre prochain point d’attention. Les séries d’activité et les réussites peuvent soutenir une habitude régulière. Les examens, cours et plans d’apprentissage remplissant les critères peuvent déboucher sur des certificats vérifiables. Ces certificats sont accrédités par la plateforme Learning Clarity.
 
 ## Donnez une direction à votre prochaine séance
+
+{% include scene.html n=4 %}
 
 Choisissez un sujet. Travaillez une explication ciblée. Faites un quiz, reprenez une lacune, puis passez un examen lorsque vous souhaitez une vérification plus large. Répétez le cycle : **comprendre, pratiquer, évaluer, progresser**.
 

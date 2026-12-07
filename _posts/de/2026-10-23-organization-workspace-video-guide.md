@@ -50,7 +50,7 @@ video:
       end: 430
 ad:
   color: orange
-  eyebrow: "Organization Workspace (Organisationsbereich)"
+  eyebrow: "Organisationsbereich"
   headline: "Schulen Sie Ihr Team und verfolgen Sie Ergebnisse"
   highlight: "an einem Ort"
   subtitle: "Von der Organisation bis zu Prüfung und Zertifikat – ein klarer Ablauf."

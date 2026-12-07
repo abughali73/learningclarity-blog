@@ -11,7 +11,7 @@ keywords: ["خطة تعلم بالذكاء الاصطناعي", "تغيير ال
 tags: [LearningClarity, LearningClarityAI, الذكاء_الاصطناعي, التعلم_الذاتي, التعليم_الإلكتروني, تطوير_الذات, تطوير_المهارات, المسار_المهني, نصائح_دراسية, EdTech, AIinEducation, LifelongLearning]
 ad:
   color: pink
-  eyebrow: "خطط التعلّم الذكية (AI Learning Plans)"
+  eyebrow: "خطط التعلّم الذكية"
   headline: "هدف كبير واحد،"
   highlight: "ومنهج كامل"
   subtitle: "حوّل هدفك المهني إلى دورات ومواضيع بترتيب واضح."

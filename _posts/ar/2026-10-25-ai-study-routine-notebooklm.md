@@ -72,6 +72,10 @@ scenes:
     alt: "أمارا تمشي في الحرم الجامعي عند الشروق وسماعتاها في أذنيها"
     caption: "الموضوع نفسه، في الطريق إلى المحاضرة."
     prompt: "Amara, a fictional 21-year-old university student with short black natural hair in a small puff, round tortoiseshell glasses, small silver hoop earrings, wearing an olive-green hooded sweatshirt over a white T-shirt, with a canvas backpack over one shoulder, walks along a tree-lined campus path in the early morning, wireless earbuds in, listening intently to a lesson and mouthing a word to herself as she remembers it, a phone held loosely at her side with the screen not visible. Low, pale sunrise light filters through autumn leaves, long soft shadows on the path, a few blurred students in the distance. Wide tracking shot at eye level, shallow depth of field. Mood: hopeful, energised, learning on the move."
+  - src: "/assets/img/posts/ai-study-routine-notebooklm-scene-4.webp"
+    alt: "أمارا على مكتبها في المساء التالي تختار موضوعًا واحدًا لجلسة الدراسة"
+    caption: "موضوع واحد وخطة واضحة لهذه الليلة."
+    prompt: "Over-the-shoulder mid-shot of Amara, a fictional 21-year-old university student with short black natural hair in a small puff, round tortoiseshell glasses, small silver hoop earrings, wearing an olive-green hooded sweatshirt over a white T-shirt, sitting down at a tidy desk by a large window in her student flat early the next evening, a laptop open in front of her with its screen facing away from the camera, one paper notebook open beside it with a single short to-do list whose writing is blurred and unreadable, a mug of tea steaming, her finger tapping the notebook as she picks the one topic for tonight's session. Soft blue dusk light from the window mixes with a warm desk lamp, a small plant and a few stacked textbooks around her. Calm, focused, ready-to-start mood."
 faq:
 - q: لماذا أختار LearningClarity للدراسة اليومية؟
   a: يجمع LearningClarity الشرح الموجّه والاختبارات القصيرة والامتحانات القابلة للضبط ومتابعة التقدم. وتساعدك هذه الرحلة المترابطة
@@ -120,6 +124,8 @@ faq:
 تجمع لوحة المتابعة إكمال المواضيع وسجل الاختبارات ومؤشرات الإتقان. استخدمها لاختيار موضع التركيز في الجلسة التالية. ويمكن لسلاسل التعلّم والإنجازات دعم عادة منتظمة. كما قد تؤدي الامتحانات والدورات وخطط التعلّم المؤهلة إلى شهادات قابلة للتحقق. الشهادات معتمدة من منصة Learning Clarity.
 
 ## اجعل جلستك التالية واضحة
+
+{% include scene.html n=4 %}
 
 اختر موضوعًا واحدًا، واعمل على شرح مركّز، ثم أجر اختبارًا قصيرًا وراجع فجوة واحدة. استخدم الامتحان عندما تصبح مستعدًا لتقييم أوسع. كرّر الدورة: **افهم، تدرّب، قيّم مستواك، وتقدّم**.
 
