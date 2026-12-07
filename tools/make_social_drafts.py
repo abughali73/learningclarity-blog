@@ -7,11 +7,7 @@ Usage:
       (facebook-ar.md, facebook-cards-ar.yml) for that blog post
   python3 tools/make_social_drafts.py linkedin YYYY-MM-DD-<idea-id>
       checks _social/linkedin/YYYY-MM-DD-<idea-id>/ (meta.yml, linkedin-page.md, linkedin-personal.md) and
-      writes linkedin-article.md and linkedin-article.html (the linked blog post as a LinkedIn article, same
-      structure; the .html is the copy page Maher publishes from) and README.md
-  python3 tools/make_social_drafts.py linkedin-link YYYY-MM-DD-<idea-id>
-      before posting: if meta.yml has article_url (Maher's published LinkedIn article), points linkedin-page.md
-      at the article instead of the blog post; prints which link the page post will carry
+      writes linkedin-article.md (the linked blog post as a LinkedIn article, same structure) and README.md
 
 Exits with code 1 on any problem. Jekyll ignores folders that start with "_", so nothing here is published on
 the blog. The Facebook cards are drawn by tools/make_facebook_cards.py in GitHub Actions.
@@ -22,15 +18,10 @@ from pathlib import Path
 
 import yaml
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
-import linkedin_article_page  # noqa: E402
-
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://blog.learningclarity.ai"
 AUDIENCES = ("young-professional", "seasoned-professional", "parent")
-ARTICLE_URL = re.compile(r"https://(www\.)?linkedin\.com/pulse/[\w%.-]+/?(\?.*)?")
 PREVIEW_MIN, PREVIEW_MAX = 140, 230  # LinkedIn shows about the first three lines before "...more"
-POST_CUTOFF = "17:47"  # Cairo time of the afternoon run that posts the page post
 CARD_LIMITS = {"kicker": 30, "headline": 70}
 POINT_LIMIT, MAX_POINTS = 45, 3
 
@@ -108,9 +99,8 @@ def check_text(path, url, fm, limit=3000, lang="en"):
     text = path.read_text(encoding="utf-8").strip()
     if not 300 <= len(text) <= limit:
         problems.append(f"{name}: {len(text)} characters (300 to {limit})")
-    urls = url if isinstance(url, (list, tuple)) else [url]
-    if not any(u in text for u in urls):
-        problems.append(f"{name}: add the link to the blog post ({urls[0]})")
+    if url not in text:
+        problems.append(f"{name}: add the link to the blog post ({url})")
     if not 3 <= len(re.findall(r"(?<!\w)#\w", text)) <= 6:
         problems.append(f"{name}: use 3 to 6 hashtags")
     if re.search(r"(?i)\bAI study app\b", text):
@@ -206,11 +196,8 @@ def linkedin(folder_name):
         return problems + [f"meta.yml: blog_ref {blog_ref!r} is not a post in _posts/en/"], None
     fm, body = load(post)
     url = post_url(blog_ref)
-    article_url = str((meta or {}).get("article_url") or "").strip()
-    if article_url and not ARTICLE_URL.fullmatch(article_url):
-        problems.append(f"meta.yml: article_url {article_url!r} is not a LinkedIn article address (https://www.linkedin.com/pulse/...)")
     for f in ("linkedin-page.md", "linkedin-personal.md"):
-        problems += check_text(folder / f, [url] + ([article_url] if article_url else []), fm)
+        problems += check_text(folder / f, url, fm)
         if (folder / f).exists():
             first = (folder / f).read_text(encoding="utf-8").strip().split("\n\n")[0].strip()
             if not PREVIEW_MIN <= len(first) <= PREVIEW_MAX:
@@ -218,67 +205,25 @@ def linkedin(folder_name):
                                 f"make it {PREVIEW_MIN} to {PREVIEW_MAX} so the hook fills the lines LinkedIn shows before \"...more\"")
     if problems:
         return problems, None
-    if "article_url" not in (meta or {}):
-        with meta_path.open("a", encoding="utf-8") as fh:
-            fh.write('article_url: ""  # Maher: paste the published LinkedIn article address here\n')
     (folder / "linkedin-article.md").write_text(article(fm, body, url), encoding="utf-8")
-    authors = yaml.safe_load((ROOT / "_data" / "authors.yml").read_text(encoding="utf-8")) or {}
-    author_key = fm.get("author") or (yaml.safe_load((ROOT / "_config.yml").read_text(encoding="utf-8")) or {}).get("default_author")
-    author = (authors.get(author_key) or {}).get("name")
-    d = m.group(1)
-    label = f"{int(d[8:10])} {('Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec').split()[int(d[5:7]) - 1]}"
-    (folder / "linkedin-article.html").write_text(
-        linkedin_article_page.build(fm, body, url, folder_name, label, author, POST_CUTOFF), encoding="utf-8")
     hero = fm["hero_image"]["src"]
     lines = [f"# LinkedIn: {ideas[idea_id]['angle']}", "",
              f"Audience: {ideas[idea_id]['audience']} · Idea: {idea_id} · Blog post: {url}", "",
-             "## 1. LinkedIn article (publish by hand on the Learning Clarity page)", "",
-             f"Open the copy page (linked in the morning notification; also [linkedin-article.html](linkedin-article.html)), "
-             f"publish the article, then paste its address after `article_url:` in [meta.yml](meta.yml) before "
-             f"{POST_CUTOFF} Cairo time. Title: {fm['title']} · Cover: {jpg(hero, '-linkedin')}", "",
-             f"## 2. LearningClarity page post (posted automatically at {POST_CUTOFF} Cairo time through Buffer)", "",
-             "It links to the article when `article_url` is set, otherwise to the blog post.", "",
+             "## 1. LearningClarity page (posted automatically through Buffer)", "",
              (folder / "linkedin-page.md").read_text(encoding="utf-8").strip(), "",
              f"Picture: {jpg(hero, '-feed')}", "",
-             "## 3. Your personal profile (post by hand)", "",
-             (folder / "linkedin-personal.md").read_text(encoding="utf-8").strip(), ""]
+             "## 2. Your personal profile (post by hand)", "",
+             (folder / "linkedin-personal.md").read_text(encoding="utf-8").strip(), "",
+             "## 3. Optional LinkedIn article (publish by hand; LinkedIn does not allow articles to be automated)", "",
+             f"Title: {fm['title']} · Cover: {jpg(hero, '-linkedin')} · Body: [linkedin-article.md](linkedin-article.md)", ""]
     (folder / "README.md").write_text("\n".join(lines), encoding="utf-8")
     return [], f"LinkedIn drafts are in _social/linkedin/{folder_name}/"
 
 
-def linkedin_link(folder_name):
-    """Point linkedin-page.md at Maher's article when meta.yml has article_url; otherwise leave the blog link."""
-    folder = ROOT / "_social" / "linkedin" / folder_name
-    meta_path = folder / "meta.yml"
-    if not meta_path.exists():
-        return [f"_social/linkedin/{folder_name}/meta.yml not found"], None
-    meta = yaml.safe_load(meta_path.read_text(encoding="utf-8")) or {}
-    article_url = str(meta.get("article_url") or "").strip()
-    page = folder / "linkedin-page.md"
-    text = page.read_text(encoding="utf-8")
-    blog = post_url(meta["blog_ref"])
-    if not article_url:
-        return [], f"no article_url yet: the page post links to the blog post {blog}"
-    if not ARTICLE_URL.fullmatch(article_url):
-        return [f"meta.yml: article_url {article_url!r} is not a LinkedIn article address (https://www.linkedin.com/pulse/...)"], None
-    if article_url not in text:
-        lines = text.rstrip("\n").split("\n")
-        for i, line in enumerate(lines):
-            if blog in line:
-                lines[i] = f"Read the full article: {article_url}"
-                break
-        else:
-            return [f"linkedin-page.md has no line with the blog link {blog} to replace"], None
-        page.write_text("\n".join(lines) + "\n", encoding="utf-8")
-    return [], f"the page post links to the LinkedIn article {article_url}"
-
-
 def main(argv):
-    if len(argv) != 3 or argv[1] not in ("facebook", "linkedin", "linkedin-link"):
+    if len(argv) != 3 or argv[1] not in ("facebook", "linkedin"):
         sys.exit(__doc__)
-    name = argv[2].strip("/").split("/")[-1]
-    problems, ok = (facebook(Path(argv[2]).name) if argv[1] == "facebook"
-                    else linkedin(name) if argv[1] == "linkedin" else linkedin_link(name))
+    problems, ok = (facebook(Path(argv[2]).name) if argv[1] == "facebook" else linkedin(argv[2].strip("/").split("/")[-1]))
     if problems:
         print("Problems:\n- " + "\n- ".join(problems))
         return 1
