@@ -795,3 +795,502 @@ ideas:
     takeaway: "You don't need material to start; a precise description of what you need gets you a topic in minutes."
     cta: "Describe the project you've just joined in two sentences and start the first subtopic on your next commute."
     notes: "Do not give regulatory advice or present a regulation as advice; keep sustainability reporting as general learning content. Revise is in the web app for now, so he revises on the laptop."
+
+  # ---------- Grade 12 exam preparation, United States (added 7 Dec 2026, Maher) ----------
+  # Context for writers (do not quote as product results): in May 2025 the AP exams with the lowest share of 3+ scores
+  # included Statistics (60%), Calculus AB (64%), Physics 1 (67%) and US History, Biology and Chemistry in the low 70s
+  # (College Board, 2025 AP score distributions). AP and Advanced Placement are College Board trademarks: never imply
+  # affiliation, never reproduce official exam questions, never promise a score. Characters in grade 12 are 17 or 18;
+  # keep them school-appropriate and give a parent or teacher a role where it fits.
+  - id: g12-ap-calculus-limits-to-derivatives
+    status: idea
+    capability: explain-mode
+    approach: countdown (six weeks)
+    audience: Grade 12 students preparing for AP Calculus AB
+    topic_source: describe
+    challenge: "Jaylen, 17, can follow every worked example in class but freezes when a free-response question mixes limits, derivatives and a real-world rate."
+    hook: "Sunday night, practice free-response question 3: 'the rate at which water leaks from a tank…' and a blank page."
+    features:
+      - {name: Describe Topic, helps: "He describes the course units he finds hardest and chooses his familiarity level, so every lesson is written for where he is."}
+      - {name: Explain Mode, helps: "Explain Further > Worked example and Real-world use on the related-rates pages; Simplify on the definition of the derivative."}
+      - {name: Knowledge Checks, helps: "After a wrong answer, Try another question gives him a fresh one on the same idea."}
+      - {name: Exam Mode, helps: "Timed exams on Hard every Saturday; the AI summary tells him which units to revisit."}
+    outline:
+      challenge: "Knowing the steps but not when to use them."
+      action: "Six weeks: one unit a week in Explain Mode, a timed Saturday exam, Revise on what it flagged."
+      outcome: "On exam day he recognises the rate problem and sets it up before calculating; the score is his own work, not promised by the platform."
+    takeaway: "Understanding when to use a rule is what free-response questions test."
+    cta: "Describe the calculus unit that scares you most and start its first subtopic tonight."
+    notes: "Do not use College Board question wording. Do not claim a score or a pass."
+
+  - id: g12-ap-statistics-guessing-to-reasoning
+    status: idea
+    capability: quiz-mode
+    approach: myth versus reality
+    audience: Grade 12 students in AP Statistics
+    challenge: "Destiny, 17, believes statistics is 'just formulas' and memorises them, but loses points explaining what a confidence interval actually means."
+    hook: "Her teacher's comment in red: 'Correct number. Interpretation?'"
+    features:
+      - {name: Quiz Mode, helps: "\"I don't know\" instead of guessing, and asking why an answer is wrong, on inference and sampling subtopics."}
+      - {name: Explain Mode > Ask, helps: "Check me and Help me remember on the wording of an interpretation."}
+      - {name: Talk to This, helps: "She explains a p-value out loud and the tutor replies aloud with what is missing."}
+      - {name: Progress, helps: "Each subtopic shows Solid, Shaky or Needs revision, so she sees that interpretation, not calculation, is her gap."}
+    outline:
+      challenge: "Myth: statistics is memorising formulas."
+      action: "Reality: she practises saying what each result means in context, out loud and in quizzes."
+      outcome: "Her written interpretations get full credit on the next unit test."
+    takeaway: "In statistics, the sentence after the number is where the marks are."
+    cta: "Take a quiz on inference and press \"I don't know\" every time you're not sure."
+    notes: "Do not cite exam pass rates as LearningClarity results."
+
+  - id: g12-ap-physics-free-body-podcast
+    status: idea
+    capability: visualize
+    approach: before and after
+    audience: Grade 12 students in AP Physics 1 or a first physics course
+    challenge: "Owen, 18, gets Newton's laws in words but draws the wrong forces on every free-body diagram."
+    hook: "A box on a ramp, three arrows, and every one of them pointing the wrong way."
+    features:
+      - {name: Upload material, helps: "He photographs his class notes and teacher's handouts page by page; the topic follows their headings."}
+      - {name: Visualize, helps: "Illustration of forces on an incline, and Watch a video for a short clip played in the lesson."}
+      - {name: AI podcasts, helps: "A subtopic episode on friction and normal force for the bus to school."}
+      - {name: Revise, helps: "After a quiz, Revise marks the lesson pages covering the questions he missed."}
+    outline:
+      challenge: "Before: memorised equations, wrong pictures."
+      action: "Two weeks rebuilding the picture first, then the equation."
+      outcome: "After: he draws the forces before he writes anything, and his lab partner starts asking him."
+    takeaway: "In physics, draw it right and the equation follows."
+    cta: "Photograph tonight's physics notes and turn them into a topic."
+    notes: "Visualize offers only Illustration and Watch a video; never diagrams or charts. Uploading photos is web-only for now."
+
+  - id: g12-ap-chemistry-stoichiometry-parent
+    status: idea
+    capability: supervision
+    approach: two perspectives (parent and teenager)
+    audience: Parents of grade 12 students taking chemistry
+    challenge: "Camila, 17, is falling behind in AP Chemistry; her father Luis works long hours and can't help with stoichiometry himself."
+    hook: "Luis: 'How's chemistry?' Camila: 'Fine.' The progress report the next morning: two subtopics marked Needs revision."
+    features:
+      - {name: Supervision, helps: "Camila invites her father; nothing is shared until he accepts. Weekly email reports in his chosen time zone."}
+      - {name: Revise all, helps: "She works through every weak subtopic in one session."}
+      - {name: Exam Mode, helps: "A timed exam on the unit; he is notified if she earns a certificate."}
+      - {name: Languages, helps: "Luis reads the report in Spanish, his app language, while Camila studies in English."}
+    outline:
+      challenge: "A parent who wants to help without becoming the tutor."
+      action: "She studies; he reads the weekly report and asks one specific question at dinner."
+      outcome: "The conversation changes from 'fine' to 'moles still confuse me', and she gets help from her teacher on the right thing."
+    takeaway: "Parents don't have to know chemistry to ask the right question."
+    cta: "Invite a parent or mentor to follow your progress this week."
+    notes: "Reports are written in the supervisor's app language. Do not mention medical or chemical hazards beyond school content."
+
+  - id: g12-apush-essay-podcast-commute
+    status: idea
+    capability: podcasts
+    approach: diary (two weeks of bus rides)
+    audience: Grade 12 students in AP US History and other essay-heavy history courses
+    challenge: "Aaliyah, 17, has a part-time job and a 40-minute bus ride; she can't keep the periods and their causes straight for the essay questions."
+    hook: "Period 5, the causes of the Civil War, and a shift at 4 PM."
+    features:
+      - {name: Describe Topic, helps: "She describes the periods she struggles with and the skill she needs: using evidence in an argument."}
+      - {name: AI podcasts, helps: "A host and an expert guest talk through each period; saved episodes replay on the bus."}
+      - {name: Explain Further > Connect, helps: "Links a period to the one before it, the thread essay questions ask about."}
+      - {name: Notes and PDF, helps: "Key points collected in 'Your notes and answers', downloaded as her review notebook."}
+    outline:
+      challenge: "Too many dates, too little time."
+      action: "Listen on the bus, read and note in the evening, one quiz per period on the weekend."
+      outcome: "Her practice essay links causes across two periods; her teacher marks the argument, not just the facts."
+    takeaway: "History essays reward connections; listening first frees the evenings for writing."
+    cta: "Turn the history period you know least into a podcast episode for tomorrow's commute."
+    notes: "Keep historical content neutral and factual; no political opinions."
+
+  - id: g12-ap-biology-cell-processes-streak
+    status: idea
+    capability: streaks-achievements
+    approach: small habit, big change (eight weeks)
+    audience: Grade 12 students in AP Biology
+    challenge: "Tyler, 18, plays varsity basketball and keeps cramming cellular respiration and photosynthesis the night before every test."
+    hook: "Game night, a biology test at 8 AM, and the Krebs cycle written on his hand."
+    features:
+      - {name: Streaks, helps: "Twenty minutes a day, a streak reminder after practice; longest streak as a personal best."}
+      - {name: Visualize, helps: "Illustration of the electron transport chain he can enlarge."}
+      - {name: Quiz Mode, helps: "Short quizzes with \"I don't know\"; Quiz Veteran after ten."}
+      - {name: Review list, helps: "What he missed comes back on the date of the next review."}
+    outline:
+      challenge: "Cramming that works for one test and vanishes by the exam."
+      action: "Eight weeks of short daily sessions; a broken streak during a tournament and a restart."
+      outcome: "In the final review the early units are still Solid; he studies new material instead of relearning old."
+    takeaway: "Twenty minutes a day beats four hours the night before."
+    cta: "Start a streak tonight with one 20-minute subtopic."
+    notes: "Achievements listed must come from capabilities.yml."
+
+  - id: g12-sat-math-section-timed
+    status: idea
+    capability: exam-mode
+    approach: countdown (four weeks)
+    audience: Grade 12 students retaking a college admission test (SAT or ACT)
+    challenge: "Jasmine, 17, scored well in reading but her math section held her back; she retakes the test in four weeks."
+    hook: "Her score report on the kitchen table, and one line circled: Math."
+    features:
+      - {name: Describe Topic, helps: "She describes the math areas from her score report: linear equations, ratios, and problem-solving with data."}
+      - {name: Exam Mode, helps: "Timed exams, Medium then Hard, with the number of questions she chooses."}
+      - {name: Learning insights, helps: "Each result names strong areas and the ones needing attention."}
+      - {name: Revise, helps: "Revise all before every new exam."}
+    outline:
+      challenge: "A gap in one section and a fixed date."
+      action: "Four weeks: two timed exams a week, revising every weak subtopic in between."
+      outcome: "On test day the timing feels familiar; the result is hers, not promised by the platform."
+    takeaway: "Practise against the clock you'll face."
+    cta: "Set up a timed exam on your weakest math area this week."
+    notes: "SAT is a College Board trademark and ACT belongs to ACT, Inc.: name them only descriptively, never imply affiliation or official questions, never promise a score."
+
+  - id: g12-english-language-in-second-language
+    status: idea
+    capability: languages
+    approach: the one hard question
+    audience: Grade 12 students who study in English as a second language
+    challenge: "Andre, 17, moved to the US from Haiti two years ago; he understands rhetorical analysis in French but loses it when the prompt is in English."
+    hook: "'Analyze the rhetorical choices the author makes…' and he doesn't know what 'rhetorical choices' means."
+    features:
+      - {name: Languages, helps: "He studies the concepts in French first, then the same topic in English."}
+      - {name: Explain Mode > Simplify, helps: "Simplify on an English model essay, step by step."}
+      - {name: Talk to This, helps: "He rehearses his analysis aloud in English; the tutor replies in the topic's language."}
+    outline:
+      challenge: "The one hard question: what does the prompt actually ask?"
+      action: "Concept in French, practice in English, three essays in a month."
+      outcome: "He writes the thesis before the clock starts to worry him."
+    takeaway: "Understand it in your strongest language, then practise in the language of the exam."
+    cta: "Create the same topic in your home language and in English, and compare."
+    notes: "Explanations are always in the formal standard form of the chosen language. Haitian Creole is not an app language; use French."
+
+  # ---------- US freshman and sophomore gateway courses (added 7 Dec 2026, Maher) ----------
+  # Context for writers (do not present as LearningClarity results): gateway courses with the highest D, F and
+  # withdrawal rates are typically college algebra, Calculus I and II, General Chemistry I, introductory statistics,
+  # introductory accounting, introductory biology and physics (Gardner Institute; EAB; university gateway-course
+  # reports). Organic chemistry is the classic sophomore hurdle for pre-med students. Never name a real university
+  # as the character's school, never promise a grade, and keep characters' results their own.
+  - id: fr-calculus-1-placement-gap
+    status: idea
+    capability: revise
+    approach: before and after
+    audience: College freshmen in Calculus I
+    challenge: "Riley, 18, placed into Calculus I but her algebra is rusty; she failed the first midterm because of algebra, not calculus."
+    hook: "Midterm 1 returned: 54. Every lost point circled next to a sign error or a fraction."
+    features:
+      - {name: Upload material, helps: "She uploads the course syllabus and lecture slides; the topic follows their structure."}
+      - {name: Describe Topic, helps: "A second topic for the algebra she is missing: exponents, fractions, factoring."}
+      - {name: Revise, helps: "After each quiz, Revise marks the pages covering her missed questions."}
+      - {name: Exam Mode, helps: "A timed practice exam a week before Midterm 2."}
+    outline:
+      challenge: "Before: calculus built on shaky algebra."
+      action: "Two weeks fixing algebra first, then the derivative rules."
+      outcome: "After: Midterm 2 errors are calculus errors she can now see; she decides to stay in the course."
+    takeaway: "Sometimes the course you're failing isn't the subject you need to study."
+    cta: "Upload your syllabus and find the prerequisite you're missing."
+    notes: "Do not invent a grade improvement figure beyond the character's own scores."
+
+  - id: fr-general-chemistry-moles-study-group
+    status: idea
+    capability: sharing
+    approach: two perspectives (group chat)
+    audience: Freshmen in General Chemistry I
+    challenge: "Four first-year roommates in General Chemistry, from a pre-nursing student to an engineer, panic before the stoichiometry exam."
+    hook: "Group chat, 11:48 PM: 'does anyone actually get limiting reagents??'"
+    features:
+      - {name: Upload material, helps: "Isaiah uploads the professor's lecture slides; the topic matches the course."}
+      - {name: Sharing, helps: "He shares the topic by email; each friend gets an independent copy and their own progress."}
+      - {name: Quiz Mode, helps: "Each takes a quiz; the breakdowns show they're stuck on different things."}
+      - {name: Talk to This, helps: "Zoe explains limiting reagents aloud before she explains them to the group."}
+    outline:
+      challenge: "Same course, four different gaps."
+      action: "One shared topic, separate progress, one group session where each teaches the subtopic they mastered."
+      outcome: "They walk into the exam knowing which question type each of them used to miss."
+    takeaway: "Study together, but measure separately."
+    cta: "Share your chemistry topic with one classmate tonight."
+    notes: "Only content you created can be shared; shared copies cannot be shared onward."
+
+  - id: so-organic-chemistry-mechanisms
+    status: idea
+    capability: explain-mode
+    approach: countdown (three weeks)
+    audience: Sophomores in Organic Chemistry, especially pre-med students
+    challenge: "Kayla, 19, a pre-med sophomore, memorised reactions for General Chemistry and is drowning in Organic Chemistry, where mechanisms can't be memorised."
+    hook: "Exam 2 in three weeks, 40 reactions on flashcards, and a professor who said 'understand the arrows, don't memorise them'."
+    features:
+      - {name: Upload material, helps: "She uploads the lecture slides; subtopics follow the slide titles."}
+      - {name: Explain Further > Why it works, helps: "Why a nucleophile attacks where it does, instead of a reaction to memorise."}
+      - {name: Visualize, helps: "An Illustration of a reaction step she can enlarge, or a short video played in the lesson."}
+      - {name: Exam Mode, helps: "Hard, timed exams on mechanisms, with a full question review."}
+    outline:
+      challenge: "Memorising stops working."
+      action: "Three weeks: one mechanism family a day, Why it works first, a timed exam each weekend."
+      outcome: "On Exam 2 she works out a reaction she never saw before; the grade is her own."
+    takeaway: "In organic chemistry, understanding why is faster than memorising what."
+    cta: "Upload this week's organic chemistry slides and ask 'Why it works' on the first mechanism."
+    notes: "Visualize offers only Illustration and Watch a video. Keep content to coursework; no lab procedures or hazardous synthesis."
+
+  - id: fr-intro-statistics-non-math-major
+    status: idea
+    capability: explain-mode
+    approach: myth versus reality
+    audience: Freshmen and sophomores taking a required statistics course outside math
+    challenge: "Brandon, 19, a communications major, thinks he's 'not a math person' and has put off required statistics until sophomore year."
+    hook: "Registration closes Friday, and statistics is the last requirement he hasn't touched."
+    features:
+      - {name: Describe Topic, helps: "He chooses 'New to me' so every lesson starts from zero."}
+      - {name: Explain Further > Real-world use, helps: "Polls, ratings and A/B tests from his own field."}
+      - {name: Play with this chart, helps: "He changes a chart in the lesson himself to see what a larger sample does; free, no AI."}
+      - {name: Quiz Mode, helps: "Low-pressure practice with \"I don't know\"."}
+    outline:
+      challenge: "Myth: some people just aren't math people."
+      action: "Reality: three weeks of lessons written for a beginner before the semester starts."
+      outcome: "He starts the course already knowing the vocabulary; the first quiz is the first math test he hasn't dreaded."
+    takeaway: "Starting at your real level is not starting behind."
+    cta: "Describe the course you're avoiding and choose 'New to me'."
+    notes: "Play with this chart is a lesson feature, not part of Visualize."
+
+  - id: fr-intro-accounting-business-major
+    status: idea
+    capability: quiz-mode
+    approach: the one hard question
+    audience: Business freshmen in Introduction to Financial Accounting
+    challenge: "Leah, 18, a business freshman, can recite debits and credits but can't say why the balance sheet must balance."
+    hook: "Her TA asks one question in recitation: 'So where did the cash go?' Silence."
+    features:
+      - {name: Upload material, helps: "She uploads the textbook chapter as a PDF; the subtopics follow its headings."}
+      - {name: Quiz Mode, helps: "Ask why an answer is correct or incorrect on every journal entry."}
+      - {name: Talk to This, helps: "She talks a transaction through, out loud, from start to statement."}
+      - {name: Learning insights, helps: "Quiz insights point to adjusting entries as her weak area."}
+    outline:
+      challenge: "Rules without the reason."
+      action: "Every quiz question followed by 'why', and one transaction explained aloud each evening."
+      outcome: "Next recitation, she answers the TA's question and follows the cash through three accounts."
+    takeaway: "Accounting makes sense once every entry has a 'because'."
+    cta: "Upload your accounting chapter and ask 'why' on every quiz answer."
+    notes: "Password-protected PDFs cannot be read; scanned PDFs can."
+
+  - id: so-calculus-2-series-exam
+    status: idea
+    capability: exam-mode
+    approach: countdown (ten days)
+    audience: Engineering and science sophomores in Calculus II
+    challenge: "Caleb, 19, an engineering sophomore, aced Calculus I but series and convergence tests feel like guessing which test to use."
+    hook: "Ten days to the final, and a page of seven convergence tests with no idea which one goes first."
+    features:
+      - {name: Describe Topic, helps: "He describes the series unit and 'I know the tests but not when to use them'."}
+      - {name: Explain Further > Limits & mistakes, helps: "When each test fails, and the mistakes students make."}
+      - {name: Exam Mode, helps: "Random-difficulty timed exams so he can't predict the test needed."}
+      - {name: Revise all, helps: "Every weak subtopic, one after another, the night before."}
+    outline:
+      challenge: "Knowing every tool, not knowing which to pick."
+      action: "Ten days: one test a day, then mixed exams on Random."
+      outcome: "On the final he picks a test in seconds and spends his time on the algebra."
+    takeaway: "Mixed practice teaches you to choose; blocked practice only teaches you to repeat."
+    cta: "Set a Random-difficulty exam on your hardest unit."
+    notes: "Do not promise a grade."
+
+  - id: fr-intro-biology-pre-nursing-anatomy
+    status: idea
+    capability: listen
+    approach: diary (one week of clinical shifts)
+    audience: Pre-nursing and allied-health students in Anatomy and Physiology
+    challenge: "Bianca, 20, a sophomore pre-nursing student, works weekend shifts as a nursing assistant and has to learn the muscular and nervous systems for a gateway exam that decides her program application."
+    hook: "Saturday, 6 AM shift change, and an anatomy exam on Monday that decides whether she can apply to nursing school."
+    features:
+      - {name: Upload material, helps: "Photos of her lab manual pages become a topic that follows its chapters."}
+      - {name: Listen, helps: "Explanations read aloud on her drive to work."}
+      - {name: Visualize, helps: "Illustrations labelled in English, enlarged to see each muscle group."}
+      - {name: Quiz Mode, helps: "Ten-minute quizzes on breaks, with \"I don't know\" instead of guessing."}
+    outline:
+      challenge: "A high-stakes course and a full work schedule."
+      action: "A week of listening on the drive, quizzing on breaks and revising at night."
+      outcome: "She walks into the exam knowing which systems are Solid; the result and the application are hers."
+    takeaway: "Short, honest practice fits into a working week."
+    cta: "Photograph one lab manual chapter and turn it into a topic."
+    notes: "Course content only; no medical advice. Uploading photos is web-only for now."
+
+  - id: fr-intro-programming-cs1
+    status: idea
+    capability: talk-to-this
+    approach: before and after
+    audience: Freshmen in an introductory programming course
+    challenge: "Darius, 18, copies code that works from examples but can't explain what a loop or a function call actually does, and the midterm is on paper."
+    hook: "Midterm instructions: 'Trace this code by hand and write the output.' No laptop."
+    features:
+      - {name: Describe Topic, helps: "He describes the course and that he needs to trace code by hand."}
+      - {name: Explain Further > Worked example, helps: "A loop traced line by line."}
+      - {name: Talk to This, helps: "He explains a recursive function aloud; the tutor asks what happens on the next call."}
+      - {name: Quiz Mode, helps: "Questions on what a snippet prints, with why an answer is wrong."}
+    outline:
+      challenge: "Before: code that runs but isn't understood."
+      action: "Two weeks of tracing by hand and explaining aloud."
+      outcome: "After: on the paper midterm he traces the loop and finds the off-by-one error himself."
+    takeaway: "If you can explain your code out loud, you understand it."
+    cta: "Explain your last assignment out loud to Talk to This."
+    notes: "LearningClarity teaches concepts; do not claim it writes or runs code."
+
+  - id: fr-college-algebra-returning-adult
+    status: idea
+    capability: learning-plans
+    approach: countdown (one semester)
+    audience: Adult freshmen returning to college who must pass college algebra
+    challenge: "Sophie, 34, starts community college after ten years in retail; college algebra is the gateway course between her and a nursing program."
+    hook: "Placement test results: one level below college algebra, and a semester to catch up."
+    features:
+      - {name: AI Learning Plans, helps: "A plan from pre-algebra to college algebra, with courses in the suggested order."}
+      - {name: Progress, helps: "Mastery at every level, so she sees the plan moving."}
+      - {name: Streaks, helps: "Fifteen minutes after her children's bedtime, every day."}
+      - {name: Exam Mode, helps: "An exam on each course before the next starts."}
+    outline:
+      challenge: "A gap of ten years and a semester to close it."
+      action: "A learning plan worked in order, a course every few weeks."
+      outcome: "She enters college algebra the following term at the right level; passing it is her work."
+    takeaway: "A long gap closes one course at a time."
+    cta: "Ask for a learning plan from where you are to the course you need."
+    notes: "Do not cite DFW statistics as product results. Ownership of the outcome stays with the character."
+
+  - id: fr-microeconomics-graphs-language
+    status: idea
+    capability: podcasts
+    approach: two perspectives (international student and roommate)
+    audience: International freshmen in Principles of Microeconomics
+    challenge: "Ava, 18, from the US, and her roommate Lily, 18, from Brazil, both struggle with supply-and-demand graphs, for different reasons: Ava with the math, Lily with the English terms."
+    hook: "'Shift or movement along the curve?' Both answered wrong, for different reasons."
+    features:
+      - {name: Languages, helps: "Lily creates the topic in Portuguese first, then in English; Ava in English."}
+      - {name: Play with this chart, helps: "Each changes the chart in a lesson to see a shift; free, no AI."}
+      - {name: AI podcasts, helps: "An episode on elasticity for the walk to class; voices are optimised for English, so Lily's Portuguese one may carry a slight accent."}
+      - {name: Quiz Mode, helps: "The same quiz, two different weak spots."}
+    outline:
+      challenge: "Two students, two reasons for the same wrong answer."
+      action: "One topic, two languages, one shared evening of explaining graphs to each other."
+      outcome: "Both get the shift question right on the midterm, each for their own reason."
+    takeaway: "Find out why you got it wrong before you study more."
+    cta: "Take a quiz and read why each answer was wrong."
+    notes: "Explanations use the formal standard form of the chosen language. Play with this chart is not part of Visualize."
+
+  # ---------- LearningClarity as the tutor: the value of replacing paid private tutoring (added 7 Dec 2026, Maher) ----------
+  # Be fair to human tutors: never mock them or claim LearningClarity is "better than a teacher". The angle is access,
+  # cost, availability and honest measurement. Prices only from capabilities.yml (subscription); compare only with the
+  # family's own stated tutoring cost, never an invented market rate.
+  - id: tutor-cost-family-two-kids
+    status: idea
+    capability: subscription
+    approach: before and after
+    audience: Parents paying for private tutoring for more than one child
+    challenge: "Natalie, a single mother of two, pays for weekly maths and science tutoring for her 15-year-old and 12-year-old and can no longer afford both."
+    hook: "The tutor's invoice on the fridge, next to the electricity bill, and a choice about which child loses their lessons."
+    features:
+      - {name: Monthly plans, helps: "One plan priced per month from $3.99 (Bronze), with the allowance used shown as a percentage and every feature labelled when it uses it."}
+      - {name: Explain Mode, helps: "Lessons written for each child's age and the familiarity level chosen when the topic is created."}
+      - {name: Supervision, helps: "Weekly email reports on each child's progress, quizzes and exams."}
+      - {name: Quiz and Exam Mode, helps: "Results show what each child really knows, not just time spent in a lesson."}
+    outline:
+      challenge: "Before: one hour a week each, paid by the hour, and no record between sessions."
+      action: "Both children study on LearningClarity every evening; she reads one report each Sunday."
+      outcome: "After: both children keep learning, and she knows which subtopic each one is stuck on; the family keeps one tutor session a month for exam season, by choice."
+    takeaway: "Support that is there every evening, and a report that tells you where it is working."
+    cta: "Try the free first week with each child's hardest subject."
+    notes: "Use only the family's own tutoring cost; do not invent market tutoring rates. Do not disparage tutors. Prices in US dollars as in capabilities.yml."
+
+  - id: tutor-the-question-at-10pm
+    status: idea
+    capability: talk-to-this
+    approach: diary (one week of homework nights)
+    audience: Secondary-school students whose questions come after the tutor has gone
+    challenge: "Gabriel, 16, has a tutor on Tuesdays, but his physics questions come up on Thursday night, alone with his homework."
+    hook: "Thursday, 10:14 PM, problem 6, and the next tutoring session is five days away."
+    features:
+      - {name: Talk to This, helps: "A live voice conversation with an AI tutor about the material he is studying, at any hour; the tutor replies aloud."}
+      - {name: Explain Mode > Ask, helps: "His own question about the lesson, answered right under the text, with Check me."}
+      - {name: Knowledge Checks, helps: "Try another question after a wrong answer."}
+      - {name: Notes and PDF, helps: "Everything he asked saved in 'Your notes and answers'."}
+    outline:
+      challenge: "Questions arrive when no tutor is there."
+      action: "A week of homework nights where each question is answered when it comes up."
+      outcome: "By the weekend his homework is done without the Tuesday backlog; he decides with his parents that the app can carry the week."
+    takeaway: "Help that is available when the question comes up changes how much you finish."
+    cta: "Open Talk to This the next time you're stuck on homework."
+    notes: "Do not claim the AI is always right; the student checks answers with his teacher when unsure. Do not disparage tutors."
+
+  - id: tutor-patient-without-judgement
+    status: idea
+    capability: explain-mode
+    approach: the one hard question
+    audience: Students too embarrassed to ask a tutor the same question twice
+    challenge: "Mila, 14, nods when her tutor asks 'does that make sense?' because she's embarrassed to admit she's lost again on fractions."
+    hook: "'Does that make sense?' 'Yes.' It didn't, for the third week running."
+    features:
+      - {name: Explain Mode > Simplify, helps: "Rewrites the same page in simpler words as many times as she needs."}
+      - {name: Explain Further, helps: "Worked example and Real-world use, one option after another."}
+      - {name: Quiz Mode, helps: "\"I don't know\" is a normal answer, not an admission."}
+      - {name: Supervision, helps: "Her mother sees what is Shaky without Mila having to say it."}
+    outline:
+      challenge: "The one hard question: 'does that make sense?'"
+      action: "Two weeks of asking for the same explanation in different ways, without anyone watching."
+      outcome: "She answers her teacher's question in class, the first time she's put her hand up in maths this year."
+    takeaway: "Learning goes faster when you can admit you don't understand yet."
+    cta: "Select the sentence that confuses you and press Simplify."
+    notes: "Character is 14: keep fully school-appropriate; parent has a role via supervision. Do not disparage tutors."
+
+  # ---------- Home schooling (added 7 Dec 2026, Maher) ----------
+  # Do not give legal advice on home-schooling rules, which differ by country and state; say families should follow
+  # local requirements. LearningClarity certificates are not accredited qualifications.
+  - id: homeschool-curriculum-for-two-ages
+    status: idea
+    capability: learning-plans
+    approach: two perspectives (parent and child)
+    audience: Home-schooling parents teaching children of different ages
+    challenge: "Elena home-schools her daughters, Ruby (9) and Nora (13), and spends every evening building two separate lesson plans."
+    hook: "Sunday, 9 PM: two notebooks, two grade levels, and a week of lessons still to plan."
+    features:
+      - {name: AI Learning Plans, helps: "A plan for each daughter, courses in the suggested order, built around Elena's goals for the year."}
+      - {name: Explain Mode, helps: "Explanations adapted to each child's age and the level chosen when the plan is created."}
+      - {name: Progress, helps: "Mastery at every level: plan, course, topic and subtopic."}
+      - {name: Supervision, helps: "A weekly report per child for Elena's own records."}
+    outline:
+      challenge: "One parent, two curricula."
+      action: "Elena sets each plan once; mornings each daughter studies her own course, afternoons are for projects together."
+      outcome: "Sunday evenings go to reading the reports and planning trips, not lesson plans."
+    takeaway: "Let the platform carry the structure so you can teach the parts only you can."
+    cta: "Create one learning plan for one child's year."
+    notes: "Follow local home-schooling requirements; no legal advice."
+
+  - id: homeschool-records-and-certificates
+    status: idea
+    capability: certificates
+    approach: countdown (end of the school year)
+    audience: Home-schooling families who must keep records of learning
+    challenge: "Samir home-schools his 15-year-old son Jonah and needs to show what Jonah has covered and mastered at the end of the year."
+    hook: "A reminder in his calendar: annual review in three weeks. A shoebox of worksheets."
+    features:
+      - {name: Exam Mode, helps: "A formal exam on each course, with a full question review and mastery level."}
+      - {name: Certificates, helps: "Qualifying results earn a certificate; Samir, as supervisor, is notified."}
+      - {name: Supervision reports, helps: "Topic, course and plan progress plus recent quizzes and exams, by email, all year."}
+      - {name: Download my notebook, helps: "Jonah's lessons and notes as a PDF portfolio."}
+    outline:
+      challenge: "A year of learning, no organised evidence."
+      action: "Three weeks: an exam per course, certificates where earned, notebooks downloaded."
+      outcome: "Samir brings a folder of reports, exam reviews and notebooks to the review."
+    takeaway: "Evidence of learning is easiest to keep when it's collected as you go."
+    cta: "Set a weekly progress report for your home-schooled learner."
+    notes: "Certificates are not accredited qualifications; do not claim they satisfy any authority. Follow local requirements."
+
+  - id: homeschool-family-language
+    status: idea
+    capability: languages
+    approach: small habit, big change (one term)
+    audience: Expat and bilingual home-schooling families
+    challenge: "The Haddad family moved to Spain for work; they home-school Zaid, 11, in English while he learns Spanish, and want his Arabic schooling to continue too."
+    hook: "Three languages at the dinner table, and a science lesson nobody can teach in all three."
+    features:
+      - {name: Languages, helps: "Science in English, Spanish practice in Spanish, and one topic a week in Arabic; seven app languages."}
+      - {name: AI podcasts, helps: "An Arabic episode for the car; voices are optimised for English, so other languages may carry a slight accent."}
+      - {name: Talk to This, helps: "He talks through a lesson aloud; the tutor replies in the topic's language."}
+      - {name: Supervision, helps: "His grandmother reads the reports in Arabic, right-to-left."}
+    outline:
+      challenge: "A child between three languages."
+      action: "A term of one subject per language, the same routine every week."
+      outcome: "At the end of term Zaid explains the water cycle to his grandmother in Arabic on a video call."
+    takeaway: "Home school can follow the languages your family lives in."
+    cta: "Create one topic in your family's home language this week."
+    notes: "Explanations use the formal standard form of each language."
