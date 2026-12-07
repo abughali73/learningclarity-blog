@@ -510,29 +510,33 @@ ideas:
     cta: "Open your first topic and try a whole section using only your keyboard and Listen."
     notes: "Say only what the facts state (keyboard navigation, labelled interactive elements, strong contrast, web accessibility best practices, Listen). Do not claim compliance with a named standard such as WCAG or certification."
 
-  # Young professionals mastering new skills fast to grow in their careers (added 7 Dec 2026).
-  # Skill themes come from LinkedIn's Skills on the Rise 2026 (AI implementation, operational efficiency, AI business
-  # strategy, stakeholder communications, financial operations, people management, revenue growth, risk and compliance)
-  # and the WEF Future of Jobs reports (AI literacy, cybersecurity, analytical thinking, environmental stewardship).
-  # Use these themes only as story context; never cite them as statistics in a post.
+  # Young professionals mastering new skills fast to grow in their careers (added 7 Dec 2026, reworked the same day).
+  # Every idea follows the learning loop in STORY_GUIDE.md: create the topic (your own material or a description of the
+  # skill) > learn by reading in Explain Mode, listening to an AI podcast or talking it through with Talk to This > Quiz Mode feedback > Revise > an exam, ideally days later, to check what was retained.
+  # Skill themes come from LinkedIn's Skills on the Rise 2026 and the WEF Future of Jobs reports; use them only as story
+  # context, never as statistics in a post.
 
   - id: ai-literacy-revise-myth
     status: idea
     capability: revise
     approach: myth versus reality
     audience: Young professionals asked to lead on AI at work
+    topic_source: describe
     challenge: "Aylin, 26, a marketing coordinator, is asked by her head of marketing to draft the team's first one-page guidelines for using AI tools responsibly, for a team meeting in two weeks."
     hook: "'You use these tools more than anyone here,' Greta said. 'So you write the rules.'"
     features:
-      - {name: Describe Topic, helps: "She describes her situation and gets a topic on AI basics, data privacy at work and responsible use, with subtopics to focus on."}
-      - {name: Quiz Mode, helps: "Her first quiz, with the honest \"I don't know\" option, shows that using AI tools daily is not the same as understanding them."}
-      - {name: Revise, helps: "Each weak area has a Revise button: the saved lesson reopens with the pages behind her missed questions marked, then new questions with instant feedback; Revise all works through every weak subtopic."}
-      - {name: Review list, helps: "The Review list on her dashboard collects what she missed, with the date of the next review."}
+      - {name: Describe Topic, helps: "She types her real situation and gets a topic on AI basics, data privacy at work and responsible use, then chooses the subtopics to focus on."}
+      - {name: Explain Mode, helps: "Page by page at her own pace; Ask answers her own questions and Check me tests one point at a time."}
+      - {name: Quiz Mode feedback, helps: "Her first quiz, with \"I don't know\" instead of guessing, a breakdown of correct, incorrect and I don't know answers, and the reason each answer is right or wrong, shows that using the tools daily is not the same as understanding them."}
+      - {name: Revise, helps: "Revise all works through every weak subtopic: the saved lesson with the pages behind her missed questions marked, then new questions with instant feedback; half or more right brings a subtopic back to good standing."}
+      - {name: Exam Mode, helps: "A week later, an exam on the whole topic shows what she has kept: score, full question review and an AI performance summary of strengths and areas to revisit."}
+      - {name: "AI podcasts (instead of reading)", helps: "She turns the privacy subtopic into a two-voice episode, a host and an expert guest, for her commute; it is saved, so she replays it before the exam."}
+      - {name: "Talk to This (instead of reading)", helps: "In a few short voice calls she explains her draft rules out loud to the live tutor, speaking or typing, and it always replies aloud; she keeps the transcript."}
     outline:
       challenge: "Everyone assumes she is the expert because she uses the tools every day."
-      action: "A quiz before reading anything, Revise all on the weak subtopics, and the Review list every other morning for two weeks."
-      outcome: "She writes the guidelines herself and answers the team's questions about what not to paste into a tool; the guidelines are her own work, LearningClarity helped her understand the ideas behind them."
-    takeaway: "Using a tool often is not the same as understanding it; a quiz shows the difference in ten minutes."
+      action: "A quiz before any reading, lessons on the weak subtopics, Revise all, the Review list every other morning, then an exam a week later, the day before she writes the guidelines."
+      outcome: "The exam shows Solid where she used to be Shaky; she writes the guidelines herself and answers the team's questions. The guidelines are her work; LearningClarity helped her understand the ideas behind them."
+    takeaway: "Feeling familiar is not knowing; a quiz shows the gap and an exam a week later shows what stayed."
     cta: "Take a five-question quiz on the topic you think you already know, and press Revise on whatever comes back Shaky."
     notes: "Revise and the Review list are in the web app for now. Do not present the guidelines as legal or compliance advice, and do not name real AI products or companies."
 
@@ -541,211 +545,253 @@ ideas:
     capability: upload-material
     approach: countdown (ten days)
     audience: Early-career finance staff taking on a new reporting task
+    topic_source: upload
     challenge: "Tobias, 24, a junior finance analyst, takes over the weekly cash report when a colleague goes on parental leave, and the first one is due in ten days."
     hook: "The handover was one sentence long: 'It's all in the manual.' The manual was 46 pages."
     features:
-      - {name: Upload Resources, helps: "He uploads the team's own Word reporting guide (his manager agrees), and the subtopics follow its headings, using its own examples."}
-      - {name: Explain Mode, helps: "Page by page, with Simplify on the dense passages and Explain Further's Worked example when a reconciliation step is abstract."}
-      - {name: Ask, helps: "He asks his own questions about the lesson and uses Check me to see if he really understood."}
-      - {name: Download my notebook, helps: "His Key point and Confusing highlights and notes download with the lesson as a PDF, which he takes to a short session with his manager."}
+      - {name: Upload Resources, helps: "He uploads the team's own Word reporting guide (his manager agrees); the subtopics follow its headings and the lessons use its own examples."}
+      - {name: Explain Mode, helps: "Simplify on the dense passages, Explain Further's Worked example on a reconciliation step, and Key point and Confusing highlights collected in his notes."}
+      - {name: Quiz Mode feedback, helps: "A short quiz after each chapter; he asks why a wrong answer is wrong, and the personalised insights give tips on how to improve."}
+      - {name: Revise, helps: "The saved lesson reopens with the pages behind his missed questions marked, then new questions, one per screen."}
+      - {name: Exam Mode, helps: "On day 9, a timed exam on the whole manual, Random difficulty, as a final check before the first report."}
+      - {name: "AI podcasts (instead of reading)", helps: "On the tram he listens to a subtopic-level episode on the chapter he will read that evening; an AI job complete notification tells him when it is ready."}
     outline:
-      challenge: "A real deadline, a manual written for someone who already knew the job."
-      action: "Ten evenings, one chapter of the manual at a time, with the Confusing highlights saved for his manager."
-      outcome: "His first cash report goes out on time with two corrections from his manager instead of twenty; the report is his work, LearningClarity helped him understand the manual."
-    takeaway: "Learn from the material your job actually uses, and bring precise questions, not a general panic, to your manager."
-    cta: "Upload the first chapter of the manual you were handed and mark what confuses you tonight."
-    notes: "Upload of Word files is in the web app for now. Say he has permission to upload the internal guide. No financial advice, no real company or bank names; LearningClarity never produces his report."
+      challenge: "A real deadline and a manual written for someone who already knew the job."
+      action: "One chapter an evening: lesson, quiz, Revise; on day 9 an exam across every chapter, with the weakest part revised again."
+      outcome: "The exam's performance summary points to one area to revisit; he takes that exact question to his manager. His first cash report goes out on time with two corrections instead of twenty; the report is his own work."
+    takeaway: "Learn from the material your job actually uses, test yourself on it, and bring your manager one precise question."
+    cta: "Upload the first chapter of the manual you were handed and take a five-question quiz on it tonight."
+    notes: "Upload of Word files is in the web app for now. Say he has permission to upload the internal guide. No financial advice and no real company or bank names; LearningClarity never produces his report."
 
   - id: first-leadership-presentation-hard-question
     status: idea
-    capability: talk-to-this
+    capability: describe-topic
     approach: the one hard question
     audience: Young professionals presenting to senior leaders for the first time
+    topic_source: describe
     challenge: "Chiara, 28, a product associate, has to present her team's quarter plan to the directors on Thursday because her manager is travelling."
     hook: "Her slides were ready by Monday. The question she dreaded wasn't on any of them: 'Why should this come before everything else?'"
     features:
-      - {name: Describe Topic, helps: "A topic on presenting to senior stakeholders and prioritising product work, with subtopics she chooses."}
-      - {name: Explain Mode, helps: "Short sections on structuring a recommendation and handling pushback, with Explain Further's Real-world use."}
-      - {name: Talk to This, helps: "Several short voice calls a day: she explains her reasoning out loud and the tutor always replies aloud; she rereads the transcripts to tighten her answers."}
+      - {name: Describe Topic, helps: "She types: 'I'm a product associate presenting our quarter plan to directors on Thursday. Teach me how to prioritise product work and defend a recommendation.' The topic and its subtopics are ready while she finishes her coffee."}
+      - {name: Explain Mode, helps: "Explain Further's Why it works and Limits & mistakes on prioritisation methods; Help me remember for the frameworks she keeps mixing up."}
+      - {name: Quiz Mode feedback, helps: "Quiz results show a mastery level for each subtopic and an assessment with tips; the subtopic on trade-offs comes back Needs revision."}
+      - {name: Revise, helps: "She revises that subtopic twice with new questions until it is back in good standing."}
+      - {name: Exam Mode, helps: "Wednesday night, an untimed exam on the whole topic with a full question review."}
+      - {name: "Talk to This (instead of reading)", helps: "Several short voice calls on the eve of the meeting: she explains her reasoning out loud, the tutor replies aloud, and she rereads the transcript to tighten her answer."}
     outline:
-      challenge: "She knows the plan; she has never defended it out loud to people two levels above her."
-      action: "Three days of short lessons and short spoken rehearsals, each built around the one question she fears."
-      outcome: "A director asks exactly that question; she answers in under a minute, calmly, and the discussion moves on. The plan and the answer are hers."
-    takeaway: "Prepare for the question you fear most, out loud, before the meeting."
-    cta: "Write down the one question you dread in your next meeting and answer it out loud tonight."
-    notes: "Talk to This sessions are short; describe several short calls. The tutor does not role-play a director or score her voice."
+      challenge: "She knows the plan but has never defended it to people two levels above her."
+      action: "Three evenings: describe the topic, learn, quiz, revise the trade-offs subtopic, and an exam the night before."
+      outcome: "A director asks exactly the question she dreaded; she answers in under a minute and the discussion moves on. The plan and the answer are hers."
+    takeaway: "Describe your real situation precisely; the topic you get is only as specific as your description."
+    cta: "Describe the meeting you're preparing for in two sentences and start the first subtopic tonight."
+    notes: "Do not say LearningClarity writes her presentation or role-plays a director."
 
-  - id: security-mentor-supervision-two-voices
+  - id: security-mentor-exam-two-voices
     status: idea
-    capability: supervision
+    capability: exam-mode
     approach: two perspectives (mentee and mentor)
     audience: Early-career IT staff moving into cybersecurity
-    challenge: "Nkechi, 25, on the IT service desk, has been offered a trial move into the security team if she can learn the fundamentals in a quarter."
-    hook: "Pablo's offer came with one condition: 'Show me you're learning every week, not just at the end.'"
+    topic_source: describe
+    challenge: "Nkechi, 25, on the IT service desk, has been offered a trial move into the security team if she can show she has learned the fundamentals within a quarter."
+    hook: "Pablo's offer came with one condition: 'Show me it stuck, not that you read it.'"
     features:
-      - {name: AI Course, helps: "She describes the goal and gets a course of related topics (networks, common threats, incident handling), with a suggested order."}
-      - {name: Supervision, helps: "She invites Pablo, her mentor, by email; once he accepts, he gets a scheduled progress report every two weeks covering her progress, quizzes and exams."}
-      - {name: Inactivity and certificate notifications, helps: "Pablo is notified if she has been inactive, and when she earns a certificate."}
-      - {name: Exam Mode, helps: "An exam on the whole course at the end of the quarter, with an AI performance summary of strengths and areas to revisit."}
+      - {name: AI Course by description, helps: "She describes the goal and gets a course of related topics (networks, common threats, incident handling), with a suggested order."}
+      - {name: Explain Mode and Quiz Mode, helps: "Lessons with Knowledge Checks, then a quiz at the end of each topic, with I don't know and the reason behind each answer."}
+      - {name: Revise, helps: "Every weak subtopic is revised before she moves to the next topic."}
+      - {name: Exam Mode, helps: "A Hard exam on the whole course at the end of the quarter, set several weeks after she finished the first topics, to check retention, with an AI performance summary."}
+      - {name: Supervision, helps: "She invites Pablo as her mentor; his report every two weeks shows her quizzes and exams, and he is notified when she earns a certificate."}
+      - {name: "AI podcasts (instead of reading)", helps: "Topic-level episodes for her bus ride, a host and an expert guest, generated in the background and saved for replay before the exam."}
     outline:
       challenge: "A big new field, a busy mentor, and a decision at the end of the quarter."
-      action: "Alternating scenes: her evening study, and his fortnightly report over coffee that turns into a short, focused conversation."
-      outcome: "The reports make their check-ins specific; at the end of the quarter she earns a certificate for the course, and the decision about the role is Pablo's and hers to make, based on her work in the team."
-    takeaway: "Let someone see your progress regularly; it turns mentoring into specific conversations."
-    cta: "Invite one person you trust to follow your progress, and choose a report every two weeks."
-    notes: "The certificate is named after the course, is not accredited, and can be verified by anyone without an account; it needs an exam of 70% or more, at least 30 questions, covering every subtopic. Do not present it as a security certification or say it qualifies her for the role."
+      action: "Alternating scenes: her evening learn-quiz-revise routine, and his fortnightly report over coffee; a first course exam she narrowly fails, the weak areas revised, then a second exam."
+      outcome: "The second exam earns a certificate for the course; the decision about the role is Pablo's and hers, based on her work in the team."
+    takeaway: "An exam weeks after you learned something is the honest test of whether you know it."
+    cta: "Finish one topic this week, then book yourself an exam on it for the week after."
+    notes: "The certificate is named after the course, is not accredited, and anyone can verify it without an account; it needs 70% or more, at least 30 questions, covering every subtopic. Do not present it as a security certification or say it qualifies her for the role."
 
-  - id: ops-coordinator-process-course-before-after
+  - id: ops-coordinator-procedures-before-after
     status: idea
-    capability: ai-courses
+    capability: upload-material
     approach: before and after
     audience: Young professionals in operations and logistics
+    topic_source: upload
     challenge: "Rafael, 27, an operations coordinator at a parcel depot, is asked to lead a small project to cut delays at the loading bay."
     hook: "Monday 7:10 AM, the same queue of vans, the same shrug from the night shift: 'It's always like this.'"
     features:
-      - {name: AI Course, helps: "He describes the goal and gets a course of topics on process mapping, finding bottlenecks, lean basics and running small improvement trials, with the best order suggested."}
-      - {name: Visualize, helps: "An Illustration of the idea, or a short video played in the lesson, when a concept like flow or waste is abstract."}
-      - {name: Quiz Mode, helps: "A quiz after each topic with a mastery level for each subtopic."}
+      - {name: Upload Resources, helps: "He photographs the depot's printed operating procedures page by page with his phone and adds a link to a web article on process improvement; the content follows the procedures' own structure."}
+      - {name: Explain Mode, helps: "Real-world use and Worked example connect each method to his loading bay; Visualize's Illustration when flow and waste are abstract."}
+      - {name: Quiz Mode feedback, helps: "Quizzes per subtopic with a breakdown and mastery levels; I don't know shows where his habits and the written procedure disagree."}
+      - {name: Revise, helps: "The Review list tells him when to come back to what he missed."}
+      - {name: Exam Mode, helps: "An exam on the whole topic before he presents his plan to the depot manager."}
+      - {name: "Talk to This (instead of reading)", helps: "On his walk round the yard he explains a method out loud to the live voice tutor in short calls, and keeps the transcript."}
     outline:
       challenge: "He is good at firefighting and has never run an improvement project."
-      action: "Six weeks, one course topic every week or so, trying each idea on the loading bay in his own way."
-      outcome: "The same Monday scene, six weeks later: the queue is shorter because of changes he and the crew made; LearningClarity gave him the method, the results are the team's."
-    takeaway: "Learn a method in order, then test one idea at a time on the real problem."
-    cta: "Describe the process you want to improve and start the first topic of your course this week."
-    notes: "Do not invent percentages for the improvement. Visualize offers only Illustration and Watch a video."
+      action: "Six weeks of learn, quiz and revise, trying one idea at a time on the bay, with an exam before the plan review."
+      outcome: "The same Monday scene six weeks later: a shorter queue because of changes he and the crew made. LearningClarity gave him the method; the results are the team's."
+    takeaway: "Your own documents are the best study material, because the questions come from the job you do."
+    cta: "Photograph the procedure you use most and turn it into a topic tonight."
+    notes: "Photo uploads and web links are in the web app for now. Clear, well-lit pages work best. Do not invent percentages for the improvement."
 
-  - id: designer-to-product-manager-plan
+  - id: designer-to-product-manager-quiz-habit
     status: idea
-    capability: learning-plans
+    capability: quiz-mode
     approach: small habit, big change (one quarter)
     audience: Young professionals planning a move into a new role inside their company
+    topic_source: describe
     challenge: "Sanne, 29, a UX designer, wants to apply for an associate product manager role when one opens in the spring."
     hook: "Every roadmap meeting ended the same way: the designers left, and the real decisions started."
     features:
-      - {name: AI Learning Plan, helps: "A full curriculum of courses toward her goal (product discovery, prioritisation, metrics, go-to-market, stakeholder communication), with a suggested order."}
-      - {name: Progress tracking, helps: "Progress at every level, from subtopics to the whole plan, and mastery as Solid, Shaky or Needs revision."}
-      - {name: Streaks, helps: "Twenty minutes before work keeps her current streak going; optional streak reminders."}
+      - {name: AI Learning Plan by description, helps: "She describes the role she wants and gets a plan of courses (discovery, prioritisation, metrics, go-to-market, stakeholder communication), with a suggested order."}
+      - {name: Explain Mode, helps: "Twenty minutes each morning, page by page; the lesson wrap-up suggests her next step."}
+      - {name: Quiz Mode feedback, helps: "A quiz every Friday: the score, the breakdown, the mastery level and the personalised tips become her weekly to-do list."}
+      - {name: Revise, helps: "Every Monday starts with Revise on last Friday's weak subtopics."}
+      - {name: Exam Mode, helps: "An exam on each finished course a few weeks later, so she checks retention, not short-term memory."}
+      - {name: "AI podcasts (instead of reading)", helps: "On her bike days she swaps the morning reading for a subtopic episode, which keeps playing in the docked player while she checks her plan."}
+      - {name: "Talk to This (instead of reading)", helps: "Before each exam, a short spoken call in which she explains the course's main ideas in her own words."}
     outline:
       challenge: "A broad new role and no structured way to grow into it."
-      action: "Twenty minutes every morning for a quarter, one course at a time, applying one idea in each sprint."
-      outcome: "When the role opens she applies with concrete examples from her own work; she is invited to interview. The application is hers; the plan gave her a structure."
-    takeaway: "A big career move becomes manageable as a plan of small, ordered steps."
-    cta: "Describe the role you want next and look at the plan before you decide where to start."
-    notes: "Do not promise she gets the job. Keep the plan structure Learning Plan > Course > Topic > Subtopic."
+      action: "Twenty minutes each morning for a quarter, a quiz each Friday, Revise each Monday, an exam per course."
+      outcome: "Her mastery moves from Shaky to Solid across the plan; when the role opens she applies with concrete examples from her own work and is invited to interview."
+    takeaway: "A weekly quiz turns a vague goal into a specific list of what to fix next."
+    cta: "Describe the role you want next, then put a five-question quiz in your calendar for Friday."
+    notes: "Do not promise she gets the job. Plan structure is Learning Plan > Course > Topic > Subtopic."
 
   - id: quality-coordinator-audit-countdown
     status: idea
     capability: quiz-mode
     approach: countdown (three weeks)
     audience: Early-career staff in quality and compliance roles
+    topic_source: upload
     challenge: "Arjun, 26, newly promoted to quality coordinator at a food packaging plant, must walk the internal auditor through the plant's quality procedures in three weeks."
     hook: "The audit date went up on the whiteboard in red, and someone drew a small skull next to it."
     features:
-      - {name: Upload Resources, helps: "He uploads the plant's own quality procedures (with permission) as a PDF, so the subtopics match the procedures he works with."}
-      - {name: Quiz Mode, helps: "Short daily quizzes on chosen subtopics, with \"I don't know\" and the option to ask why an answer is right or wrong."}
-      - {name: Learning insights, helps: "Quiz results include an assessment of his performance with tips on how to improve."}
+      - {name: Upload Resources, helps: "He uploads the plant's own quality procedures as a PDF (with permission); the subtopics match the procedures he works with."}
+      - {name: Explain Mode, helps: "Simplify on the procedural language; Help me remember for the steps that must happen in order."}
+      - {name: Quiz Mode feedback, helps: "One short quiz every morning with I don't know; he asks why each wrong answer is wrong, and the insights tell him what to improve."}
+      - {name: Revise, helps: "The weakest subtopic gets Revise at lunch, with new questions each time."}
+      - {name: Exam Mode, helps: "A timed exam on every procedure three days before the audit, then one last revision of what it flagged."}
+      - {name: "AI podcasts (instead of reading)", helps: "An episode on each procedure for his drive to the early shift."}
+      - {name: "Talk to This (instead of reading)", helps: "He practises explaining each procedure out loud, as he will to the auditor, in short calls with the tutor."}
     outline:
-      challenge: "He knows the production floor; he doesn't yet know the paperwork behind it."
-      action: "One quiz with his morning coffee, the weakest subtopic at lunch, for three weeks."
-      outcome: "During the audit walk-through he explains each procedure without reading from the binder; the audit result belongs to the whole plant."
+      challenge: "He knows the production floor but not yet the paperwork behind it."
+      action: "Three weeks of morning quizzes and lunchtime revision, with one exam before the audit."
+      outcome: "During the walk-through he explains each procedure without reading from the binder; the audit result belongs to the whole plant."
     takeaway: "Short, honest daily quizzes beat one long reread the night before."
     cta: "Upload the procedure you'll be asked about first and take a five-question quiz tomorrow morning."
     notes: "LearningClarity does not replace the company's official training or the auditor's requirements; do not give compliance advice or name a real certification body."
 
-  - id: new-team-lead-peer-circle-sharing
+  - id: new-team-leads-handbook-sharing
     status: idea
-    capability: sharing
+    capability: upload-material
     approach: two perspectives (two new team leads)
     audience: First-time team leads in their twenties
-    challenge: "Wiktoria, 27, and Oisin, 28, were promoted to team lead in the same month in different departments and both dread their first round of one-to-ones."
+    topic_source: upload
+    challenge: "Wiktoria, 27, and Oisin, 28, were promoted to team lead in the same month in different departments, and both dread their first round of one-to-ones."
     hook: "Two new team leads, one canteen table, and the same question: 'What do I actually say in a one-to-one?'"
     features:
-      - {name: Describe Topic, helps: "Wiktoria creates a topic on running one-to-ones, giving feedback and developing junior colleagues."}
-      - {name: Sharing, helps: "She shares it with Oisin by email; he accepts and gets his own independent copy, with the lessons already written, and his own progress."}
-      - {name: Explain Mode, helps: "Explain Further's Worked example and Limits & mistakes on the feedback subtopics."}
-      - {name: Talk to This, helps: "Each rehearses the opening of a difficult conversation out loud in a short voice call."}
+      - {name: Upload Resources, helps: "Wiktoria uploads the company's PowerPoint manager onboarding deck; the subtopics follow its slide titles."}
+      - {name: Sharing, helps: "She shares the topic with Oisin; he gets an independent copy with the lessons already written, and his own progress."}
+      - {name: Explain Mode, helps: "Worked example and Limits & mistakes on the feedback subtopics."}
+      - {name: Quiz Mode feedback and Revise, helps: "They each take the same quiz and compare the breakdowns on Friday; each revises their own weak subtopics."}
+      - {name: Exam Mode, helps: "Both take an exam on the whole topic two weeks later, before their first one-to-ones."}
+      - {name: "Talk to This (instead of reading)", helps: "Each rehearses the opening of a difficult one-to-one out loud in a short voice call, and they compare transcripts on Friday."}
     outline:
       challenge: "No management training before their first month as leads."
-      action: "Alternating scenes over three weeks: the same lessons in two different teams, compared over lunch on Fridays."
-      outcome: "Both run their first one-to-ones; one goes well, one is awkward and they work out why together. The conversations are theirs."
-    takeaway: "Learning with a peer in the same situation keeps you honest and makes the hard parts lighter."
-    cta: "Create a topic on the skill you both need and share it with one colleague today."
-    notes: "Only content you created can be shared, and shared copies cannot be shared onward. Do not describe an organization workspace."
+      action: "Alternating scenes over three weeks: the same lessons in two different teams, quiz results compared over lunch, an exam each."
+      outcome: "Their exams show different weak spots, so they coach each other; both run their first one-to-ones, one smooth and one awkward, and work out why together."
+    takeaway: "Learning the same material as a peer makes the feedback twice as useful."
+    cta: "Upload the onboarding material you were given and share the topic with one colleague in the same situation."
+    notes: "PowerPoint upload is in the web app for now. Only content you created can be shared; shared copies cannot be shared onward. Do not describe an organization workspace."
 
   - id: hr-coordinator-people-analytics-certificate
     status: idea
-    capability: certificates
+    capability: exam-mode
     approach: countdown (three weeks)
     audience: Young professionals applying for an internal move
+    topic_source: describe
     challenge: "Farah, 25, an HR coordinator, wants the new people analytics role; the internal posting asks applicants to show evidence of data analysis skills, and applications close in three weeks."
     hook: "Under 'Requirements' there was a line she read four times: 'Evidence of working with data.'"
     features:
-      - {name: Describe Topic, helps: "A topic on data analysis for HR: core statistics, reading workforce data, and presenting findings."}
-      - {name: Exam Mode, helps: "A timed exam on the whole topic, Hard difficulty, with a full question review and an AI performance summary."}
+      - {name: Describe Topic, helps: "A topic on data analysis for HR: core statistics, reading workforce data and presenting findings."}
+      - {name: Explain Mode, helps: "Play with this chart under every chart in the lessons; Worked example on each statistic."}
+      - {name: Quiz Mode feedback and Revise, helps: "Quizzes on each subtopic, then Revise on everything Shaky."}
+      - {name: Exam Mode, helps: "A first Hard, timed exam falls short; the AI performance summary shows two areas to revisit; a second exam a week later passes."}
       - {name: Certificate, helps: "An exam of 70% or more, with at least 30 questions covering every subtopic, earns a certificate named after the topic that anyone can verify without an account."}
+      - {name: "AI podcasts (instead of reading)", helps: "A topic-level episode on the statistics subtopics for her Sunday run, replayed the night before the second exam."}
     outline:
       challenge: "She has the curiosity but nothing to show for it."
-      action: "Two weeks of lessons and quizzes, a first exam that falls short, revising the weak subtopics, then a second exam."
-      outcome: "She adds the certificate's verification link to her application, alongside a small analysis she did on her own team's data; she is shortlisted. The analysis and the shortlist are her own work."
-    takeaway: "Proof you can show beats a course you only opened."
-    cta: "Describe the skill a posting asks for and take your first quiz on it this week."
+      action: "Two weeks of learn, quiz and revise; a first exam that falls short; targeted revision; a second exam."
+      outcome: "She adds the certificate's verification link to her application, with a small analysis she did on her own team's data, and is shortlisted. The analysis and the shortlist are her own work."
+    takeaway: "A failed first exam is not a verdict; it is the most precise study plan you will get."
+    cta: "Describe the skill a posting asks for and set yourself an exam date two weeks from today."
     notes: "Certificates are not accredited and never 'official'; do not say the certificate got her the role. No real company names."
 
-  - id: startup-gtm-associate-visualize-voice-notes
+  - id: startup-gtm-associate-explain-voice-notes
     status: idea
-    capability: visualize
+    capability: explain-mode
     approach: diary (voice notes)
     audience: Young professionals joining a startup in a broader role
+    topic_source: upload
     challenge: "Kenji, 24, joins a small software startup as marketing associate and is asked to help prepare the go-to-market plan for its next product within a month."
     hook: "Voice note, day 1: 'Everyone said \"funnel\" eleven times today. I nodded every time.'"
     features:
-      - {name: Describe Topic, helps: "A topic on go-to-market basics: positioning, target customers, channels, pricing pages and launch planning."}
-      - {name: Visualize, helps: "An AI-drawn Illustration of a concept he can enlarge, or a short YouTube video about it, played in the lesson."}
-      - {name: Explain Further, helps: "Real-world use and Connect link each idea to what his team is planning."}
-      - {name: AI podcasts, helps: "A topic-level episode, a host and an expert guest, for his cycle to work."}
+      - {name: Upload Resources, helps: "He uploads the founders' product brief (Word) and links two web articles they recommended; LearningClarity builds a course of several topics from them."}
+      - {name: Explain Mode tools, helps: "Simplify for jargon, Explain Further's Real-world use and Connect, Ask with Check me, and Visualize's Illustration when he can't picture an idea."}
+      - {name: Quiz Mode feedback, helps: "A weekly quiz with the reason behind each answer; I don't know keeps him honest."}
+      - {name: Revise, helps: "Revise on each weak subtopic, with new questions until it is back in good standing."}
+      - {name: Exam Mode, helps: "An exam on the whole course before the planning workshop."}
+      - {name: "AI podcasts (instead of reading)", helps: "A topic-level episode for his cycle to work; the host asks the questions he was afraid to ask in meetings."}
+      - {name: "Talk to This (instead of reading)", helps: "Short spoken calls with the tutor to say each idea back in his own words."}
     outline:
       challenge: "A broad role with jargon he can't yet picture."
-      action: "Short voice notes to himself over a month, each one about the concept that finally clicked that day."
+      action: "Short voice notes over a month, each one about the tool that made an idea click that day, ending with his exam result."
       outcome: "In the planning workshop he proposes which customers to target first and explains why; the plan is the team's work."
-    takeaway: "When an idea won't stick in words, look at it differently, then say it back in your own words."
-    cta: "Pick the one term everyone uses that you can't picture, and open an Illustration of it tonight."
-    notes: "Visualize offers only Illustration and Watch a video; never diagrams or charts. Do not give marketing results or numbers."
+    takeaway: "When an idea won't stick, change how you look at it, then check yourself with a quiz."
+    cta: "Upload the brief you were handed on day one and Simplify the first paragraph you don't understand."
+    notes: "Visualize offers only Illustration and Watch a video. Do not give marketing results or numbers. Uploads are in the web app for now."
 
-  - id: support-agent-prompt-skills-streak
+  - id: support-agent-ai-skills-revise-streak
     status: idea
-    capability: streaks-achievements
+    capability: revise
     approach: small habit, big change (six weeks)
     audience: Young professionals moving into AI-related roles
+    topic_source: describe
     challenge: "Thandi, 23, a customer support agent, wants to join the new team that sets up and tests the company's AI assistant for customers; the internal selection is in six weeks."
     hook: "Fifteen minutes before her shift, every day, at the same corner desk by the window."
     features:
       - {name: Describe Topic, helps: "A topic on how large language models work, writing clear prompts, testing answers and spotting mistakes."}
       - {name: Explain Mode, helps: "Knowledge Checks during the lesson, with Try another question after a wrong answer."}
-      - {name: Streaks and achievements, helps: "Her current streak, her longest streak, optional reminders, and achievements such as the 7-Day Streak and 30-Day Streak."}
+      - {name: Quiz Mode feedback, helps: "A quiz every few days; the mastery level and tips show which subtopics need work."}
+      - {name: Revise and the Review list, helps: "Days with no new lesson are Revise days; the Review list shows the date of each next review."}
+      - {name: Exam Mode, helps: "In week 6, an exam on the whole topic, including subtopics she learned five weeks earlier."}
+      - {name: "Talk to This (instead of reading)", helps: "On busy days her fifteen minutes is a short spoken call with the tutor instead of a page of reading; she keeps the transcript."}
     outline:
       challenge: "Interest but no technical background, and no time outside her shifts."
-      action: "Fifteen minutes a day for six weeks; a broken streak in week 2 and a restart."
-      outcome: "At the selection she walks through how she would test an assistant's answers to common customer questions; she is chosen for the trial team. The selection is based on her own work."
-    takeaway: "Fifteen minutes a day, protected like a meeting, adds up faster than a free weekend that never comes."
-    cta: "Choose your fifteen minutes for tomorrow and switch on streak reminders."
-    notes: "Do not name real AI products or claim LearningClarity teaches a specific vendor's tools."
+      action: "Fifteen minutes a day for six weeks, alternating learning and revision days; a broken streak in week 2 and a restart."
+      outcome: "Her exam shows the early subtopics are still Solid; at the selection she walks through how she would test an assistant's answers and is chosen for the trial team, on the strength of her own work."
+    takeaway: "Coming back to what you missed, on a schedule, is what turns learning into knowledge you keep."
+    cta: "Open your Review list tomorrow and revise one subtopic before you learn anything new."
+    notes: "Revise and the Review list are in the web app for now. Do not name real AI products or claim LearningClarity teaches a specific vendor's tools."
 
-  - id: sustainability-analyst-travel-multi-device
+  - id: sustainability-consultant-describe-on-the-road
     status: idea
-    capability: multi-device
+    capability: describe-topic
     approach: countdown (two weeks on the road)
     audience: Young consultants who learn while travelling
+    topic_source: describe
     challenge: "Emre, 26, a junior consultant, is added to a client project on sustainability reporting with two weeks to learn the basics, while travelling between client sites."
     hook: "Gate B14, a delayed flight, and a client workshop on emissions reporting in forty-eight hours."
     features:
-      - {name: Web, iPhone and Android, helps: "His library, progress and plan are shared across devices: lessons on the phone at the gate, the laptop in the hotel."}
-      - {name: Explain Mode, helps: "Unfinished lessons reopen at the page where he stopped."}
-      - {name: Listen, helps: "Listen reads the explanation aloud on the train."}
-      - {name: AI podcasts, helps: "Episodes play in the docked player while he moves around the app, and are saved, so he can replay them without generating them again."}
+      - {name: Describe Topic, helps: "He describes the project and his level at the gate; the topic is created in the background and a banner tells him when it is ready."}
+      - {name: Explain Mode and Listen, helps: "Lessons on his phone at gates, Listen on the train, and unfinished lessons reopening at the right page on his laptop."}
+      - {name: Quiz Mode feedback, helps: "A quiz before each workshop; the breakdown shows what he can and can't yet say to a client."}
+      - {name: Revise, helps: "Revise in the hotel on whatever the quiz flagged."}
+      - {name: Exam Mode, helps: "An exam on the whole topic at the end of the two weeks, as his own check before the final client session."}
+      - {name: "AI podcasts (instead of reading)", helps: "Subtopic episodes in the docked player in boarding queues and on trains, saved so he replays them without generating them again."}
     outline:
-      challenge: "A new field and no fixed desk for two weeks."
-      action: "Phone at gates and on trains, laptop in the evenings, and one quiz before each workshop."
-      outcome: "At the second workshop he explains the client's reporting scope in plain words to the project lead; the analysis belongs to the project team."
-    takeaway: "Your study time doesn't need a desk if your place in the lesson travels with you."
-    cta: "Open your next lesson on your phone, then finish the page on your laptop tonight."
-    notes: "Upload features are web-only for now; describe the topic instead. Do not give regulatory advice or name a specific regulation as advice; keep sustainability reporting as general learning content. Do not say episodes can be downloaded or played offline."
+      challenge: "A new field, no fixed desk and workshops coming fast."
+      action: "Describe, learn on the move, quiz before each workshop, revise in the evening, exam at the end."
+      outcome: "At the final session he explains the reporting scope to the client in plain words; the analysis belongs to the project team."
+    takeaway: "You don't need material to start; a precise description of what you need gets you a topic in minutes."
+    cta: "Describe the project you've just joined in two sentences and start the first subtopic on your next commute."
+    notes: "Do not give regulatory advice or present a regulation as advice; keep sustainability reporting as general learning content. Revise is in the web app for now, so he revises on the laptop."

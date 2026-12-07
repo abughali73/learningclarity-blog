@@ -44,6 +44,25 @@ board's hardest question. A short quote from someone who matters (GM, CFO, clien
 Tone: calm, confident and professional; short paragraphs; plain words; light cinematic detail; the character is
 competent, never hopeless. Emotional arc: pressure and self-doubt, then focus, a wobble, readiness, and quiet pride.
 
+## Our focus: the learning loop (Maher, 7 Dec 2026)
+
+Every story shows how the character builds real, lasting knowledge, in this order:
+
+1. **Create the topic.** Either from their own material (Upload: a manual, slides, a PDF, phone photos of notes or a
+   web link, so the lessons follow that material) or by describing the skill they want to master in their own words.
+   Quote the description or name the document.
+2. **Learn it in more than one way.** Reading in Explain Mode (Simplify, Explain Further, Ask, Check me, Knowledge
+   Checks), and as alternatives to reading: an AI podcast (a two-voice episode with a host and an expert guest, for a
+   walk or a commute) and Talk to This (short spoken calls with the live voice tutor to explain ideas out loud).
+3. **Quiz and use the feedback.** Quiz Mode with "I don't know", the reason each answer is right or wrong, the
+   breakdown, mastery levels and the personalised tips.
+4. **Revise.** Revise or Revise all on the weak subtopics, and the Review list for when to come back.
+5. **Check retention with an exam.** Exam Mode, ideally days or weeks after learning, with the full question review
+   and the AI performance summary. A certificate only when proof matters to someone in the story.
+
+Show the featured capability in depth and the other steps briefly, always as things the character does at a believable
+time. The setback usually comes at step 3 or 5.
+
 ## What to improve on (and the rules that keep stories honest)
 
 - **Vary the formula.** Not every story is "six days, a Monday payoff and a 30-question exam". Use different time
