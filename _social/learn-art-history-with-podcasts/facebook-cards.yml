@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Something new to learn, and no time to sit with a book?"
+    points: ["A new role, a hobby or a volunteer job", "A 600-page book you'll never finish", "A date that's coming fast"]
+    alt: "A volunteer coordinator handing a surprised older woman a floor plan in a bright museum gallery, with the words: Something new to learn, and no time to sit with a book?"
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Turn any topic into a podcast for your daily walk."
+    points: ["A host and an expert guest talk it through", "Saved, so you can replay any episode", "Quiz Mode with an honest I don't know"]
+    alt: "An older woman with earbuds walking briskly along a river at dawn, listening with bright eyes, with the words: Turn any topic into a podcast for your daily walk."
+  - art: scene-4
+    kicker: "What you get"
+    headline: "Explain it in your own words before it counts."
+    points: ["Talk to This, a live voice tutor", "Revise your gaps with new questions", "Keep the transcript to reread"]
+    alt: "An older woman alone in a museum gallery after closing, explaining a painting out loud with her phone in hand, with the words: Explain it in your own words before it counts."
