@@ -68,13 +68,13 @@ faq:
 
 Edith tiene 67 años y dirigió una biblioteca escolar durante treinta. Le encanta el museo y sabe lo que le gusta. Lo que no sabía era cómo hablar de ello: qué significan de verdad el Romanticismo, el Realismo y el primer Impresionismo, por qué los pintores empezaron de pronto a trabajar al aire libre y qué responder cuando un visitante señala un cuadro y pregunta por qué importa. Necesitaba aprender historia del arte rápido, y le daba miedo una cosa por encima de todo: una pregunta delante del grupo y ninguna respuesta. Edith, Ruth y el museo son ficticios; ese miedo, no.
 
-Edith llevó un diario aquel mes. Aquí va, un poco recortado.
+Edith llevó un diario aquel mes.
 
 ## Semana 1: aprender historia del arte en mi paseo matinal
 
-**Día 1.** Me compré un cuaderno. Ignoré el libro de 600 páginas del mercadillo de la biblioteca. En su lugar abrí [la plataforma de estudio LearningClarity](https://www.learningclarity.ai) y escribí: «Tengo 67 años y soy guía voluntaria nueva en el museo de un pueblo. Dentro de cuatro semanas tengo que guiar una visita por una sala de pintura europea del siglo XIX. Enséñame los principales movimientos, cómo trabajaban los pintores y cómo hablar de un cuadro con los visitantes». Creó el tema y sus subtemas. Elegí cuatro para empezar.
+**Día 1.** Ignoré el libro de 600 páginas del mercadillo y abrí [la plataforma de estudio LearningClarity](https://www.learningclarity.ai) y escribí: «Tengo 67 años y soy guía voluntaria nueva en el museo de un pueblo. Dentro de cuatro semanas tengo que guiar una visita por una sala de pintura europea del siglo XIX. Enséñame los principales movimientos, cómo trabajaban los pintores y cómo hablar de un cuadro con los visitantes». Creó el tema y sus subtemas. Elegí cuatro para empezar.
 
-**Día 2.** Paseo junto al río todas las mañanas de todos modos. Así que convertí el primer subtema en un episodio de **AI podcast (pódcast con IA)** y elegí una de las duraciones predefinidas. Se creó en segundo plano, y un aviso de «AI job complete» me dijo cuándo estaba listo. Dos voces, un presentador y una invitada experta, hablando de por qué los pintores salieron del taller. El presentador hizo justo mi pregunta.
+**Día 2.** Paseo junto al río cada mañana, así que convertí el primer subtema en un episodio de **AI podcast (pódcast con IA)** y elegí una de las duraciones predefinidas. Se creó en segundo plano, y un aviso de «AI job complete» me dijo cuándo estaba listo. Dos voces, un presentador y una invitada experta, hablando de por qué los pintores salieron del taller. El presentador hizo justo mi pregunta.
 
 {% include scene.html n=2 %}
 
@@ -95,8 +95,6 @@ Edith llevó un diario aquel mes. Aquí va, un poco recortado.
 {% include scene.html n=4 %}
 
 **Día 18.** La primera llamada fue un desastre: dos minutos de «y además». Guardé la transcripción y la leí con un té. El sábado ya podía explicar el cuadro del puerto en un minuto y medio, con mis propias palabras.
-
-**Día 21.** El reproductor fijo siguió con el episodio mientras yo miraba mi siguiente subtema. Una tontería. Me encanta.
 
 ## Semana 4: la primera visita
 

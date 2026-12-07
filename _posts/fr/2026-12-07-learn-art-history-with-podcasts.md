@@ -66,15 +66,15 @@ faq:
 
 {% include scene.html n=1 %}
 
-Edith a 67 ans et a dirigé une bibliothèque scolaire pendant trente ans. Elle aime le musée et sait ce qui lui plaît. Ce qu'elle ignorait, c'était comment en parler : ce que veulent vraiment dire le romantisme, le réalisme et les débuts de l'impressionnisme, pourquoi les peintres se sont soudain mis à travailler en plein air, et quoi répondre quand un visiteur montre un tableau et demande pourquoi il compte. Elle devait apprendre l'histoire de l'art vite, et une chose lui faisait peur avant tout : une question devant le groupe, et rien à dire. Edith, Ruth et le musée sont fictifs ; cette peur, non.
+Edith a 67 ans et a dirigé une bibliothèque scolaire pendant trente ans. Ce qu'elle ignorait, c'était comment en parler : ce que veulent vraiment dire le romantisme, le réalisme et les débuts de l'impressionnisme, pourquoi les peintres se sont soudain mis à travailler en plein air, et quoi répondre quand un visiteur montre un tableau et demande pourquoi il compte. Elle devait apprendre l'histoire de l'art vite, et une chose lui faisait peur avant tout : une question devant le groupe, et rien à dire. Edith, Ruth et le musée sont fictifs ; cette peur, non.
 
-Edith a tenu un journal ce mois-là. Le voici, légèrement raccourci.
+Edith a tenu un journal ce mois-là.
 
 ## Semaine 1 : apprendre l'histoire de l'art pendant ma promenade
 
-**Jour 1.** Acheté un carnet. Ignoré le livre de 600 pages de la braderie de la bibliothèque. J'ai plutôt ouvert [la plateforme d'étude LearningClarity](https://www.learningclarity.ai) et tapé : « J'ai 67 ans et je suis une nouvelle guide bénévole dans le musée d'une petite ville. Dans quatre semaines, je dois guider une visite dans une salle de peinture européenne du XIXe siècle. Apprends-moi les grands mouvements, la manière dont les peintres travaillaient et comment parler d'un tableau avec les visiteurs. » La plateforme a créé le sujet et ses sous-sujets. J'en ai choisi quatre pour commencer.
+**Jour 1.** Ignoré le livre de 600 pages de la braderie ; j'ai plutôt ouvert [la plateforme d'étude LearningClarity](https://www.learningclarity.ai) et tapé : « J'ai 67 ans et je suis une nouvelle guide bénévole dans le musée d'une petite ville. Dans quatre semaines, je dois guider une visite dans une salle de peinture européenne du XIXe siècle. Apprends-moi les grands mouvements, la manière dont les peintres travaillaient et comment parler d'un tableau avec les visiteurs. » La plateforme a créé le sujet et ses sous-sujets. J'en ai choisi quatre pour commencer.
 
-**Jour 2.** Je marche au bord de la rivière tous les matins de toute façon. J'ai donc transformé le premier sous-sujet en épisode d'**AI podcast (podcast IA)** et choisi l'une des durées prédéfinies. Il a été préparé en arrière-plan, et une notification « AI job complete » m'a prévenue quand il était prêt. Deux voix, un animateur et une invitée experte, qui parlaient de la raison pour laquelle les peintres ont quitté l'atelier. L'animateur a posé exactement ma question.
+**Jour 2.** Je marche chaque matin au bord de la rivière : j'ai donc transformé le premier sous-sujet en épisode d'**AI podcast (podcast IA)** et choisi l'une des durées prédéfinies. Il a été préparé en arrière-plan, et une notification « AI job complete » m'a prévenue quand il était prêt. Deux voix, un animateur et une invitée experte, qui parlaient de la raison pour laquelle les peintres ont quitté l'atelier. L'animateur a posé exactement ma question.
 
 {% include scene.html n=2 %}
 
@@ -95,8 +95,6 @@ Edith a tenu un journal ce mois-là. Le voici, légèrement raccourci.
 {% include scene.html n=4 %}
 
 **Jour 18.** Le premier appel était un fouillis : deux minutes de « et aussi ». J'ai gardé la transcription et je l'ai relue avec un thé. Samedi, je pouvais expliquer le tableau du port en une minute et demie, avec mes propres mots.
-
-**Jour 21.** Le petit lecteur ancré a continué l'épisode pendant que je parcourais mon sous-sujet suivant. Un détail. Je l'adore.
 
 ## Semaine 4 : la première visite
 
