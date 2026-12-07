@@ -1,6 +1,6 @@
-Helping with homework gets harder when the school teaches it differently from the way you learned it.
+Helping with homework gets harder when the school teaches it differently from the way you learned it. When we designed LearningClarity, I kept thinking about parents in exactly that position.
 
-When we designed LearningClarity, I kept thinking about parents in exactly that position. They are capable people who want to help, and they are told at the kitchen table that their method is "wrong". The usual answer is to search for videos, find ten different methods, and still not find the one the class uses.
+They are capable people who want to help, and they are told at the kitchen table that their method is "wrong". The usual answer is to search for videos, find ten different methods, and still not find the one the class uses.
 
 Our story about Rania and her son Idris, both fictional, shows the approach I believe in: don't try to be the expert, learn alongside your child.
 

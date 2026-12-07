@@ -1,6 +1,6 @@
-A question I keep in mind about LearningClarity's pricing: what does a family with two or three children actually need?
+A question I keep in mind about LearningClarity's pricing: what does a family with two or three children actually need? Parents want to help, and they want to know what it will cost before they start.
 
-Parents want to help, and they want to know what it will cost before they start. So we made the first step free and the next steps small.
+So we made the first step free and the next steps small.
 
 Every new account gets a free first week of fair use. A child can type the topic they are stuck on, study it in Explain Mode at a level pitched to their age, and check themselves in Quiz Mode, where "I don't know" is a real answer instead of a guess. A week is enough to see whether it helps with the topic that matters this term.
 

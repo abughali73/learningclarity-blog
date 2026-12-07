@@ -1,6 +1,6 @@
-"Where do I even start?" is the question I hear most from people who want to change careers.
+"Where do I even start?" is the question I hear most from people who want to change careers. It is rarely about motivation. What they lack is a map.
 
-It is rarely about motivation. People in retail, in customer service, in operations, often know exactly where they want to go: data analysis, project management, a technical role. What they lack is a map. They find a hundred free resources, start three of them, and lose the thread by the second week.
+People in retail, in customer service, in operations, often know exactly where they want to go: data analysis, project management, a technical role. They find a hundred free resources, start three of them, and lose the thread by the second week.
 
 That is why we built AI Learning Plans into LearningClarity. You describe the broader goal in plain words, for example "Prepare for a career in data analysis", and the platform generates a full curriculum of several courses, in a suggested order. Everything sits in one structure, Learning Plan > Course > Topic > Subtopic, and progress is tracked at every level.
 

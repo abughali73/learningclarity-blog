@@ -1,6 +1,6 @@
-Saturday shift over, a spreadsheet open, and one question: could I really move into data analysis?
+Saturday shift over, a spreadsheet open, and one question: could I really move into data analysis? That is where our story about Karim begins.
 
-That is where our story about Karim begins. He works in retail, he is curious about data, and he has no time for a degree programme. What stops most people at this point isn't a lack of motivation. It is not knowing where to start, or what comes after the first step.
+He works in retail, he is curious about data, and he has no time for a degree programme. What stops most people at this point isn't a lack of motivation. It is not knowing where to start, or what comes after the first step.
 
 So Karim wrote his goal in plain words, the way he would explain it to a mentor, and LearningClarity turned it into an AI Learning Plan:
 

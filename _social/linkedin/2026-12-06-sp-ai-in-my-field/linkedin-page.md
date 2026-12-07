@@ -1,6 +1,6 @@
-The board asked how AI changes our department. Everyone looked at the most senior person in the room.
+The board asked how AI changes our department. Everyone looked at the most senior person in the room. That moment is familiar to many experienced professionals.
 
-That moment is familiar to many experienced professionals. You know your field inside out, and a new development arrives that everyone expects you to explain. Beginner courses start too far back. Expert material assumes the one piece you never learned. So you nod along and promise yourself you will catch up "properly" one day.
+You know your field inside out, and a new development arrives that everyone expects you to explain. Beginner courses start too far back. Expert material assumes the one piece you never learned. So you nod along and promise yourself you will catch up "properly" one day.
 
 On the LearningClarity study platform, you start from where you actually are:
 

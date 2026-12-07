@@ -4,9 +4,9 @@ Audience: young-professional · Idea: yp-certificate-proof · Blog post: https:/
 
 ## 1. LearningClarity page (posted automatically through Buffer)
 
-The project kickoff is in seven days and nobody has asked if you are ready. You want to answer anyway.
+The project kickoff is in seven days and nobody has asked if you are ready. You want to answer anyway. Early in a career, "I've been learning about it" is easy to say and hard to believe.
 
-Early in a career, "I've been learning about it" is easy to say and hard to believe. Most of us have a few courses we opened and never finished. What a manager wants to hear before giving you the project is not that you started. It is that you can show what you know.
+Most of us have a few courses we opened and never finished. What a manager wants to hear before giving you the project is not that you started. It is that you can show what you know.
 
 That is the week in our story about Lena. On Friday her manager asks her to lead a new client project, kickoff on Monday, and she has never managed a project. So she studies it properly on the LearningClarity study platform, and ends the week with evidence instead of a feeling:
 
@@ -28,13 +28,13 @@ Read the full story: https://blog.learningclarity.ai/en/2026/10/online-learning-
 
 #LearningClarity #CareerGrowth #Upskilling #ProjectManagement #ProfessionalDevelopment
 
-Picture: https://blog.learningclarity.ai/assets/img/posts/online-learning-certificate-journey-story.jpg (this post has no feed crop; the hero JPEG was used)
+Picture: https://blog.learningclarity.ai/assets/img/posts/online-learning-certificate-journey-story-feed.jpg
 
 ## 2. Your personal profile (post by hand)
 
-"I've been learning about it" is one of the weakest sentences you can say to your manager.
+"I've been learning about it" is one of the weakest sentences you can say to your manager. I say that with sympathy, because early in a career new things arrive with very little notice.
 
-I say that with sympathy. Early in a career you are often handed something new with very little notice: a project, a tool, a client in an unfamiliar field. You study in the evenings, you read a lot, and when the moment comes you have no way to show any of it.
+A project, a tool, a client in an unfamiliar field: you study in the evenings, you read a lot, and when the moment comes you have no way to show any of it.
 
 When we designed Exam Mode in LearningClarity, that was the gap we had in mind. Learning should end in something you can point to. Exam Mode is a formal assessment on a single topic or a whole course. You choose the scope, the question types, the difficulty and whether it is timed. The result is a score, a review of every question, a mastery level and an AI summary of your strong areas and what to revisit. A qualifying result earns a certificate for the topic or course.
 

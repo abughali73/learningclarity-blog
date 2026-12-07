@@ -4,9 +4,9 @@ Audience: young-professional · Idea: yp-career-change-plan · Blog post: https:
 
 ## 1. LearningClarity page (posted automatically through Buffer)
 
-Saturday shift over, a spreadsheet open, and one question: could I really move into data analysis?
+Saturday shift over, a spreadsheet open, and one question: could I really move into data analysis? That is where our story about Karim begins.
 
-That is where our story about Karim begins. He works in retail, he is curious about data, and he has no time for a degree programme. What stops most people at this point isn't a lack of motivation. It is not knowing where to start, or what comes after the first step.
+He works in retail, he is curious about data, and he has no time for a degree programme. What stops most people at this point isn't a lack of motivation. It is not knowing where to start, or what comes after the first step.
 
 So Karim wrote his goal in plain words, the way he would explain it to a mentor, and LearningClarity turned it into an AI Learning Plan:
 
@@ -32,9 +32,9 @@ Picture: https://blog.learningclarity.ai/assets/img/posts/ai-learning-plan-caree
 
 ## 2. Your personal profile (post by hand)
 
-"Where do I even start?" is the question I hear most from people who want to change careers.
+"Where do I even start?" is the question I hear most from people who want to change careers. It is rarely about motivation. What they lack is a map.
 
-It is rarely about motivation. People in retail, in customer service, in operations, often know exactly where they want to go: data analysis, project management, a technical role. What they lack is a map. They find a hundred free resources, start three of them, and lose the thread by the second week.
+People in retail, in customer service, in operations, often know exactly where they want to go: data analysis, project management, a technical role. They find a hundred free resources, start three of them, and lose the thread by the second week.
 
 That is why we built AI Learning Plans into LearningClarity. You describe the broader goal in plain words, for example "Prepare for a career in data analysis", and the platform generates a full curriculum of several courses, in a suggested order. Everything sits in one structure, Learning Plan > Course > Topic > Subtopic, and progress is tracked at every level.
 

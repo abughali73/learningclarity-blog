@@ -4,9 +4,9 @@ Audience: young-professional · Idea: yp-promoted-peer-to-manager · Blog post: 
 
 ## 1. LearningClarity page (posted automatically through Buffer)
 
-Tuesday, 4:30 PM: the manager resigned. On Monday, the team is yours.
+Tuesday, 4:30 PM: the manager resigned. On Monday, the team is yours. Yesterday they were your peers. Next week you run their pipeline review.
 
-Yesterday they were your peers. Next week you run their pipeline review. That is the moment in our story about Joseph, a top account executive promoted to sales manager with six days to get ready.
+That is the moment in our story about Joseph, a top account executive promoted to sales manager with six days to get ready.
 
 Joseph didn't need a general leadership course. He needed the few skills Monday depended on. So he typed his exact situation as a topic description in LearningClarity, and it built the topic and its subtopics:
 
@@ -32,9 +32,9 @@ Picture: https://blog.learningclarity.ai/assets/img/posts/sales-manager-training
 
 ## 2. Your personal profile (post by hand)
 
-Most promotions to manager come with a start date, not a training plan.
+Most promotions to manager come with a start date, not a training plan. When we built LearningClarity, one situation kept coming up: someone good at their job is suddenly responsible for the people they sat next to yesterday.
 
-When we built LearningClarity, one situation kept coming up: someone good at their job is suddenly responsible for the people they sat next to yesterday. The skills that got them promoted are not the skills the new role needs, and nobody gives them months to learn the difference.
+The skills that got them promoted are not the skills the new role needs, and nobody gives them months to learn the difference.
 
 That is why I like the way our story about Joseph is built. He is a fictional sales lead with six days before his first pipeline review. He doesn't study "leadership" in general. He describes his exact situation in one sentence, lets LearningClarity build the topic and its subtopics, and picks only the ones Monday depends on.
 

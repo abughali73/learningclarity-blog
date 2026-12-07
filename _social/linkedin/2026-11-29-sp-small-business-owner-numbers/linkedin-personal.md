@@ -1,6 +1,6 @@
-Many small business owners I talk to are excellent at their craft and quietly embarrassed about their own numbers.
+Many small business owners I talk to are excellent at their craft and quietly embarrassed about their own numbers. They don't lack intelligence or effort.
 
-They don't lack intelligence or effort. What they lack is a sequence. Forum threads, a thick manual, a dozen videos: all of it is information, none of it tells you what to learn first. So the receipts pile up, and the questions for the accountant feel too basic to pay for.
+What they lack is a sequence. Forum threads, a thick manual, a dozen videos: all of it is information, none of it tells you what to learn first. So the receipts pile up, and the questions for the accountant feel too basic to pay for.
 
 This week's story on our blog is about Bruno, a baker with a biscuit tin full of receipts and a quarterly meeting in four weeks. He describes what he needs in one sentence, and LearningClarity turns it into an AI Course: related topics in a structured sequence, with a suggested order. He gives it 20 minutes a day after the morning bake and takes a short quiz every Friday.
 

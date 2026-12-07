@@ -1,6 +1,6 @@
-The extra-lessons quote came in on Sunday night. Then the second child asked for help too.
+The extra-lessons quote came in on Sunday night. Then the second child asked for help too. For many parents, the cost of help multiplies with every subject and every child.
 
-Many parents know that moment: you want to support your children's learning, and the cost of help multiplies with every subject and every child. Before committing to anything, it helps to try support at home on the topic that is hardest right now.
+You want to support your children's learning. Before committing to anything, it helps to try support at home on the topic that is hardest right now.
 
 That is how the LearningClarity study platform is set up:
 

@@ -4,9 +4,9 @@ Audience: parent · Idea: pa-learn-alongside-child · Blog post: https://blog.le
 
 ## 1. LearningClarity page (posted automatically through Buffer)
 
-"That's not how Ms Varga does it." The worksheet slid back across the table.
+"That's not how Ms Varga does it." The worksheet slid back across the table. Many parents know this moment: the right answer, the way you learned it at school, still doesn't help.
 
-Many parents know this moment. You get the right answer, the way you learned it at school, and it still doesn't help, because your child's class learns the idea a different way. In our story, Rania meets it on a Monday evening with fractions, a test on Friday and her son Idris refusing her method.
+Your child's class learns the idea a different way. In our story, Rania meets it on a Monday evening with fractions, a test on Friday and her son Idris refusing her method.
 
 So she stopped trying to be the expert and learned alongside him instead, on the LearningClarity study platform:
 
@@ -31,9 +31,9 @@ Picture: https://blog.learningclarity.ai/assets/img/posts/help-child-with-fracti
 
 ## 2. Your personal profile (post by hand)
 
-Helping with homework gets harder when the school teaches it differently from the way you learned it.
+Helping with homework gets harder when the school teaches it differently from the way you learned it. When we designed LearningClarity, I kept thinking about parents in exactly that position.
 
-When we designed LearningClarity, I kept thinking about parents in exactly that position. They are capable people who want to help, and they are told at the kitchen table that their method is "wrong". The usual answer is to search for videos, find ten different methods, and still not find the one the class uses.
+They are capable people who want to help, and they are told at the kitchen table that their method is "wrong". The usual answer is to search for videos, find ten different methods, and still not find the one the class uses.
 
 Our story about Rania and her son Idris, both fictional, shows the approach I believe in: don't try to be the expert, learn alongside your child.
 

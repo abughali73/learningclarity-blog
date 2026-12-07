@@ -1,6 +1,6 @@
-Tuesday, 4:30 PM: the manager resigned. On Monday, the team is yours.
+Tuesday, 4:30 PM: the manager resigned. On Monday, the team is yours. Yesterday they were your peers. Next week you run their pipeline review.
 
-Yesterday they were your peers. Next week you run their pipeline review. That is the moment in our story about Joseph, a top account executive promoted to sales manager with six days to get ready.
+That is the moment in our story about Joseph, a top account executive promoted to sales manager with six days to get ready.
 
 Joseph didn't need a general leadership course. He needed the few skills Monday depended on. So he typed his exact situation as a topic description in LearningClarity, and it built the topic and its subtopics:
 

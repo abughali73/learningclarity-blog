@@ -4,9 +4,9 @@ Audience: seasoned-professional · Idea: sp-small-business-owner-numbers · Blog
 
 ## 1. LearningClarity page (posted automatically through Buffer)
 
-"The receipts lived in a biscuit tin, and the biscuit tin was winning."
+"The receipts lived in a biscuit tin, and the biscuit tin was winning." Our new story is about Bruno, who runs a two-person bakery, and the accountant meeting four weeks away.
 
-Our new story is about Bruno, who runs a two-person bakery. His accountant asks him to bring his receipts sorted by month to their quarterly meeting in four weeks, because sorting the tin takes her most of an afternoon, and she has to bill for it.
+His accountant asks him to bring his receipts sorted by month to that quarterly meeting, because sorting the tin takes her most of an afternoon, and she has to bill for it.
 
 Bruno doesn't need more advice. He needs an order: what to learn first, and what can wait. So he describes his situation in one sentence, and LearningClarity generates an AI Course from it:
 
@@ -28,9 +28,9 @@ Picture: https://blog.learningclarity.ai/assets/img/posts/bookkeeping-basics-sma
 
 ## 2. Your personal profile (post by hand)
 
-Many small business owners I talk to are excellent at their craft and quietly embarrassed about their own numbers.
+Many small business owners I talk to are excellent at their craft and quietly embarrassed about their own numbers. They don't lack intelligence or effort.
 
-They don't lack intelligence or effort. What they lack is a sequence. Forum threads, a thick manual, a dozen videos: all of it is information, none of it tells you what to learn first. So the receipts pile up, and the questions for the accountant feel too basic to pay for.
+What they lack is a sequence. Forum threads, a thick manual, a dozen videos: all of it is information, none of it tells you what to learn first. So the receipts pile up, and the questions for the accountant feel too basic to pay for.
 
 This week's story on our blog is about Bruno, a baker with a biscuit tin full of receipts and a quarterly meeting in four weeks. He describes what he needs in one sentence, and LearningClarity turns it into an AI Course: related topics in a structured sequence, with a suggested order. He gives it 20 minutes a day after the morning bake and takes a short quiz every Friday.
 

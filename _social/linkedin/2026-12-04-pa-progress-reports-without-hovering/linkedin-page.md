@@ -1,6 +1,6 @@
-Every evening the same question, "Did you study?", and every evening the same answer: "Yes."
+Every evening the same question, "Did you study?", and every evening the same answer: "Yes." Most parents know where that conversation goes.
 
-Most parents know where that conversation goes. The question starts to feel like checking up, the answer stops telling you anything, and by the time a test result comes home it is too late to help with that topic.
+The question starts to feel like checking up, the answer stops telling you anything, and by the time a test result comes home it is too late to help with that topic.
 
 There is a calmer way to stay informed, and it starts with asking permission. With Supervision on the LearningClarity study platform:
 

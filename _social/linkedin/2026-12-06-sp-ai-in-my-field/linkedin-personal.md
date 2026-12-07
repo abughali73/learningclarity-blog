@@ -1,6 +1,6 @@
-The most senior person in the room is often the one with the least time to learn the newest thing in their field.
+The most senior person in the room is often the one with the least time to learn the newest thing in their field. And the learning material available rarely fits them.
 
-I see this a lot. Experienced people are expected to have an opinion on every new development, AI included, and the learning material available rarely fits them. It either starts from zero or skips the one foundation they never needed until now.
+Experienced people are expected to have an opinion on every new development, AI included. Most material either starts from zero or skips the one foundation they never needed until now.
 
 That is why, when we built LearningClarity, the simplest way to start is to describe the subject yourself: your field, your level and your goal, in your own words. LearningClarity builds the topic and its subtopics from that description. You choose how familiar you are with the subject when you create it, and every lesson is written for that level. In Explain Mode, "I know this" skips a page you already know, and tools such as Explain Further, Ask and Visualize go deeper exactly where you need it.
 

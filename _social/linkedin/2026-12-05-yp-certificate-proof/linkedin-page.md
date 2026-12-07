@@ -1,6 +1,6 @@
-The project kickoff is in seven days and nobody has asked if you are ready. You want to answer anyway.
+The project kickoff is in seven days and nobody has asked if you are ready. You want to answer anyway. Early in a career, "I've been learning about it" is easy to say and hard to believe.
 
-Early in a career, "I've been learning about it" is easy to say and hard to believe. Most of us have a few courses we opened and never finished. What a manager wants to hear before giving you the project is not that you started. It is that you can show what you know.
+Most of us have a few courses we opened and never finished. What a manager wants to hear before giving you the project is not that you started. It is that you can show what you know.
 
 That is the week in our story about Lena. On Friday her manager asks her to lead a new client project, kickoff on Monday, and she has never managed a project. So she studies it properly on the LearningClarity study platform, and ends the week with evidence instead of a feeling:
 

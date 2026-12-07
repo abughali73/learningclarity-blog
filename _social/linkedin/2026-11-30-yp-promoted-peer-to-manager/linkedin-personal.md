@@ -1,6 +1,6 @@
-Most promotions to manager come with a start date, not a training plan.
+Most promotions to manager come with a start date, not a training plan. When we built LearningClarity, one situation kept coming up: someone good at their job is suddenly responsible for the people they sat next to yesterday.
 
-When we built LearningClarity, one situation kept coming up: someone good at their job is suddenly responsible for the people they sat next to yesterday. The skills that got them promoted are not the skills the new role needs, and nobody gives them months to learn the difference.
+The skills that got them promoted are not the skills the new role needs, and nobody gives them months to learn the difference.
 
 That is why I like the way our story about Joseph is built. He is a fictional sales lead with six days before his first pipeline review. He doesn't study "leadership" in general. He describes his exact situation in one sentence, lets LearningClarity build the topic and its subtopics, and picks only the ones Monday depends on.
 

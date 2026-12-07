@@ -4,9 +4,9 @@ Audience: parent · Idea: pa-affordable-support · Blog post: https://blog.learn
 
 ## 1. LearningClarity page (posted automatically through Buffer)
 
-The extra-lessons quote came in on Sunday night. Then the second child asked for help too.
+The extra-lessons quote came in on Sunday night. Then the second child asked for help too. For many parents, the cost of help multiplies with every subject and every child.
 
-Many parents know that moment: you want to support your children's learning, and the cost of help multiplies with every subject and every child. Before committing to anything, it helps to try support at home on the topic that is hardest right now.
+You want to support your children's learning. Before committing to anything, it helps to try support at home on the topic that is hardest right now.
 
 That is how the LearningClarity study platform is set up:
 
@@ -29,9 +29,9 @@ Picture: https://blog.learningclarity.ai/assets/img/posts/ai-study-platform-subs
 
 ## 2. Your personal profile (post by hand)
 
-A question I keep in mind about LearningClarity's pricing: what does a family with two or three children actually need?
+A question I keep in mind about LearningClarity's pricing: what does a family with two or three children actually need? Parents want to help, and they want to know what it will cost before they start.
 
-Parents want to help, and they want to know what it will cost before they start. So we made the first step free and the next steps small.
+So we made the first step free and the next steps small.
 
 Every new account gets a free first week of fair use. A child can type the topic they are stuck on, study it in Explain Mode at a level pitched to their age, and check themselves in Quiz Mode, where "I don't know" is a real answer instead of a guess. A week is enough to see whether it helps with the topic that matters this term.
 

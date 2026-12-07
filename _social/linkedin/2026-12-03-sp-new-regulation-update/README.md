@@ -4,9 +4,9 @@ Audience: seasoned-professional · Idea: sp-new-regulation-update · Blog post: 
 
 ## 1. LearningClarity page (posted automatically through Buffer)
 
-The policy PDF arrived on Monday. By Friday, clients will ask what it means for them.
+The policy PDF arrived on Monday. By Friday, clients will ask what it means for them. After twenty years in a field, the hardest part of a rule change is rarely understanding it.
 
-After twenty years in a field, the hardest part of a rule change is rarely understanding it. It is finding the time to study it properly before the first client question lands, instead of skimming it the night before.
+It is finding the time to study it properly before the first client question lands, instead of skimming it the night before.
 
 So we suggest a different starting point: study the new document itself, not a summary of it.
 

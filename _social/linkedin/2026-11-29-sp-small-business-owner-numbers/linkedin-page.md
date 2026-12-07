@@ -1,6 +1,6 @@
-"The receipts lived in a biscuit tin, and the biscuit tin was winning."
+"The receipts lived in a biscuit tin, and the biscuit tin was winning." Our new story is about Bruno, who runs a two-person bakery, and the accountant meeting four weeks away.
 
-Our new story is about Bruno, who runs a two-person bakery. His accountant asks him to bring his receipts sorted by month to their quarterly meeting in four weeks, because sorting the tin takes her most of an afternoon, and she has to bill for it.
+His accountant asks him to bring his receipts sorted by month to that quarterly meeting, because sorting the tin takes her most of an afternoon, and she has to bill for it.
 
 Bruno doesn't need more advice. He needs an order: what to learn first, and what can wait. So he describes his situation in one sentence, and LearningClarity generates an AI Course from it:
 

@@ -1,6 +1,6 @@
-"That's not how Ms Varga does it." The worksheet slid back across the table.
+"That's not how Ms Varga does it." The worksheet slid back across the table. Many parents know this moment: the right answer, the way you learned it at school, still doesn't help.
 
-Many parents know this moment. You get the right answer, the way you learned it at school, and it still doesn't help, because your child's class learns the idea a different way. In our story, Rania meets it on a Monday evening with fractions, a test on Friday and her son Idris refusing her method.
+Your child's class learns the idea a different way. In our story, Rania meets it on a Monday evening with fractions, a test on Friday and her son Idris refusing her method.
 
 So she stopped trying to be the expert and learned alongside him instead, on the LearningClarity study platform:
 
