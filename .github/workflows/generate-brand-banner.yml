@@ -10,12 +10,19 @@ permissions:
   contents: write
   pages: write
 
+concurrency:
+  group: generate-brand-banner
+  cancel-in-progress: false
+
 jobs:
   banner:
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v6
+        with:
+          ref: main          # the latest main, not the commit that triggered the run
+          fetch-depth: 0     # full history, so the rebase before pushing always finds a common base
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -42,7 +49,12 @@ jobs:
             git commit -q -m "banner: regenerate the channel banner with the new logo"
             for attempt in 1 2 3 4 5; do
               git fetch -q origin main
-              git rebase -q origin/main
+              # -X theirs keeps this run's new banner if main changed the same file meanwhile
+              # (in a rebase, "theirs" is the commit being replayed).
+              if ! git rebase -q -X theirs origin/main; then
+                git rebase --abort || true
+                echo "::error::Could not rebase the banner onto main."; exit 1
+              fi
               if git push -q origin HEAD:main; then break; fi
               if [ "$attempt" = 5 ]; then echo "::error::Could not push the banner."; exit 1; fi
               sleep $((attempt * 10))

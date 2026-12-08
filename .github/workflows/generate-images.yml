@@ -32,6 +32,9 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
+          # The latest main, not the commit that triggered the run: a run queued behind another one must see
+          # the images that run already pushed, or it draws (and pays for) them again.
+          ref: main
           fetch-depth: 0
       - uses: actions/setup-python@v6
         with:
@@ -76,9 +79,17 @@ jobs:
             if ! git diff --cached --quiet; then
               git commit -q -m "images: generate and restyle post illustrations"
               # Posts can be pushed while images are generating: rebase onto the latest main and retry.
+              # -X ours keeps main's copy of any picture that is already there (in a rebase, "ours" is main),
+              # so an image drawn twice never stops the push; if the rebase still fails, start over from main
+              # and let the next round draw only what is still missing.
               for attempt in 1 2 3 4 5; do
                 git fetch -q origin main
-                git rebase -q origin/main
+                if ! git rebase -q -X ours origin/main; then
+                  git rebase --abort || true
+                  echo "::warning::Rebase failed; resetting to origin/main and drawing what is still missing."
+                  git reset -q --hard origin/main
+                  break
+                fi
                 if git push -q origin HEAD:main; then break; fi
                 if [ "$attempt" = 5 ]; then echo "::error::Could not push the images after 5 attempts."; exit 1; fi
                 sleep $((attempt * 10))

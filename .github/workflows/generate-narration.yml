@@ -26,6 +26,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
+          ref: main   # the latest main, so a queued run sees tracks the previous run already pushed
           fetch-depth: 0
       - uses: actions/setup-python@v6
         with:
@@ -49,7 +50,11 @@ jobs:
             git commit -q -m "narration: generate feature clip narration"
             for attempt in 1 2 3 4 5; do
               git fetch -q origin main
-              git rebase -q origin/main
+              # -X ours keeps main's copy of a track that is already there, so a duplicate never stops the push.
+              if ! git rebase -q -X ours origin/main; then
+                git rebase --abort || true
+                echo "::error::Could not rebase the narration onto main."; exit 1
+              fi
               if git push -q origin HEAD:main; then break; fi
               if [ "$attempt" = 5 ]; then echo "::error::Could not push the narration after 5 attempts."; exit 1; fi
               sleep $((attempt * 10))
