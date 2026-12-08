@@ -14,7 +14,7 @@ So we built the LearningClarity study platform to fit into the day you already h
 • The episode plays in a small docked player that keeps going while you move around the app.
 • In Explain Mode, Listen reads the current explanation aloud, useful when you are away from the screen.
 • Talk to This opens a live voice conversation with an AI tutor about what you are studying. Speak or type; the tutor always replies aloud.
-• It runs on the web, iPhone and Android, and your library, progress and plan are shared across devices, so the lesson you paused on the laptop is waiting on your phone.
+• It runs on the web, iPhone and Android, and your library, progress and plan are shared across devices, so the topic you started on the laptop is waiting on your phone.
 
 Our blog story follows Ewa, a fictional warehouse team lead with four weeks to learn planning before she runs her first planning meeting. She never finds a quiet hour. She studies in eleven-minute pieces at the bus stop, at lunch and at the kitchen table, and walks into that meeting ready.
 
@@ -34,7 +34,7 @@ Picture: https://blog.learningclarity.ai/assets/img/posts/study-on-any-device-sh
 
 What it does hand out is short gaps: the commute, the queue, the walk between meetings. When we shaped LearningClarity, one question kept coming back: can those gaps add up to real learning, or only to scrolling?
 
-That is why several features are built for moments away from a desk. Any topic or subtopic can become an AI podcast episode, a two-voice conversation between a host and an expert guest, generated once and saved for replay. Listen reads an Explain Mode explanation aloud. Talk to This is a live voice tutor: you speak or type, and it always replies aloud. And because the web app, iPhone and Android share one library, progress and plan, you pick up on the phone exactly where you stopped on the laptop.
+That is why several features are built for moments away from a desk. Any topic or subtopic can become an AI podcast episode, a two-voice conversation between a host and an expert guest, generated once and saved for replay. Listen reads an Explain Mode explanation aloud. Talk to This is a live voice tutor: you speak or type, and it always replies aloud. And because the web app, iPhone and Android share one library, progress and plan, the topic you started on the laptop is waiting on the phone.
 
 Our blog story follows Ewa, a fictional team lead with four weeks to learn planning for a new responsibility, through one ordinary day of studying in eleven-minute pieces.
 

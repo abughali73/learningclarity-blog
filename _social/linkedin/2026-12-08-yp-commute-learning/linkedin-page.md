@@ -8,7 +8,7 @@ So we built the LearningClarity study platform to fit into the day you already h
 • The episode plays in a small docked player that keeps going while you move around the app.
 • In Explain Mode, Listen reads the current explanation aloud, useful when you are away from the screen.
 • Talk to This opens a live voice conversation with an AI tutor about what you are studying. Speak or type; the tutor always replies aloud.
-• It runs on the web, iPhone and Android, and your library, progress and plan are shared across devices, so the lesson you paused on the laptop is waiting on your phone.
+• It runs on the web, iPhone and Android, and your library, progress and plan are shared across devices, so the topic you started on the laptop is waiting on your phone.
 
 Our blog story follows Ewa, a fictional warehouse team lead with four weeks to learn planning before she runs her first planning meeting. She never finds a quiet hour. She studies in eleven-minute pieces at the bus stop, at lunch and at the kitchen table, and walks into that meeting ready.
 

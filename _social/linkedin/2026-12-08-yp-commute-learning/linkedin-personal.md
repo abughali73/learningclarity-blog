@@ -2,7 +2,7 @@
 
 What it does hand out is short gaps: the commute, the queue, the walk between meetings. When we shaped LearningClarity, one question kept coming back: can those gaps add up to real learning, or only to scrolling?
 
-That is why several features are built for moments away from a desk. Any topic or subtopic can become an AI podcast episode, a two-voice conversation between a host and an expert guest, generated once and saved for replay. Listen reads an Explain Mode explanation aloud. Talk to This is a live voice tutor: you speak or type, and it always replies aloud. And because the web app, iPhone and Android share one library, progress and plan, you pick up on the phone exactly where you stopped on the laptop.
+That is why several features are built for moments away from a desk. Any topic or subtopic can become an AI podcast episode, a two-voice conversation between a host and an expert guest, generated once and saved for replay. Listen reads an Explain Mode explanation aloud. Talk to This is a live voice tutor: you speak or type, and it always replies aloud. And because the web app, iPhone and Android share one library, progress and plan, the topic you started on the laptop is waiting on the phone.
 
 Our blog story follows Ewa, a fictional team lead with four weeks to learn planning for a new responsibility, through one ordinary day of studying in eleven-minute pieces.
 
