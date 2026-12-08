@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Six weeks to the exam. Four friends, four different study apps."
+    points: ["A 300-page PDF on the kitchen table", "A 40-minute commute each way", "Very few free evenings"]
+    alt: "A woman at her kitchen table in the evening with a thick course binder, a laptop and a buzzing phone, with the words: Six weeks to the exam. Four friends, four different study apps."
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Learn your own material in order, then rehearse the real exam."
+    points: ["Explain Mode, one short section at a time", "Podcasts and Talk to This on the go", "Timed practice exams in Exam Mode"]
+    alt: "A woman on a morning tram with earbuds in, listening closely to a study podcast, with the words: Learn your own material in order, then rehearse the real exam."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "Pick the tool for what your exam tests, not for the most flashcards."
+    points: ["Strengths and areas to revisit after exams", "Pair it with Anki for long-term recall", "Try it free for your first week"]
+    alt: "A woman walking out of an exam centre at golden hour, smiling with relief, with the words: Pick the tool for what your exam tests, not for the most flashcards."
