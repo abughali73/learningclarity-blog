@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "You use AI tools every day. Do you really understand them?"
+    points: ["Asked to write your team's AI rules", "Daily use feels like expertise", "Data privacy is where the gaps hide"]
+    alt: "A smiling manager setting a coffee on a young colleague's desk and pointing at her as she laughs in surprise, with the words: You use AI tools every day. Do you really understand them?"
+  - art: scene-4
+    kicker: "How LearningClarity helps"
+    headline: "Find the gaps with a quiz, then revise what you missed."
+    points: ["Quiz Mode with an honest I don't know", "Missed pages marked in your saved lesson", "New questions, one per screen"]
+    alt: "A young woman working calmly on her laptop at a home desk at sunrise, beside a coffee and a paper calendar, with the words: Find the gaps with a quiz, then revise what you missed."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "Not just familiar: knowledge you can explain to your team."
+    points: ["The Review list shows your next review", "Exam Mode checks what really stayed", "Revise is in the web app for now"]
+    alt: "A young woman answering a colleague's question in a bright meeting room while her team and her manager listen, with the words: Not just familiar: knowledge you can explain to your team."
