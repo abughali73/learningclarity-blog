@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "You study all night. By morning, half the names are gone."
+    points: ["Twelve cranial nerves, swapping places", "Names learned without their jobs", "A practical exam getting closer"]
+    alt: "A tired medical student at her desk at night surrounded by anatomy textbooks, with the words: You study all night. By morning, half the names are gone."
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Learn what each structure does, one short page at a time."
+    points: ["Explain Mode, with Simplify when it's dense", "Visualize draws an illustration of the idea", "Quiz Mode: \"I don't know\" beats guessing"]
+    alt: "A medical student sketching a head with nerve paths in her notebook in the evening, smiling, with the words: Learn what each structure does, one short page at a time."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "Revision aimed at your weak spots, not the whole book."
+    points: ["Insights point to what needs work", "Practice exams with a performance summary", "A mastery level after every exam"]
+    alt: "A medical student by her window on a phone call, beaming with happy tears, with the words: Revision aimed at your weak spots, not the whole book."
