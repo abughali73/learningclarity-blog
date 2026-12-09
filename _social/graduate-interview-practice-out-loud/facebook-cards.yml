@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "You know your project inside out. Then you say it out loud."
+    points: ["Perfect in your head, messy out loud", "Two minutes, three unfinished sentences", "Interview on Friday"]
+    alt: "A young woman in a shared kitchen at night laughing in embarrassment while her flatmate holds up a phone timer, with the words: You know your project inside out. Then you say it out loud."
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Rehearse out loud with a live voice tutor, on your own material."
+    points: ["Talk to This: speak or type, it replies aloud", "Upload your report, describe the role", "Keep the transcript of each call"]
+    alt: "A young woman walking through a park at sunrise with earbuds in, talking out loud and gesturing, with the words: Rehearse out loud with a live voice tutor, on your own material."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "Answers you can actually say, calmly and on time."
+    points: ["Transcripts show where you ramble", "Quiz Mode finds the shaky areas first", "Works on web, iPhone and Android"]
+    alt: "A young woman in a navy suit calmly explaining her project to a three-person interview panel, with the words: Answers you can actually say, calmly and on time."
