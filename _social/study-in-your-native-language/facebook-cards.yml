@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "You understand every word on the slide, but not the idea."
+    points: ["Lectures in your second language", "Line-by-line translation gives word salad", "A hard question to answer out loud soon"]
+    alt: "A student in a lecture hall frowning at a projected beam diagram, with the words: You understand every word on the slide, but not the idea."
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Learn the idea in the language you think in."
+    points: ["Upload your slides, keep them in English", "Pick Arabic as the learning language", "Explain Mode, one page at a time"]
+    alt: "A student at her desk in the evening copying a beam drawing into her notebook, with the words: Learn the idea in the language you think in."
+  - art: scene-4
+    kicker: "What you get"
+    headline: "Understanding first, then the words for the exam."
+    points: ["A second topic in the exam's language", "Quiz Mode: \"I don't know\" shows real gaps", "Talk to This to rehearse out loud"]
+    alt: "A student walking along a canal at dusk with earphones in, talking as she walks, with the words: Understanding first, then the words for the exam."
