@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "A client asks: \"What makes you qualified for this?\""
+    points: ["Years of experience, but in another field", "A proposal due in two weeks", "\"I learn fast\" is not an answer"]
+    alt: "A freelancer on a video call in her rainy home office, pausing mid-sentence, with the words: A client asks: What makes you qualified for this?"
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Describe the new field in one sentence and start learning tonight."
+    points: ["A topic with subtopics, built for you", "Simplify, or a podcast for your walks", "Quiz Mode: \"I don't know\" beats guessing"]
+    alt: "A woman walking along a misty canal at dawn with earbuds in, with the words: Describe the new field in one sentence and start learning tonight."
+  - art: scene-6
+    kicker: "What you get"
+    headline: "Evidence of what you learned and how it was tested."
+    points: ["An exam on the whole topic", "A performance summary of your strengths", "A certificate for the topic when you qualify"]
+    alt: "A freelancer laughing on a video call in her sunny home office, with the words: Evidence of what you learned and how it was tested."
