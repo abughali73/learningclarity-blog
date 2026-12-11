@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "214 messages in the group chat. Nobody has learned a thing."
+    points: ["Four friends, four different levels", "\"Who has the slides?\" three times", "Calls that drift for ninety minutes"]
+    alt: "A student on her bed at night scrolling a long group chat on her phone, with the words: 214 messages in the group chat. Nobody has learned a thing."
+  - art: scene-4
+    kicker: "How LearningClarity helps"
+    headline: "One shared topic. Everyone keeps their own progress."
+    points: ["Share a topic by email to each friend", "Each friend gets an independent copy", "Quiz alone first and press \"I don't know\""]
+    alt: "A student drawing a simple diagram in a notebook at a kitchen table beside a laptop, with the words: One shared topic. Everyone keeps their own progress."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "One focused hour a week instead of four."
+    points: ["Bring your hardest subtopic to the call", "Five minutes each to explain it", "Then questions from the others"]
+    alt: "A student holding up a hand-drawn sketch to his laptop camera and explaining it on a video call, with the words: One focused hour a week instead of four."
