@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "You work nights. Their test week is in five weeks."
+    points: ["Twenty minutes together at breakfast", "\"Have you studied?\" starts an argument", "A teenager who doesn't want a babysitter"]
+    alt: "A father home from a night shift at dawn while his teenage daughter eats breakfast, with the words: You work nights. Their test week is in five weeks."
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Your teenager invites you. You get a report."
+    points: ["Nothing is shared until accepted", "Weekly report on the day and hour you pick", "A notification if they've been inactive"]
+    alt: "A father on his night break in a port control cabin smiling at his phone, with the words: Your teenager invites you. You get a report."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "One report a week. One good question."
+    points: ["Topic progress and recent quizzes", "Talk starts from facts, not worry", "They stay in charge of their studies"]
+    alt: "A daughter explaining with salt and pepper shakers while her father laughs at breakfast, with the words: One report a week. One good question."
