@@ -1,0 +1,16 @@
+cards:
+  - art: hero
+    kicker: "The situation"
+    headline: "Forty pages to learn. A week of meetings. No desk time."
+    points: ["A big client meeting on Friday", "Days spent on trams and pavements", "Reading at a desk is not an option"]
+    alt: "A sales rep leaving the office with earbuds in, phone and coffee in hand, with the words: Forty pages to learn. A week of meetings. No desk time."
+  - art: scene-1
+    kicker: "How LearningClarity helps"
+    headline: "Your document becomes a podcast that follows you."
+    points: ["Upload a PDF, get a topic", "A host and an expert guest talk it over", "Keeps playing while you open other screens"]
+    alt: "A sales rep on a tram at dawn, looking at his phone while an episode plays, with the words: Your document becomes a podcast that follows you."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "You find the gap before the client does."
+    points: ["Quiz Mode with an I don't know option", "Explain Mode and Visualize for the steps", "Walk in with answers, not slides"]
+    alt: "A sales rep on his sofa in the evening, smiling as he answers a short quiz, with the words: You find the gap before the client does."
