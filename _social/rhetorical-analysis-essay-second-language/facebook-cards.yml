@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "You understand it in French. The essay is in English."
+    points: ["You know every word but the two that matter", "A timed essay in four weeks", "Rereading the textbook doesn't help"]
+    alt: "A student frozen above a blank page in an English class, with the words: You understand it in French. The essay is in English."
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Learn it in your strongest language, then in English."
+    points: ["Choose the learning language per topic", "Same topic in French, then in English", "Quiz Mode shows what you can't explain yet"]
+    alt: "A student reading a lesson on his laptop in a school library, with the words: Learn it in your strongest language, then in English."
+  - art: scene-6
+    kicker: "What you get"
+    headline: "You stop translating in your head and start explaining."
+    points: ["Practise out loud with Talk to This", "A thesis in two minutes", "Effects explained, not just named"]
+    alt: "A teacher handing back an essay to a smiling student, with the words: You stop translating in your head and start explaining."
