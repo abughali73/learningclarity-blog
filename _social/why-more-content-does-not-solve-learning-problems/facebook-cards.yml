@@ -1,0 +1,16 @@
+cards:
+  - art: hero
+    kicker: "The situation"
+    headline: "More notes, more videos, more books. Still lost."
+    points: ["Pages highlighted, nothing recalled", "A failed mock, three weeks to go", "No idea where to start"]
+    alt: "A student on her bedroom floor at night surrounded by slides, textbooks and notes, with the words: More notes, more videos, more books. Still lost."
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Close the book. Recall first, then read only what you missed."
+    points: ["Upload one PDF, get a topic", "Quiz Mode with an I don't know option", "Explain Mode on the part you missed"]
+    alt: "A student in a library writing from memory with her textbook closed, with the words: Close the book. Recall first, then read only what you missed."
+  - art: scene-3
+    kicker: "What you get"
+    headline: "Fifteen minutes a day, and you can see what you know."
+    points: ["A score and a mastery level", "Your current streak keeps count", "Two short sections, not a chapter"]
+    alt: "A student at a tidy desk at sunset ticking a box in her notebook, the old piles stacked aside, with the words: Fifteen minutes a day, and you can see what you know."
