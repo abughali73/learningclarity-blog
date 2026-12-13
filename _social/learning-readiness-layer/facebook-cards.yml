@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Everyone clicked \"read\". The forms still came back wrong."
+    points: ["A new approval policy shared by email", "Fourteen forms returned in one week", "An audit in three weeks"]
+    alt: "A manager at her desk in late-afternoon light frowning at a stack of returned approval forms, with the words: Everyone clicked \"read\". The forms still came back wrong."
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Turn the policy PDF into a topic your teams can practise."
+    points: ["Upload the PDF, get subtopics", "Quiz Mode with an I don't know option", "Exam Mode with your own settings"]
+    alt: "A manager briefing finance, operations and procurement leads around a meeting table, with the words: Turn the policy PDF into a topic your teams can practise."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "See who understands the process before the audit does."
+    points: ["Weekly Supervision email reports", "Mastery shown for every subtopic", "An AI summary of areas to revisit"]
+    alt: "A manager leaning back in her office at dusk with a quiet smile beside her laptop, with the words: See who understands the process before the audit does."
