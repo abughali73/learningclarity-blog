@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Exam on Monday. Nobody in the group gets limiting reagents."
+    points: ["Four roommates, four different videos", "A group session with no shared plan", "Gaps nobody has named yet"]
+    alt: "A student on her top bunk late at night, lit by her phone, frowning at a chemistry textbook, with the words: Exam on Monday. Nobody in the group gets limiting reagents."
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "One topic from the professor's slides, shared with everyone."
+    points: ["Subtopics follow the slide titles", "Each friend gets an independent copy", "Quiz alone first and press \"I don't know\""]
+    alt: "A student at his desk at midnight typing on a laptop beside printed lecture slides, with the words: One topic from the professor's slides, shared with everyone."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "Study together, measure separately."
+    points: ["Each quiz breakdown shows your own gap", "Teach the subtopic you mastered", "Revise your weak spot with new questions"]
+    alt: "A student drawing bread and cheese on a small whiteboard while her roommates watch from the kitchen table, with the words: Study together, measure separately."
