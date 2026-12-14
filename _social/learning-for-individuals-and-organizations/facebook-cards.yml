@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "A new role in 12 days. Or a team to train in 3 weeks."
+    points: ["Years of experience, none of it on paper", "A handbook nobody has tested", "No way to see who is keeping up"]
+    alt: "A man studying alone at his kitchen table late at night beside a notebook of hand-drawn diagrams, with the words: A new role in 12 days. Or a team to train in 3 weeks."
+  - art: scene-4
+    kicker: "How LearningClarity helps"
+    headline: "One platform for the learner and for the trainer."
+    points: ["Describe your goal, or upload your handbook", "Quiz first, with an \"I don't know\" option", "Share the topic with each person by email"]
+    alt: "A trainer leading a session for five new project coordinators around a long sunlit table, with the words: One platform for the learner and for the trainer."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "Know what you know, and what to revisit."
+    points: ["Exam summary of areas to revisit", "Supervision reports, person by person", "A score is one piece of evidence"]
+    alt: "A man showing his hand-drawn notebook to a laughing younger colleague at a training table in golden light, with the words: Know what you know, and what to revisit."
