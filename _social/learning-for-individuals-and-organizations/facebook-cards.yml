@@ -3,7 +3,7 @@ cards:
     kicker: "The situation"
     headline: "A new role in 12 days. Or a team to train in 3 weeks."
     points: ["Years of experience, none of it on paper", "A handbook nobody has tested", "No way to see who is keeping up"]
-    alt: "A man studying alone at his kitchen table late at night beside a notebook of hand-drawn diagrams, with the words: A new role in 12 days. Or a team to train in 3 weeks."
+    alt: "A man studying at his laptop in a bright office beside a notebook of hand-drawn diagrams, with the words: A new role in 12 days. Or a team to train in 3 weeks."
   - art: scene-4
     kicker: "How LearningClarity helps"
     headline: "One platform for the learner and for the trainer."
@@ -13,4 +13,4 @@ cards:
     kicker: "What you get"
     headline: "Know what you know, and what to revisit."
     points: ["Exam summary of areas to revisit", "Supervision reports, person by person", "A score is one piece of evidence"]
-    alt: "A man showing his hand-drawn notebook to a laughing younger colleague at a training table in golden light, with the words: Know what you know, and what to revisit."
+    alt: "A man showing his hand-drawn notebook to a smiling younger colleague at a training table, with the words: Know what you know, and what to revisit."
