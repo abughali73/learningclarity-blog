@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Everyone opened the policy PDF. Who understood it?"
+    points: ["An opened file only shows access", "Printed copies left in the tray", "An audit coming next week"]
+    alt: "A woman picks up an untouched policy pack from a stack in an office printer tray, with the words: Everyone opened the policy PDF. Who understood it?"
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Turn the document into a quiz, and take it yourself first."
+    points: ["Upload the PDF, get topics and subtopics", "Quiz Mode with an \"I don't know\" option", "Share the topic with colleagues by email"]
+    alt: "A woman sketches boxes and arrows on a notepad while a young colleague leans in and nods, with the words: Turn the document into a quiz, and take it yourself first."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "Evidence of understanding, not a read receipt."
+    points: ["See the gaps instead of lucky guesses", "Exam summary of areas to revisit", "Find the wording that needs fixing"]
+    alt: "A woman smiles at her desk at dusk beside a policy pack full of coloured tabs as a colleague waves goodbye, with the words: Evidence of understanding, not a read receipt."
