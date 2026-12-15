@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Hours of study, a long streak. So why the doubt?"
+    points: ["A streak counts the days you showed up", "Rereading feels like progress", "The exam date does not move"]
+    alt: "A tired woman rests her chin on her hand at her desk late at night, with the words: Hours of study, a long streak. So why the doubt?"
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Test first, reread second, and say \"I don't know\"."
+    points: ["Quiz Mode shows score and mastery level", "Exam Mode: timed, with an AI summary", "Invite a supervisor for email reports"]
+    alt: "A woman circles a weak area in red in her notebook while holding a tablet, with the words: Test first, reread second, and say I don't know."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "Evidence you are ready, not just proof you were busy."
+    points: ["Weak areas you can name and fix", "A trend someone else can see", "A clear point to stop rereading"]
+    alt: "A woman smiles quietly at golden hour as she adds a final tick in her notebook, with the words: Evidence you are ready, not just proof you were busy."
