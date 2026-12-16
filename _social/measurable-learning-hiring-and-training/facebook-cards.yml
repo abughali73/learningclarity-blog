@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "A new hire attended everything. Can he take calls alone?"
+    points: ["Attendance at 100%", "Handouts left on the chairs", "A 30-day review coming up"]
+    alt: "A manager stands alone in an empty training room holding untouched handouts, with the words: A new hire attended everything. Can he take calls alone?"
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Turn your handbook into a topic to practise, not just read."
+    points: ["Upload your policies as PDF or Word", "Quiz Mode with an \"I don't know\" option", "Weekly Supervision email reports"]
+    alt: "A manager welcomes a new employee to his desk on his first morning, with the words: Turn your handbook into a topic to practise, not just read."
+  - art: scene-4
+    kicker: "What you get"
+    headline: "Weak spots in week three, not after a customer complaint."
+    points: ["Mastery levels for each subtopic", "An exam with an AI performance summary", "A clear answer at the 30-day review"]
+    alt: "A manager and a new hire talk in armchairs by a window, laptop closed, with the words: Weak spots in week three, not after a customer complaint."
