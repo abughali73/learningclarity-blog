@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Everyone attended the training. Who is actually ready?"
+    points: ["Modules marked complete", "Answers still missing on real calls", "Launch day does not move"]
+    alt: "A manager watches a new support agent hesitate during a customer call, with the words: Everyone attended the training. Who is actually ready?"
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Define \"complete\" first, then practise and check it."
+    points: ["Quiz Mode with an \"I don't know\" option", "Exam Mode with an AI performance summary", "Supervisors get email progress reports"]
+    alt: "A trainer leans in to answer a colleague's question in a bright training room, with the words: Define complete first, then practise and check it."
+  - art: scene-4
+    kicker: "What you get"
+    headline: "A list of who is ready, by name, not who showed up."
+    points: ["Shared gaps that point to unclear material", "A coaching cue instead of exclusion", "A certificate for qualifying exam results"]
+    alt: "Two managers review exam results together in a glass meeting room at dusk, with the words: A list of who is ready, by name, not who showed up."
