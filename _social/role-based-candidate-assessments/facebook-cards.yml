@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Great interview, polished CV. Do they know your rules?"
+    points: ["Generic tests ignore your own policies", "Interviews reward confidence, not knowledge", "Offers have to go out this month"]
+    alt: "An HR lead and a team lead go through a policy binder on a quiet contact centre floor, with the words: Great interview, polished CV. Do they know your rules?"
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Build the test from the policies the job relies on."
+    points: ["Upload your own policy documents", "A senior employee tries Quiz Mode first", "Same Exam Mode settings for everyone"]
+    alt: "A senior agent shows the HR lead something on a laptop at a small round table, with the words: Build the test from the policies the job relies on."
+  - art: scene-4
+    kicker: "What you get"
+    headline: "A result you can explain, and a clear place to start onboarding."
+    points: ["Score, mastery level and AI summary", "Strengths and areas to revisit", "Interviews and tasks still count"]
+    alt: "The HR lead hands a new employee a coffee on his first morning at his desk, with the words: A result you can explain, and a clear place to start onboarding."
