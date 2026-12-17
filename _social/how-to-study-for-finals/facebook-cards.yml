@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Four finals in 14 days. Which subject do you study first?"
+    points: ["Every subject feels urgent", "An even timetable only looks fair", "Rereading feels like progress"]
+    alt: "A university adviser leans across her desk towards a student holding a folded timetable, with the words: Four finals in 14 days. Which subject do you study first?"
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Quiz every subject first. Then build your plan."
+    points: ["Upload your lecture slides", "Quiz Mode with an \"I don't know\" option", "Solid, Shaky or Needs revision per subtopic"]
+    alt: "A student regroups coloured sticky notes on a cork board above his desk, with the words: Quiz every subject first. Then build your plan."
+  - art: scene-6
+    kicker: "What you get"
+    headline: "Your hours go to your weakest subjects, not to fairness."
+    points: ["Revise all works through weak subtopics", "A new quiz every few days to recheck", "Exam Mode with an AI performance summary"]
+    alt: "A student walks down the steps of an exam hall in winter sun, smiling with relief, with the words: Your hours go to your weakest subjects, not to fairness."
