@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "A pile of material. No idea what has actually been learned."
+    points: ["An exam on Friday, nine weeks of slides", "A new starter on Wednesday, a thick handbook", "Rereading feels like work, but proves nothing"]
+    alt: "A student leaning back at a late-night desk buried in stacks of lecture handouts, with the words: A pile of material. No idea what has actually been learned."
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "One platform for a student and for an HR team."
+    points: ["Upload your slides or procedures as a PDF", "Quiz first, with an \"I don't know\" option", "Invite a teacher or manager to supervise"]
+    alt: "An HR lead and a hiring manager discussing quiz questions in a glass meeting room, with the words: One platform for a student and for an HR team."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "Agree what \"ready\" means, then prove it."
+    points: ["Exam summary of areas to revisit", "A certificate your supervisor hears about", "Progress reports without chasing anyone"]
+    alt: "A student walking out of an exam hall at golden hour, smiling with relief, with the words: Agree what ready means, then prove it."
