@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "A new skill needed in 30 days. Your evenings are already full."
+    points: ["Kids, work, then maybe 15 minutes", "Long video tutorials never get watched", "Weekend courses are out of the question"]
+    alt: "A manager hands a thick binder to a surprised colleague at her desk, with the words: A new skill needed in 30 days. Your evenings are already full."
+  - art: scene-4
+    kicker: "How LearningClarity helps"
+    headline: "One short section a night, even on the hard days."
+    points: ["Explain Mode, one short section at a time", "A Knowledge Check after each section", "Resume takes you back to where you stopped"]
+    alt: "A woman sits on a dim hallway floor late at night, answering a question on her phone, with the words: One short section a night, even on the hard days."
+  - art: scene-6
+    kicker: "What you get"
+    headline: "A streak that keeps you going, and real skills at the end."
+    points: ["Current streak counts consecutive days", "Longest streak keeps your personal best", "Badges like First Topic and 7-Day Streak"]
+    alt: "A woman presents printed charts to her manager, who nods with approval, with the words: A streak that keeps you going, and real skills at the end."
