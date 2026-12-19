@@ -148,3 +148,58 @@ ideas:
     takeaway: "Choosing the learning language per topic lets a family study the same idea in either language."
     cta: "Create the same topic in your home language and in the school's language, and study them side by side."
     blog_ref: 2026-11-03-study-in-your-native-language
+
+  # ---------- added 19 Dec 2026 (backlog run) ----------
+  - id: yp-ai-literacy-not-just-usage
+    audience: young-professional
+    angle: "Using AI tools every day is not the same as understanding them: find the real gaps before your team relies on you."
+    hook: "\"You use these tools more than anyone here, so you write the rules.\" Two weeks to the team meeting."
+    capabilities: [quiz-mode, revise, exam-mode, talk-to-this]
+    takeaway: "A quiz before reading shows the gap daily use hides; Revise goes back to the exact pages behind each mistake."
+    cta: "Take a short quiz on the topic you think you already know, and press Revise on whatever comes back Shaky."
+    blog_ref: 2026-12-08-ai-literacy-at-work-myth
+
+  - id: yp-apprentice-explain-on-paper
+    audience: young-professional
+    angle: "Apprentices and new technicians: prove you understand the theory by drawing it, not by nodding along."
+    hook: "One lamp dark, the others still on, and the trainer asks why. The theory from first year is suddenly gone."
+    capabilities: [visualize, explain-mode, quiz-mode, revise]
+    takeaway: "If you can redraw an idea from memory, you understand it; if not, ask for a picture and try again."
+    cta: "Open the one idea you freeze on, tap Visualize before you reread anything, and redraw it from memory."
+    blog_ref: 2026-12-03-series-and-parallel-circuits-apprentice
+
+  - id: sp-new-niche-client-proof
+    audience: seasoned-professional
+    angle: "Fifteen years in your craft, and a client asks about a field that is new to you: learn it and show how you know."
+    hook: "Twenty minutes into the call, the prospect asked kindly but directly: \"What makes you qualified to write about this?\""
+    capabilities: [describe-topic, explain-mode, quiz-mode, exam-mode, certificates]
+    takeaway: "Name the gap precisely, test yourself before the client does, and be honest about what a certificate is and is not."
+    cta: "Describe the subject clients keep asking you about in one sentence tonight, and aim for a certificate in it."
+    blog_ref: 2026-12-10-prove-skills-to-clients-certificate
+
+  - id: sp-return-after-career-break
+    audience: seasoned-professional
+    angle: "Returning after years away: your experience still counts, and the tools that changed can be learned in order."
+    hook: "A job advert flat on the kitchen table, seven skills listed, and after six years away only three names look familiar."
+    capabilities: [learning-plans, explain-mode, exam-mode, revise, progress]
+    takeaway: "A plan of courses in a suggested order turns \"everything has changed\" into one finishable block at a time."
+    cta: "Write the role you want to return to in one sentence tonight and let LearningClarity turn it into a plan."
+    blog_ref: 2026-12-01-return-to-work-after-career-break
+
+  - id: pa-teen-explain-not-describe
+    audience: parent
+    angle: "A teenager who can name the idea but cannot explain it yet: practise the explanation out loud before the timed test."
+    hook: "The essay prompt went up on the screen. He knew every word except the two that mattered."
+    capabilities: [explain-mode, quiz-mode, talk-to-this, languages]
+    takeaway: "Explaining an idea out loud is the skill a test checks; short spoken practice turns knowing into answering."
+    cta: "Ask your teenager to explain tonight's hardest idea out loud in three short Talk to This calls this week."
+    blog_ref: 2026-12-12-rhetorical-analysis-essay-second-language
+
+  - id: pa-learn-by-listening-tired-eyes
+    audience: parent
+    angle: "After a full day of screens, some children learn better by listening: study time that rests the eyes."
+    hook: "Homework time, and the screen is the last thing anyone in the house wants to look at."
+    capabilities: [listen, podcasts, age-adapted]
+    takeaway: "Listen and AI podcast episodes let a learner keep going away from the screen, at their own pace."
+    cta: "Turn the subtopic your child finds hardest into a podcast episode and listen to it together on the next car ride."
+    blog_ref: 2026-10-27-learn-by-listening-with-ai
