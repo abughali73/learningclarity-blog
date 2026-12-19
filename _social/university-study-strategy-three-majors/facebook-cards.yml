@@ -1,0 +1,16 @@
+cards:
+  - art: hero
+    kicker: "The situation"
+    headline: "Three majors, one semester, and a table buried in lecture notes."
+    points: ["400 slides of embryology", "A data structures midterm in 7 weeks", "A contract law reader as thick as a brick"]
+    alt: "Three university flatmates at a kitchen table covered in books and printed lecture notes at dusk, with the words: Three majors, one semester, and a table buried in lecture notes."
+  - art: scene-4
+    kicker: "How LearningClarity helps"
+    headline: "Upload your own lectures. Study them at the desk or on the move."
+    points: ["Your files become topics and subtopics", "Explain Mode, one short section at a time", "Listen and AI podcasts for the commute"]
+    alt: "A law student on a tram at dawn with earbuds in, listening and looking out of the window, with the words: Upload your own lectures. Study them at the desk or on the move."
+  - art: scene-6
+    kicker: "What you get"
+    headline: "A study strategy built from your own course, not a blank page."
+    points: ["Quizzes with an honest I don't know", "Know where to study next", "Free first week, then Bronze at $3.99/month"]
+    alt: "Three flatmates walking out of a university building into bright winter sunlight, relieved, with the words: A study strategy built from your own course, not a blank page."
