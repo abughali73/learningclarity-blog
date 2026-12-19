@@ -203,3 +203,57 @@ ideas:
     takeaway: "Listen and AI podcast episodes let a learner keep going away from the screen, at their own pace."
     cta: "Turn the subtopic your child finds hardest into a podcast episode and listen to it together on the next car ride."
     blog_ref: 2026-10-27-learn-by-listening-with-ai
+
+  - id: yp-new-hire-first-30-days
+    audience: young-professional
+    angle: "New in the job: show your manager you are ready for the first solo task with evidence, not just a finished module."
+    hook: "Day 24 of the new job, and the 30-day review is next week. \"Completed onboarding\" is all the system says about you."
+    capabilities: [describe-topic, quiz-mode, exam-mode, certificates]
+    takeaway: "Quiz results and an exam on the whole topic tell a manager more about readiness than attendance ever can."
+    cta: "Describe the first task you will do on your own and take a quiz on it before your review."
+    blog_ref: 2026-11-02-measurable-learning-hiring-and-training
+
+  - id: yp-customer-calls-confidence
+    audience: young-professional
+    angle: "Early in a customer-facing job: rehearse the hard conversations out loud before the next real call."
+    hook: "The same customer question, the third time this week, and the same pause before the answer."
+    capabilities: [talk-to-this, quiz-mode, exam-mode]
+    takeaway: "Short spoken rehearsals turn the answer you know into the answer you can give on a live call."
+    cta: "Pick the customer question you dread most and rehearse it in three short Talk to This calls this week."
+    blog_ref: 2026-10-27-call-center-nps-training-story
+
+  - id: sp-board-question-in-days
+    audience: seasoned-professional
+    angle: "Decades of experience, and the board needs an answer in a discipline next to yours, in days, not months."
+    hook: "Prices up 35%, a board meeting in days, and everyone turns to the plant accountant."
+    capabilities: [describe-topic, explain-mode, quiz-mode, exam-mode]
+    takeaway: "Describe the exact decision you face; a focused topic beats a general course when the deadline is days away."
+    cta: "Describe the decision your next big meeting depends on, and study only the subtopics it needs."
+    blog_ref: 2026-10-30-cost-accounting-currency-crisis-story
+
+  - id: sp-late-career-step-up
+    audience: seasoned-professional
+    angle: "Stepping up after many years in the same role: short daily sessions that fit around shifts."
+    hook: "Years behind the wheel, a depot supervisor interview in five weeks, and a twelve-minute break at the terminus."
+    capabilities: [listen, streaks-achievements, quiz-mode]
+    takeaway: "Twelve focused minutes a day, tracked by a streak, add up to real preparation for the next step."
+    cta: "Find the twelve minutes your day already has and use them for one short section tomorrow."
+    blog_ref: 2026-12-05-short-study-sessions-bus-driver
+
+  - id: pa-university-finals-from-afar
+    audience: parent
+    angle: "Your child is at university and finals are coming: help them start with an honest picture, not more hours."
+    hook: "Four exams in fourteen days, and the phone call home starts with \"I don't even know where to begin.\""
+    capabilities: [quiz-mode, progress, revise]
+    takeaway: "A quick quiz in every subject first shows where the time should go; mastery levels make the plan obvious."
+    cta: "Suggest your student takes one short quiz per subject before planning a single study hour."
+    blog_ref: 2026-12-17-how-to-study-for-finals
+
+  - id: pa-one-topic-for-siblings
+    audience: parent
+    angle: "Build a topic once and share it with each of your children: everyone keeps their own progress."
+    hook: "Two children, the same history chapter a year apart, and one parent explaining it twice."
+    capabilities: [sharing, progress, quiz-mode]
+    takeaway: "A shared topic gives each child an independent copy and their own progress, with the lessons already written."
+    cta: "Create the topic once and share it with each child's account by email."
+    blog_ref: 2026-11-03-online-study-group-shared-topic
