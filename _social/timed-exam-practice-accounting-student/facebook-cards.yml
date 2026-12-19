@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "You know the material. The clock runs out anyway."
+    points: ["Question 27 of 40, ten minutes left", "Thirteen questions never read", "Right answers, not enough of them"]
+    alt: "A student gripping his pen in an exam hall, staring at an unfinished answer booklet, with the words: You know the material. The clock runs out anyway."
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Practise the exam the way it will really feel."
+    points: ["Timed mock exams from your own notes", "Medium, Hard or Random difficulty", "A full review of every question"]
+    alt: "A student taking a timed mock exam on his laptop at a desk in his room at night, with the words: Practise the exam the way it will really feel."
+  - art: scene-6
+    kicker: "What you get"
+    headline: "Time to finish, and time to check your answers."
+    points: ["Your weak question types, named", "Short quizzes to fix them", "Free first week to try it"]
+    alt: "A student laying down his pen with minutes to spare in a sunlit exam hall, with the words: Time to finish, and time to check your answers."
