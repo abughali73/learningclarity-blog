@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Your boss needs a plan you were never trained to make."
+    points: ["A deadline in days, not months", "New terms far beyond your routine", "No time for a full course"]
+    alt: "A plant director leaning over a desk and speaking urgently to an accountant in a factory office, with the words: Your boss needs a plan you were never trained to make."
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Describe the problem. Get a study topic built around it."
+    points: ["Subtopics you choose to focus on", "Simplify, Explain Further, Visualize", "Listen while you work"]
+    alt: "An accountant typing on a laptop at his home desk late at night beside an open notebook, with the words: Describe the problem. Get a study topic built around it."
+  - art: hero
+    kicker: "What you get"
+    headline: "Walk into the meeting ready, with proof you know it."
+    points: ["Practise your answers out loud", "A full-topic exam before the day", "A certificate anyone can verify"]
+    alt: "An accountant standing at the head of a boardroom table, calmly answering the finance director while board members listen, with the words: Walk into the meeting ready, with proof you know it."
