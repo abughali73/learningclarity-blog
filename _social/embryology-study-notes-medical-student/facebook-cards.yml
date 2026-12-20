@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Four days to a viva. A whole textbook still to go."
+    points: ["Pages highlighted, little understood", "Explaining it out loud feels impossible", "Rereading eats the time you have"]
+    alt: "A medical student in a lab coat reading a message on her phone in a hospital corridor at night, with the words: Four days to a viva. A whole textbook still to go."
+  - art: hero
+    kicker: "How LearningClarity helps"
+    headline: "One subtopic, one short page at a time."
+    points: ["Simplify and memory tricks when stuck", "Illustrations, videos and Listen", "Your notes kept in one PDF notebook"]
+    alt: "A medical student at her desk late at night with a highlighter over a printed notes document, with the words: One subtopic, one short page at a time."
+  - art: scene-7
+    kicker: "What you get"
+    headline: "Notes you understand, in an order you can explain."
+    points: ["Quizzes with an I don't know option", "Gaps found before the exam does", "Free first week to try it"]
+    alt: "A medical student calmly explaining to her examiner in a wood-panelled exam room, with the words: Notes you understand, in an order you can explain."
