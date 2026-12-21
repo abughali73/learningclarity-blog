@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Practice quizzes said 85%. The real test said 61%."
+    points: ["Lucky guesses counted as right", "No idea which topics were weak", "Rereading notes didn't help"]
+    alt: "A student in a lecture hall holding a graded test face-down against her chest, with the words: Practice quizzes said 85%. The real test said 61%."
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Press \"I don't know\" instead of guessing."
+    points: ["Quiz Mode: pick subtopics and types", "Results split right, wrong, don't know", "Ask why an answer is wrong"]
+    alt: "A student on her bed at night, her finger hovering above the laptop trackpad, with the words: Press I don't know instead of guessing."
+  - art: scene-5
+    kicker: "What you get"
+    headline: "A score you can trust, and you study only the gaps."
+    points: ["See exactly which subtopics need you", "Explain Mode, Simplify and Visualize", "One free week to try it"]
+    alt: "A student smiling with relief in a sunlit corridor as her lab partner leans in, with the words: A score you can trust, and you study only the gaps."
