@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Your child asks a big question. You don't know the answer."
+    points: ["\"Why doesn't the Moon fall down?\"", "Articles too simple or far too hard", "A class talk due in ten days"]
+    alt: "A girl pointing at a full Moon from the back seat of a car while her dad looks up from the wheel, with the words: Your child asks a big question. You don't know the answer."
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "One question, two lessons: one for you, one at their age."
+    points: ["Describe the question in one sentence", "Simplify, Ask and Help me remember", "A two-voice podcast for the car"]
+    alt: "A girl on a sofa with a tablet, raising one hand as if asking a question, with the words: One question, two lessons: one for you, one at their age."
+  - art: hero
+    kicker: "What you get"
+    headline: "You both understand it, and they can explain it themselves."
+    points: ["Learn side by side, then compare", "Knowledge Checks catch mix-ups early", "One free week to try it"]
+    alt: "A girl swinging a tennis ball on a string in the garden at dusk while her dad kneels beside her, a full Moon rising behind them, with the words: You both understand it, and they can explain it themselves."
