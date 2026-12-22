@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "50 vetted hires by Monday. You have until Tuesday night to learn how."
+    points: ["Job boards sending weak applicants", "Onboarding 50 people at once", "No time for a training course"]
+    alt: "An operations director placing a thick contract folder on a recruiter's desk beside a stack of CVs, with the words: 50 vetted hires by Monday. You have until Tuesday night to learn how."
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Describe the challenge. Learn it between interviews."
+    points: ["One description becomes a topic", "Listen and AI podcasts on the move", "Quiz Mode and Talk to This to rehearse"]
+    alt: "A recruiter listening with one earbud by a window while candidates wait behind her, with the words: Describe the challenge. Learn it between interviews."
+  - art: hero
+    kicker: "What you get"
+    headline: "A plan you understand, and proof that you are ready."
+    points: ["See your gaps before candidates do", "Exam Mode across every subtopic", "A certificate for the topic"]
+    alt: "A recruiter standing with an estate manager in front of rows of uniformed security guards at sunrise, with the words: A plan you understand, and proof that you are ready."
