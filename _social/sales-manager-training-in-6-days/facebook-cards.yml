@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Promoted on Tuesday. Leading the sales team on Monday."
+    points: ["Forecasts, quotas and territories", "Yesterday's peers are now your team", "No time for a management course"]
+    alt: "A general manager leaning across her desk towards a stunned new sales lead in golden afternoon light, with the words: Promoted on Tuesday. Leading the sales team on Monday."
+  - art: scene-5
+    kicker: "How LearningClarity helps"
+    headline: "Describe your new role. Learn it between meetings."
+    points: ["One sentence becomes a full topic", "Listen and AI podcasts on the move", "Rehearse out loud with Talk to This"]
+    alt: "A man rehearsing out loud in his living room at night beside a laptop, with the words: Describe your new role. Learn it between meetings."
+  - art: hero
+    kicker: "What you get"
+    headline: "Walk into your first review ready, with proof."
+    points: ["Quiz Mode shows your weak spots", "Exam Mode across every subtopic", "A certificate anyone can verify"]
+    alt: "A new sales manager standing at the head of a conference table, calmly answering a senior rep while the team listens, with the words: Walk into your first review ready, with proof."
