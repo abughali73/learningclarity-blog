@@ -257,3 +257,58 @@ ideas:
     takeaway: "A shared topic gives each child an independent copy and their own progress, with the lessons already written."
     cta: "Create the topic once and share it with each child's account by email."
     blog_ref: 2026-11-03-online-study-group-shared-topic
+
+  # ---------- added 22 Dec 2026 (fewer than 5 unused ideas) ----------
+  - id: yp-maths-behind-the-code
+    audience: young-professional
+    angle: "Early in a data or engineering role: you can run the code, now learn the maths behind it so you can explain it."
+    hook: "The model worked. Then the senior engineer asked why, and the answer was a long pause."
+    capabilities: [describe-topic, explain-mode, visualize, quiz-mode]
+    takeaway: "Ask for a simpler explanation or a picture of the one idea you skip over, then check yourself with a short quiz."
+    cta: "Describe the concept you use every day but could not explain on a whiteboard, and study its first subtopic tonight."
+    blog_ref: 2026-11-12-linear-algebra-for-machine-learning
+
+  - id: yp-study-the-company-docs
+    audience: young-professional
+    angle: "New role, a folder of internal documents: learn exactly what your employer requires from the material itself."
+    hook: "Welcome email, eleven attachments, and a manager who says \"Have a read through these this week.\""
+    capabilities: [upload-material, explain-mode, quiz-mode, progress]
+    takeaway: "Uploading the documents you were given turns a reading list into lessons that follow their own structure, with a quiz at the end."
+    cta: "Upload the one document your new role depends on most and take a short quiz on it before Friday."
+    blog_ref: 2026-11-06-upload-notes-slides-photos-and-links-to-study
+
+  - id: sp-learn-outside-your-field
+    audience: seasoned-professional
+    angle: "Late in a career, learning something new outside your field: short podcast episodes on a daily walk."
+    hook: "Forty years in one profession, and a new volunteer role that needs a subject she never studied."
+    capabilities: [podcasts, explain-mode, talk-to-this]
+    takeaway: "A two-voice podcast on the walk, a short lesson at home and a spoken rehearsal make a new subject feel familiar fast."
+    cta: "Turn the first topic of the subject you have always meant to learn into a podcast episode for tomorrow's walk."
+    blog_ref: 2026-12-07-learn-art-history-with-podcasts
+
+  - id: sp-study-without-screen-strain
+    audience: seasoned-professional
+    angle: "Experienced professionals whose eyes tire of screens: keep learning with the keyboard, Listen and one page at a time."
+    hook: "The training portal opened at 9. By 9:20 the zoom was at 200% and the page still would not sit still."
+    capabilities: [accessibility, listen, explain-mode]
+    takeaway: "Keyboard navigation, strong contrast and lessons read aloud let you learn at your own pace without fighting the screen."
+    cta: "Open one lesson tomorrow, let Listen read it aloud, and move through it with the keyboard only."
+    blog_ref: 2026-11-22-accessible-online-learning-low-vision
+
+  - id: pa-shift-work-progress-reports
+    audience: parent
+    angle: "Parents on night or early shifts: follow your teenager's progress on your own schedule, not at the kitchen table."
+    hook: "You leave for the night shift at seven; your daughter starts revising at eight. The test is in five weeks."
+    capabilities: [supervision, quiz-mode, progress]
+    takeaway: "A report at the day, hour and time zone you choose gives a working parent the picture without hovering."
+    cta: "Send a supervision request and set the report for the hour you are actually awake."
+    blog_ref: 2026-12-11-support-teenager-studies-night-shifts
+
+  - id: pa-learn-it-together-young-child
+    audience: parent
+    angle: "A young child asks a question you cannot answer: learn the same topic at your two levels, then talk about it."
+    hook: "\"Why doesn't the Moon fall down?\" asked at bedtime, and the honest answer was \"I don't know either.\""
+    capabilities: [age-adapted, describe-topic, explain-mode, listen]
+    takeaway: "Explanations pitched at each learner's age let a parent and a young child learn one idea side by side."
+    cta: "Type your child's latest big question as a topic on both your accounts and compare what you each learned."
+    blog_ref: 2026-12-21-explain-gravity-to-a-child
