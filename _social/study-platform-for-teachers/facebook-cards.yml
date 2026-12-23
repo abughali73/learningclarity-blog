@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "One class, one test, and a third of them still guessing."
+    points: ["A class average hides who is stuck", "Every student stuck somewhere else", "No time to check everyone"]
+    alt: "A teacher at her kitchen table in the evening with lesson notes and a laptop, with the words: One class, one test, and a third of them still guessing."
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Share one topic, then see exactly where each student is stuck."
+    points: ["Each student gets their own copy", "Supervision emails weekly reports", "Quiz results for every student"]
+    alt: "A teacher in an empty staff room at dawn reading a report on her tablet, with the words: Share one topic, then see exactly where each student is stuck."
+  - art: hero
+    kicker: "What you get"
+    headline: "You close the gaps yourself, and the whole class gets certified."
+    points: ["Know who needs you, and where", "Exam Mode on the whole topic", "Notified when a certificate is earned"]
+    alt: "A teacher smiling at three certificates on her desk in an empty classroom at golden hour, with the words: You close the gaps yourself, and the whole class gets certified."
