@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Angry callers, rigid scripts, and six days to raise your score."
+    points: ["Roaming bills and data overages", "Callers who are lost in their settings", "Customers threatening to switch"]
+    alt: "A call-center agent in a headset pausing on a busy floor to look up at a large contest banner, with the words: Angry callers, rigid scripts, and six days to raise your score."
+  - art: scene-5
+    kicker: "How LearningClarity helps"
+    headline: "Rehearse the hardest calls out loud before they happen."
+    points: ["Talk to This, a live voice tutor", "Listen and AI podcasts on breaks", "Quiz Mode finds your weak spots"]
+    alt: "A woman on her sofa at night speaking out loud to her laptop with an open hand gesture, with the words: Rehearse the hardest calls out loud before they happen."
+  - art: scene-6
+    kicker: "What you get"
+    headline: "Calm words when the caller is shouting, and proof you know them."
+    points: ["A plan for each kind of caller", "A 30-question exam on every subtopic", "A certificate anyone can verify"]
+    alt: "Close-up of a call-center agent in a headset listening calmly with a gentle smile, with the words: Calm words when the caller is shouting, and proof you know them."
