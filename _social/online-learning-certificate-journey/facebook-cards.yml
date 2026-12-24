@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "A new project on Monday, and six days to learn how to lead it."
+    points: ["Never managed a project before", "No time for forty open browser tabs", "Wants something to show for it"]
+    alt: "A young woman on an evening train, head against the window, lost in thought, with the words: A new project on Monday, and six days to learn how to lead it."
+  - art: scene-5
+    kicker: "How LearningClarity helps"
+    headline: "Short lessons, a podcast for the commute, a tutor to talk to."
+    points: ["Explain Mode, one page at a time", "Quiz Mode with an I don't know option", "Talk to This, a live voice tutor"]
+    alt: "A young woman on a sofa at night, talking out loud to her laptop as she works through a topic, with the words: Short lessons, a podcast for the commute, a tutor to talk to."
+  - art: hero
+    kicker: "What you get"
+    headline: "A real exam on the whole topic, and a certificate for passing it."
+    points: ["Exam Mode with a full question review", "A summary of strengths and gaps", "A free first week to try it all"]
+    alt: "A young woman at her kitchen table in golden afternoon light, fists raised in quiet celebration, a certificate beside her laptop, with the words: A real exam on the whole topic, and a certificate for passing it."
