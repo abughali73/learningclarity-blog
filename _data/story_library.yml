@@ -1177,7 +1177,7 @@ ideas:
     capability: subscription
     approach: before and after
     audience: Parents paying for private tutoring for more than one child
-    challenge: "Natalie, a single mother of two, pays for weekly maths and science tutoring for her 15-year-old and 12-year-old and can no longer afford both."
+    challenge: "Natalie, a single mother of two, pays for weekly maths and science tutoring for her 15-year-old and 16-year-old and can no longer afford both."
     hook: "The tutor's invoice on the fridge, next to the electricity bill, and a choice about which child loses their lessons."
     features:
       - {name: Monthly plans, helps: "One plan priced per month from $3.99 (Bronze), with the allowance used shown as a percentage and every feature labelled when it uses it."}
@@ -1186,10 +1186,10 @@ ideas:
       - {name: Quiz and Exam Mode, helps: "Results show what each child really knows, not just time spent in a lesson."}
     outline:
       challenge: "Before: one hour a week each, paid by the hour, and no record between sessions."
-      action: "Both children study on LearningClarity every evening; she reads one report each Sunday."
+      action: "Before registration, their mother reviews and agrees to the Terms with both teenagers and gives them permission. Each independently accepts her Supervision request; both study on LearningClarity and she reads their weekly progress reports."
       outcome: "After: both children keep learning, and she knows which subtopic each one is stuck on; the family keeps one tutor session a month for exam season, by choice."
     takeaway: "Support that is there every evening, and a report that tells you where it is working."
-    cta: "Try the free first week with each child's hardest subject."
+    cta: "Try the free first week with each eligible learner's hardest subject, with guardian review, agreement and permission for ages 15–17."
     notes: "Use only the family's own tutoring cost; do not invent market tutoring rates. Do not disparage tutors. Prices in US dollars as in capabilities.yml."
 
   - id: tutor-the-question-at-10pm
