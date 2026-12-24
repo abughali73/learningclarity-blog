@@ -20,8 +20,8 @@ ad:
       title: "Plans from $3.99 a month"
       bullets: ["A free first week of fair use", "Allowance used shown as a percentage"]
     - icon: people
-      title: "One level per child"
-      bullets: ["Lessons pitched at each child's age", "Familiarity chosen for each topic"]
+      title: "One level per eligible learner"
+      bullets: ["Lessons pitched at the eligible learner's age", "Familiarity chosen for each topic"]
     - icon: mail
       title: "A Sunday report"
       bullets: ["Weekly email progress reports", "Recent quizzes and exams included"]
@@ -32,7 +32,7 @@ ad:
 hero_image:
   src: /assets/img/posts/affordable-tutoring-alternative-two-kids-cinematic.webp
   alt: "Siobhan smiling with relief at the kitchen table, her son on a laptop on one side and her daughter writing on the other"
-  prompt: "Wide, eye-level shot of a bright family kitchen on a Sunday evening in January. Siobhan, a fictional woman in her early forties with shoulder-length auburn hair loosely tied back and light freckles, wearing a moss-green knit cardigan over a cream T-shirt, sits at the centre of a wooden kitchen table, smiling with quiet relief as she reads an email on her phone, whose screen faces away from the camera. On her left, Declan, her fictional 15-year-old son, tall and lanky with messy dark-auburn curls, wearing a plain navy hoodie, works on a laptop whose screen faces away from the camera; on her right, Esme, her fictional 12-year-old daughter with a straight auburn ponytail and round glasses, wearing a mustard-yellow jumper, writes in a paper notebook. Warm pendant lights over the table, cool blue winter dusk in the window behind them, a fridge at the frame edge with a few plain paper notes. The three of them centred in the frame. Mood: calm, together, a weight lifted."
+  prompt: "Wide, eye-level shot of a bright family kitchen on a Sunday evening in January. Siobhan, a fictional woman in her early forties with shoulder-length auburn hair loosely tied back and light freckles, wearing a moss-green knit cardigan over a cream T-shirt, sits at the centre of a wooden kitchen table, smiling with quiet relief as she reads an email on her phone, whose screen faces away from the camera. On her left, Declan, her fictional 15-year-old son, tall and lanky with messy dark-auburn curls, wearing a plain navy hoodie, works on a laptop whose screen faces away from the camera; on her right, Esme, her fictional 16-year-old daughter with a straight auburn ponytail and round glasses, wearing a mustard-yellow jumper, writes in a paper notebook. Warm pendant lights over the table, cool blue winter dusk in the window behind them, a fridge at the frame edge with a few plain paper notes. The three of them centred in the frame. Mood: calm, together, a weight lifted."
 scenes:
   - src: /assets/img/posts/affordable-tutoring-alternative-two-kids-scene-1.webp
     alt: "Siobhan pinning a folded invoice to the fridge on a November evening, deep in thought"
@@ -40,8 +40,8 @@ scenes:
     prompt: "Close mid-shot on a Sunday evening in November in a small family kitchen. Siobhan, a fictional woman in her early forties with shoulder-length auburn hair loosely tied back and light freckles, wearing a moss-green knit cardigan over a cream T-shirt, stands at the fridge pinning a folded paper invoice with no readable text next to another plain envelope under a magnet, her other hand at her mouth, thinking hard. Soft light from a warm ceiling lamp, deep blue dusk at the window behind her. Side angle, eye level, shallow depth of field. Mood: a quiet, difficult decision."
   - src: /assets/img/posts/affordable-tutoring-alternative-two-kids-scene-2.webp
     alt: "Esme at the kitchen table, raising a finger as a lesson makes sense, while her brother walks past"
-    caption: "The free week: Esme's fractions, explained slowly."
-    prompt: "Mid-shot on a weekday evening at a wooden kitchen table. Esme, a fictional 12-year-old girl with a straight auburn ponytail and round glasses, wearing a mustard-yellow jumper, leans towards a laptop whose screen faces away from the camera, one finger raised as something clicks, a half-eaten apple and a pencil case beside her. In the soft background, her brother Declan, a fictional tall, lanky 15-year-old with messy dark-auburn curls in a plain navy hoodie, walks past with a glass of water. Warm lamp light and the glow of the kitchen counter lights. Slightly low angle from across the table. Mood: curiosity, a small breakthrough."
+    caption: "The free week: Esme's percentage change, explained step by step."
+    prompt: "Mid-shot on a weekday evening at a wooden kitchen table. Esme, a fictional 16-year-old girl with a straight auburn ponytail and round glasses, wearing a mustard-yellow jumper, leans towards a laptop whose screen faces away from the camera, one finger raised as something clicks, a half-eaten apple and a pencil case beside her. In the soft background, her brother Declan, a fictional tall, lanky 15-year-old with messy dark-auburn curls in a plain navy hoodie, walks past with a glass of water. Warm lamp light and the glow of the kitchen counter lights. Slightly low angle from across the table. Mood: curiosity, a small breakthrough."
   - src: /assets/img/posts/affordable-tutoring-alternative-two-kids-scene-3.webp
     alt: "Siobhan on the sofa with a mug of tea, reading the weekly report on her phone in winter sunlight"
     caption: "Sunday morning: the first weekly report."
@@ -56,13 +56,13 @@ scenes:
     prompt: "A bright secondary-school classroom on a January afternoon. Declan, a fictional 15-year-old boy, tall and lanky with messy dark-auburn curls, wearing a plain navy hoodie over a white school shirt, takes back a marked exam paper with no readable text from his maths teacher, a fictional woman in her fifties with short grey hair and a burgundy cardigan, who smiles and nods; Declan looks down at the paper with a slow, surprised grin. Clean daylight from tall windows, desks and a whiteboard softly blurred behind. Medium two-shot at eye level. Mood: quiet pride, effort rewarded."
 faq:
   - q: "How much does LearningClarity cost after the free week?"
-    a: "Every new account gets one free week of fair use. After that, individuals choose a monthly or yearly plan: Bronze is $3.99 a month, Silver $11.99 and Gold $31.99, in US dollars, and paying yearly costs less than twelve monthly payments."
+    a: "Every eligible new account gets one free week of fair use. After that, individuals choose a monthly or yearly plan: Bronze is $3.99 a month, Silver $11.99 and Gold $31.99, in US dollars, and paying yearly costs less than twelve monthly payments."
   - q: "Can two children of different ages study at their own level?"
-    a: "Yes. Onboarding collects each learner's date of birth, so explanations, examples and questions are pitched at their age, and each topic is written for the familiarity level chosen when it is created."
+    a: "Learning Clarity is for learners aged 15 and older. For ages 15–17, a parent or legal guardian must review and agree to the Terms with the learner and give permission. For eligible learners, onboarding collects each learner's date of birth, so explanations, examples and questions are pitched at their age, and each topic is written for the familiarity level chosen when it is created."
   - q: "How can a parent follow progress without hovering?"
-    a: "With Supervision, a parent sends a request to the child's account email, and nothing is shared until the child accepts. Email reports then arrive weekly, every two weeks or monthly, with progress and recent quizzes and exams."
+    a: "With Supervision, a parent sends a separate request to an eligible learner's account email, and nothing is shared until the learner accepts. Email reports then arrive weekly, every two weeks or monthly, with progress and recent quizzes and exams."
 ---
-It was a Sunday evening in November when Siobhan pinned the tutor's invoice to the fridge, next to the electricity bill, and admitted what she had been avoiding: she needed an affordable tutoring alternative, or one of her children would lose their lessons. Declan, 15, had his maths mock exams on 26 January. Esme, 12, had brought home a school report saying fractions and percentages "need steady practice".
+It was a Sunday evening in November when Siobhan pinned the tutor's invoice to the fridge, next to the electricity bill, and admitted what she had been avoiding: she needed an affordable tutoring alternative, or one of her children would lose their lessons. Declan, 15, had his maths mock exams on 26 January. Esme, 16, had brought home a school report saying percentage change and ratios "need steady practice".
 
 ## Before: looking for an affordable tutoring alternative
 
@@ -74,13 +74,13 @@ Siobhan and her children are fictional, but the choice is familiar to many famil
 
 ## The free week: one account each, two levels
 
-That night each child got their own account on the LearningClarity study platform. Every new account starts with one free week of fair use, so there was nothing to decide yet.
+Before either teenager signed up, Siobhan reviewed and agreed to the Terms with them and gave each permission to use Learning Clarity. That night each opened their own account on the study platform. Every eligible new account starts with one free week of fair use, so no paid plan was needed yet.
 
-Declan typed his topic himself: "Quadratic equations for my Year 11 mocks: factorising, the formula and word problems. I get lost when the question is in words." Esme wrote hers: "Fractions, decimals and percentages, explained slowly, for Year 7." Each chose how familiar they were with it, and because the platform asks for a date of birth, every lesson was pitched at their own age.
+Declan typed his topic himself: "Quadratic equations for my Year 11 mocks: factorising, the formula and word problems. I get lost when the question is in words." Esme wrote hers: "Percentage change and ratios, explained step by step for my maths exam." Each chose how familiar they were with it, and because the platform asks for a date of birth, every lesson was pitched at their own age.
 
 {% include scene.html n=2 %}
 
-Esme used Simplify on every sentence that read like a riddle. Declan skipped the pages he already knew with "I know this". Both accepted their mum's Supervision request, so she could follow along without standing behind them.
+Esme used Simplify on every sentence that read like a riddle. Declan skipped the pages he already knew with "I know this". Separately, both accepted their mum's Supervision request, so she could follow along without standing behind them.
 
 ## The first Sunday report
 
@@ -100,7 +100,7 @@ He was annoyed, and said so. But he could ask why each answer was wrong, and the
 
 ## After: the same table in January
 
-In January the kitchen table looked the same, but the evenings were different. Both children studied a little most nights. A week before the mocks, Declan took a timed exam in Exam Mode and read the AI performance summary of his strong areas and the ones to revisit. On Esme's topic page, fractions had moved from Shaky to Solid.
+In January the kitchen table looked the same, but the evenings were different. Both children studied a little most nights. A week before the mocks, Declan took a timed exam in Exam Mode and read the AI performance summary of his strong areas and the ones to revisit. On Esme's topic page, percentage change had moved from Shaky to Solid.
 
 {% include scene.html n=5 %}
 
@@ -108,8 +108,8 @@ The mock result was Declan's own work. "Whatever you changed, keep doing it," hi
 
 ## Three takeaways
 
-- Measure before you cut: one honest quiz shows what each child actually knows.
-- Give each child their own account and their own level.
+- Measure before you cut: one honest quiz shows what each eligible learner actually knows.
+- Give each eligible learner their own account and level, with guardian agreement and permission for ages 15–17.
 - Read one report a week, not every lesson.
 
-Compare the options in our guide to [LearningClarity's monthly plans and free first week](/en/2026/11/ai-study-platform-subscription-plans/). Then pick each child's hardest subject and start the free week on the [LearningClarity study platform](https://www.learningclarity.ai) tonight.
+Compare the options in our guide to [LearningClarity's monthly plans and free first week](/en/2026/11/ai-study-platform-subscription-plans/). Then, for each eligible learner, check the age and guardian requirements, pick their hardest subject and start the free week on the [LearningClarity study platform](https://www.learningclarity.ai) tonight.
