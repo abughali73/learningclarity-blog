@@ -6,7 +6,7 @@ lang: es
 ref: affordable-tutoring-alternative-two-kids
 capability: subscription
 story: tutor-cost-family-two-kids
-image: /assets/img/posts/affordable-tutoring-alternative-two-kids-cinematic.webp
+image: /assets/img/posts/affordable-tutoring-alternative-two-kids-cinematic-teen.webp
 keywords: ["alternativa a las clases particulares", "clases particulares baratas", "ayuda con los deberes", "aprendizaje online para hermanos", "plataforma de estudio para familias"]
 tags: [LearningClarity, LearningClarityAI, Padres, Crianza, ClasesParticulares, Deberes, ConsejosDeEstudio, Examenes, AprendizajeOnline, Educacion, EdTech, AIinEducation, LifelongLearning]
 ad:
@@ -20,8 +20,8 @@ ad:
       title: "Planes desde 3,99 $ al mes"
       bullets: ["Primera semana gratis de uso razonable", "El porcentaje usado, siempre a la vista"]
     - icon: people
-      title: "Un nivel para cada hijo"
-      bullets: ["Lecciones según la edad de cada uno", "Familiaridad elegida en cada tema"]
+      title: "Un nivel para cada estudiante que cumpla la edad mínima"
+      bullets: ["Lecciones adaptadas a la edad de estudiantes elegibles", "Familiaridad elegida en cada tema"]
     - icon: mail
       title: "Un informe el domingo"
       bullets: ["Informes de progreso semanales por email", "Con los últimos cuestionarios y exámenes"]
@@ -30,18 +30,18 @@ ad:
       bullets: ["Quiz Mode con la opción «No lo sé»", "Revise all en los subtemas débiles"]
   footnote: "Siobhan, Declan y Esme son personajes ficticios. Precios en dólares estadounidenses."
 hero_image:
-  src: /assets/img/posts/affordable-tutoring-alternative-two-kids-cinematic.webp
+  src: /assets/img/posts/affordable-tutoring-alternative-two-kids-cinematic-teen.webp
   alt: "Siobhan sonríe aliviada en la mesa de la cocina, con su hijo frente al portátil a un lado y su hija escribiendo al otro"
-  prompt: "Wide, eye-level shot of a bright family kitchen on a Sunday evening in January. Siobhan, a fictional woman in her early forties with shoulder-length auburn hair loosely tied back and light freckles, wearing a moss-green knit cardigan over a cream T-shirt, sits at the centre of a wooden kitchen table, smiling with quiet relief as she reads an email on her phone, whose screen faces away from the camera. On her left, Declan, her fictional 15-year-old son, tall and lanky with messy dark-auburn curls, wearing a plain navy hoodie, works on a laptop whose screen faces away from the camera; on her right, Esme, her fictional 12-year-old daughter with a straight auburn ponytail and round glasses, wearing a mustard-yellow jumper, writes in a paper notebook. Warm pendant lights over the table, cool blue winter dusk in the window behind them, a fridge at the frame edge with a few plain paper notes. The three of them centred in the frame. Mood: calm, together, a weight lifted."
+  prompt: "Wide, eye-level shot of a bright family kitchen on a Sunday evening in January. Siobhan, a fictional woman in her early forties with shoulder-length auburn hair loosely tied back and light freckles, wearing a moss-green knit cardigan over a cream T-shirt, sits at the centre of a wooden kitchen table, smiling with quiet relief as she reads an email on her phone, whose screen faces away from the camera. On her left, Declan, her fictional 15-year-old son, tall and lanky with messy dark-auburn curls, wearing a plain navy hoodie, works on a laptop whose screen faces away from the camera; on her right, Esme, her fictional 16-year-old daughter with a straight auburn ponytail and round glasses, wearing a mustard-yellow jumper, writes in a paper notebook. Warm pendant lights over the table, cool blue winter dusk in the window behind them, a fridge at the frame edge with a few plain paper notes. The three of them centred in the frame. Mood: calm, together, a weight lifted."
 scenes:
   - src: /assets/img/posts/affordable-tutoring-alternative-two-kids-scene-1.webp
     alt: "Siobhan cuelga una factura doblada en la nevera una tarde de noviembre, pensativa"
     caption: "Noviembre: la factura junto a la de la luz."
     prompt: "Close mid-shot on a Sunday evening in November in a small family kitchen. Siobhan, a fictional woman in her early forties with shoulder-length auburn hair loosely tied back and light freckles, wearing a moss-green knit cardigan over a cream T-shirt, stands at the fridge pinning a folded paper invoice with no readable text next to another plain envelope under a magnet, her other hand at her mouth, thinking hard. Soft light from a warm ceiling lamp, deep blue dusk at the window behind her. Side angle, eye level, shallow depth of field. Mood: a quiet, difficult decision."
-  - src: /assets/img/posts/affordable-tutoring-alternative-two-kids-scene-2.webp
+  - src: /assets/img/posts/affordable-tutoring-alternative-two-kids-scene-2-teen.webp
     alt: "Esme en la mesa de la cocina levanta un dedo cuando la lección cobra sentido, mientras su hermano pasa detrás"
-    caption: "La semana gratis: las fracciones de Esme, explicadas despacio."
-    prompt: "Mid-shot on a weekday evening at a wooden kitchen table. Esme, a fictional 12-year-old girl with a straight auburn ponytail and round glasses, wearing a mustard-yellow jumper, leans towards a laptop whose screen faces away from the camera, one finger raised as something clicks, a half-eaten apple and a pencil case beside her. In the soft background, her brother Declan, a fictional tall, lanky 15-year-old with messy dark-auburn curls in a plain navy hoodie, walks past with a glass of water. Warm lamp light and the glow of the kitchen counter lights. Slightly low angle from across the table. Mood: curiosity, a small breakthrough."
+    caption: "La semana gratis: los cambios porcentuales de Esme, explicados paso a paso."
+    prompt: "Mid-shot on a weekday evening at a wooden kitchen table. Esme, a fictional 16-year-old girl with a straight auburn ponytail and round glasses, wearing a mustard-yellow jumper, leans towards a laptop whose screen faces away from the camera, one finger raised as something clicks, a half-eaten apple and a pencil case beside her. In the soft background, her brother Declan, a fictional tall, lanky 15-year-old with messy dark-auburn curls in a plain navy hoodie, walks past with a glass of water. Warm lamp light and the glow of the kitchen counter lights. Slightly low angle from across the table. Mood: curiosity, a small breakthrough."
   - src: /assets/img/posts/affordable-tutoring-alternative-two-kids-scene-3.webp
     alt: "Siobhan en el sofá con una taza de té, leyendo el informe semanal en el móvil bajo el sol de invierno"
     caption: "Domingo por la mañana: el primer informe semanal."
@@ -56,13 +56,13 @@ scenes:
     prompt: "A bright secondary-school classroom on a January afternoon. Declan, a fictional 15-year-old boy, tall and lanky with messy dark-auburn curls, wearing a plain navy hoodie over a white school shirt, takes back a marked exam paper with no readable text from his maths teacher, a fictional woman in her fifties with short grey hair and a burgundy cardigan, who smiles and nods; Declan looks down at the paper with a slow, surprised grin. Clean daylight from tall windows, desks and a whiteboard softly blurred behind. Medium two-shot at eye level. Mood: quiet pride, effort rewarded."
 faq:
   - q: "¿Cuánto cuesta LearningClarity después de la semana gratis?"
-    a: "Toda cuenta nueva tiene una primera semana gratis de uso razonable. Después, cada persona elige un plan mensual o anual: Bronze a 3,99 $ al mes, Silver a 11,99 $ y Gold a 31,99 $, en dólares estadounidenses; pagar el año sale más barato que doce mensualidades."
+    a: "Toda cuenta nueva de un estudiante elegible tiene una primera semana gratis de uso razonable. Después, cada persona elige un plan mensual o anual: Bronze a 3,99 $ al mes, Silver a 11,99 $ y Gold a 31,99 $, en dólares estadounidenses; pagar el año sale más barato que doce mensualidades."
   - q: "¿Pueden dos hijos de edades distintas estudiar cada uno a su nivel?"
-    a: "Sí. Al registrarse se pide la fecha de nacimiento de cada estudiante, así que las explicaciones, los ejemplos y las preguntas se adaptan a su edad, y cada tema se escribe para el nivel de familiaridad elegido al crearlo."
+    a: "Learning Clarity está disponible a partir de los 15 años. Entre los 15 y los 17 años, un padre, una madre o un tutor legal debe revisar y aceptar las condiciones con el estudiante y darle permiso para usar el servicio. Al registrarse los estudiantes que cumplen los requisitos se pide la fecha de nacimiento de cada estudiante, así que las explicaciones, los ejemplos y las preguntas se adaptan a su edad, y cada tema se escribe para el nivel de familiaridad elegido al crearlo."
   - q: "¿Cómo seguir el progreso de tu hijo sin agobiarlo?"
-    a: "Con Supervision (supervisión), envías una solicitud al email de la cuenta de tu hijo y no se comparte nada hasta que la acepta. Después llegan informes por email cada semana, cada dos semanas o cada mes, con el progreso y los últimos cuestionarios y exámenes."
+    a: "Con Supervision (supervisión), envías una solicitud separada al email de la cuenta de un estudiante elegible y no se comparte nada hasta que el estudiante la acepta. Después llegan informes por email cada semana, cada dos semanas o cada mes, con el progreso y los últimos cuestionarios y exámenes."
 ---
-Era un domingo por la tarde de noviembre cuando Siobhan colgó la factura de la profesora particular en la nevera, junto a la de la luz, y admitió lo que llevaba semanas evitando: necesitaba una alternativa a las clases particulares que pudiera pagar, o uno de sus hijos se quedaría sin ellas. Declan, de 15 años, tenía los exámenes de prueba de matemáticas el 26 de enero. Esme, de 12, había traído un boletín que decía que las fracciones y los porcentajes «necesitan práctica constante».
+Era un domingo por la tarde de noviembre cuando Siobhan colgó la factura de la profesora particular en la nevera, junto a la de la luz, y admitió lo que llevaba semanas evitando: necesitaba una alternativa a las clases particulares que pudiera pagar, o uno de sus hijos se quedaría sin ellas. Declan, de 15 años, tenía los exámenes de prueba de matemáticas el 26 de enero. Esme, de 16, había traído un boletín que decía que los cambios porcentuales y las proporciones «necesitan práctica constante».
 
 ## Antes: buscar una alternativa a las clases particulares
 
@@ -74,13 +74,13 @@ Siobhan y sus hijos son ficticios, pero la pregunta es conocida en muchas famili
 
 ## La semana gratis: una cuenta para cada uno, dos niveles
 
-Esa noche cada hijo tuvo su propia cuenta en la plataforma de estudio LearningClarity. Toda cuenta nueva empieza con una primera semana gratis de uso razonable, así que todavía no había nada que decidir.
+Antes de que los dos adolescentes se registraran, Siobhan revisó con cada uno las condiciones de uso, las aceptó y les dio permiso para utilizar Learning Clarity. Aquella noche cada uno abrió su propia cuenta. Toda cuenta nueva de un estudiante que cumpla los requisitos empieza con una primera semana gratis de uso razonable, así que todavía no tenía que elegir un plan de pago.
 
-Declan escribió su tema él mismo: «Ecuaciones de segundo grado para mis exámenes de prueba: factorizar, la fórmula y los problemas con enunciado. Me pierdo cuando el problema viene en palabras». Esme escribió el suyo: «Fracciones, decimales y porcentajes, explicados despacio, para una alumna de 12 años». Cada uno eligió cuánto conocía el tema y, como la plataforma pide la fecha de nacimiento, cada lección quedó ajustada a su edad.
+Declan escribió su tema él mismo: «Ecuaciones de segundo grado para mis exámenes de prueba: factorizar, la fórmula y los problemas con enunciado. Me pierdo cuando el problema viene en palabras». Esme escribió el suyo: «Cambios porcentuales y proporciones, explicados paso a paso para mi examen de matemáticas». Cada uno eligió cuánto conocía el tema y, como la plataforma pide la fecha de nacimiento, cada lección quedó ajustada a su edad.
 
 {% include scene.html n=2 %}
 
-Esme usó Simplify (simplificar) en cada frase que parecía un acertijo. Declan se saltó las páginas que ya dominaba con «I know this» (ya lo sé). Los dos aceptaron la solicitud de Supervision (supervisión) de su madre, así que ella podía seguirlos sin ponerse detrás de ellos.
+Esme usó Simplify (simplificar) en cada frase que parecía un acertijo. Declan se saltó las páginas que ya dominaba con «I know this» (ya lo sé). Por separado, ambos aceptaron la solicitud de Supervision (supervisión) de su madre, así que ella podía seguirlos sin ponerse detrás de ellos.
 
 ## El primer informe del domingo
 
@@ -100,7 +100,7 @@ Se enfadó, y lo dijo. Pero pudo preguntar por qué cada respuesta era incorrect
 
 ## Después: la misma mesa en enero
 
-En enero la mesa de la cocina parecía la misma, pero las tardes eran distintas. Los dos estudiaban un poco casi todas las noches. Una semana antes de los exámenes de prueba, Declan hizo un examen cronometrado en Exam Mode (modo examen) y leyó el resumen de rendimiento con IA sobre sus puntos fuertes y lo que debía repasar. En la página del tema de Esme, las fracciones habían pasado de Shaky (inseguro) a Solid (sólido).
+En enero la mesa de la cocina parecía la misma, pero las tardes eran distintas. Los dos estudiaban un poco casi todas las noches. Una semana antes de los exámenes de prueba, Declan hizo un examen cronometrado en Exam Mode (modo examen) y leyó el resumen de rendimiento con IA sobre sus puntos fuertes y lo que debía repasar. En la página del tema de Esme, los cambios porcentuales habían pasado de Shaky (inseguro) a Solid (sólido).
 
 {% include scene.html n=5 %}
 
@@ -108,8 +108,8 @@ La nota del examen de prueba fue mérito de Declan. «Sigue con lo que hayas cam
 
 ## Tres ideas para llevarte
 
-- Mide antes de recortar: un cuestionario honesto muestra lo que cada hijo sabe de verdad.
-- Dale a cada hijo su propia cuenta y su propio nivel.
+- Mide antes de recortar: un cuestionario honesto muestra lo que cada estudiante elegible sabe de verdad.
+- Da a cada estudiante que cumpla la edad mínima su propia cuenta y nivel, con la aceptación y el permiso de un padre, madre o tutor legal si tiene entre 15 y 17 años.
 - Lee un informe a la semana, no cada lección.
 
-Compara las opciones en nuestra guía sobre [los planes mensuales y la primera semana gratis de LearningClarity](/es/2026/11/ai-study-platform-subscription-plans/). Después elige la asignatura más difícil de cada hijo y empieza esta noche la semana gratis en la [plataforma de estudio LearningClarity](https://www.learningclarity.ai).
+Compara las opciones en nuestra guía sobre [los planes mensuales y la primera semana gratis de LearningClarity](/es/2026/11/ai-study-platform-subscription-plans/). Después comprueba los requisitos de edad y permiso, elige la asignatura más difícil de cada estudiante elegible y empieza esta noche la semana gratis en la [plataforma de estudio LearningClarity](https://www.learningclarity.ai).
