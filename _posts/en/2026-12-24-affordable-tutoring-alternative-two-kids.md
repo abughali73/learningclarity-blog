@@ -6,7 +6,7 @@ lang: en
 ref: affordable-tutoring-alternative-two-kids
 capability: subscription
 story: tutor-cost-family-two-kids
-image: /assets/img/posts/affordable-tutoring-alternative-two-kids-cinematic-teen.webp
+image: /assets/img/posts/affordable-tutoring-alternative-two-kids-cinematic.webp
 keywords: ["affordable tutoring alternative", "tutoring for two kids", "homework help for parents", "online learning for siblings", "study platform for families"]
 tags: [LearningClarity, LearningClarityAI, Parents, Parenting, HomeworkHelp, Tutoring, StudyTips, ExamPrep, QuizMode, OnlineLearning, Students, EdTech, AIinEducation, LifelongLearning]
 ad:
@@ -30,7 +30,7 @@ ad:
       bullets: ["Quiz Mode with an I don't know option", "Revise all on weak subtopics"]
   footnote: "Siobhan, Declan and Esme are fictional. Prices are in US dollars."
 hero_image:
-  src: /assets/img/posts/affordable-tutoring-alternative-two-kids-cinematic-teen.webp
+  src: /assets/img/posts/affordable-tutoring-alternative-two-kids-cinematic.webp
   alt: "Siobhan smiling with relief at the kitchen table, her son on a laptop on one side and her daughter writing on the other"
   prompt: "Wide, eye-level shot of a bright family kitchen on a Sunday evening in January. Siobhan, a fictional woman in her early forties with shoulder-length auburn hair loosely tied back and light freckles, wearing a moss-green knit cardigan over a cream T-shirt, sits at the centre of a wooden kitchen table, smiling with quiet relief as she reads an email on her phone, whose screen faces away from the camera. On her left, Declan, her fictional 15-year-old son, tall and lanky with messy dark-auburn curls, wearing a plain navy hoodie, works on a laptop whose screen faces away from the camera; on her right, Esme, her fictional 16-year-old daughter with a straight auburn ponytail and round glasses, wearing a mustard-yellow jumper, writes in a paper notebook. Warm pendant lights over the table, cool blue winter dusk in the window behind them, a fridge at the frame edge with a few plain paper notes. The three of them centred in the frame. Mood: calm, together, a weight lifted."
 scenes:
@@ -38,7 +38,7 @@ scenes:
     alt: "Siobhan pinning a folded invoice to the fridge on a November evening, deep in thought"
     caption: "November: the invoice next to the electricity bill."
     prompt: "Close mid-shot on a Sunday evening in November in a small family kitchen. Siobhan, a fictional woman in her early forties with shoulder-length auburn hair loosely tied back and light freckles, wearing a moss-green knit cardigan over a cream T-shirt, stands at the fridge pinning a folded paper invoice with no readable text next to another plain envelope under a magnet, her other hand at her mouth, thinking hard. Soft light from a warm ceiling lamp, deep blue dusk at the window behind her. Side angle, eye level, shallow depth of field. Mood: a quiet, difficult decision."
-  - src: /assets/img/posts/affordable-tutoring-alternative-two-kids-scene-2-teen.webp
+  - src: /assets/img/posts/affordable-tutoring-alternative-two-kids-scene-2.webp
     alt: "Esme at the kitchen table, raising a finger as a lesson makes sense, while her brother walks past"
     caption: "The free week: Esme's percentage change, explained step by step."
     prompt: "Mid-shot on a weekday evening at a wooden kitchen table. Esme, a fictional 16-year-old girl with a straight auburn ponytail and round glasses, wearing a mustard-yellow jumper, leans towards a laptop whose screen faces away from the camera, one finger raised as something clicks, a half-eaten apple and a pencil case beside her. In the soft background, her brother Declan, a fictional tall, lanky 15-year-old with messy dark-auburn curls in a plain navy hoodie, walks past with a glass of water. Warm lamp light and the glow of the kitchen counter lights. Slightly low angle from across the table. Mood: curiosity, a small breakthrough."
