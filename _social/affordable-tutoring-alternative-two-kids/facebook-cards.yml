@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Two teenagers, two maths worries, and tutoring you can't keep up."
+    points: ["Weekly lessons billed by the hour", "No record between sessions", "Which one keeps the help?"]
+    alt: "A mother pinning a folded invoice to the fridge on a November evening, deep in thought, with the words: Two teenagers, two maths worries, and tutoring you can't keep up."
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "One account each, with lessons pitched at each teen's level."
+    points: ["A free first week of fair use", "Simplify for the confusing steps", "Quiz Mode with an I don't know option"]
+    alt: "A teenage girl at the kitchen table raising a finger as a lesson makes sense while her brother walks past, with the words: One account each, with lessons pitched at each teen's level."
+  - art: scene-3
+    kicker: "What you get"
+    headline: "A Sunday email that shows where each teen is stuck."
+    points: ["Supervision reports, once accepted", "Recent quizzes and exams included", "Plans from $3.99 a month"]
+    alt: "A mother on the sofa with a mug of tea reading her weekly report on her phone in winter sunlight, with the words: A Sunday email that shows where each teen is stuck."
