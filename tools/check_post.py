@@ -30,6 +30,72 @@ def load(path):
     return yaml.safe_load(m.group(1)), m.group(2)
 
 
+# Conservative age checks are a safety net, not a substitute for editorial review.
+# Match explicit ages in localized prose and English image prompts; do not match
+# general policy ranges ("15–17") or prices/dates.
+AGE_PATTERNS = [
+    r"\b(\d{1,2})\s*[-– ]\s*year[-– ]olds?\b",
+    r"\b(?:aged?|age of)\s+(\d{1,2})\b",
+    r"\b(\d{1,2})\s+years?\s+olds?\b",
+    r"\b(\d{1,2})\s*(?:ans|años|Jahre|Jahren|عامًا|عاماً|عاما|سنوات|سنة)\b",
+    r"\b(\d{1,2})\s*[-–]?\s*jährig\w*\b",
+    r"\b[A-ZÀ-ÖØ-Þ][a-zà-öø-ÿ]+\s*,\s*(?:de\s+)?(\d{1,2})(?=\s*[,.;:])",
+]
+GUARDIAN_RULES = {
+    "en": [r"\b(?:parent|guardian|mum|mother|dad|father)\b", r"\bterms\b", r"\b(?:agree|agreed|accepted)\w*\b", r"\b(?:permission|authori[sz]|allowed|consent|permit)\w*\b"],
+    "ar": [r"(?:والد|والدة|أم|وصي|وليّ?|سيوبهان)", r"شروط", r"(?:راجع|قرأ|وافق|موافق)", r"(?:الإذن|إذن|أذن|سمح|السماح)"],
+    "es": [r"\b(?:padre|madre|tutor|representante|siobhan)\b", r"condiciones|términos", r"revis|acept|acord", r"permiso|autoriz"],
+    "fr": [r"\b(?:parent|mère|père|tuteur|siobhan)\b", r"conditions", r"lu\b|lire|examin|accept|accord", r"autorisation|autorisé|permis"],
+    "de": [r"eltern|mutter|vater|vormund|siobhan", r"nutzungsbedingungen", r"prüf|durch|zustimm|stimmt", r"erlaub|genehmig"],
+}
+# A supervised teen must independently accept a request. Check prose and FAQ;
+# the editor still verifies the actor, chronology and the exact meaning.
+SUPERVISION_ACCEPTANCE = {
+    "en": r"accept\w*|consent\w*",
+    "ar": r"قبل|يقبل|قبول|وافق",
+    "es": r"acept\w*|consent\w*",
+    "fr": r"accept\w*|consent\w*",
+    "de": r"nahm\w*|annehm\w*|annahm\w*|akzept\w*",
+}
+
+
+def check_age_eligibility(fm, body, lang):
+    """Reject explicit under-15 ages and check teen eligibility wording.
+
+    False positives deliberately require editorial clarification. This cannot
+    infer unstated ages or prove consent from free-form text: AGENT.md requires
+    a semantic review of every locale before this check and publication.
+    """
+    text = "\n".join([body, str(fm.get("title", "")), str(fm.get("description", "")),
+                      str(fm.get("ad", {})), str(fm.get("faq", [])),
+                      str(fm.get("hero_image", {})), str(fm.get("scenes", []))])
+    # Policy ranges and eligibility statements are not character ages.
+    text = re.sub(r"\b15\s*(?:[-–—]|to|à|a|bis|إلى)\s*17\s*(?:[-– ]?years?[-– ]?old|years?|ans|años|Jahre[n]?|عامًا|عاماً|عاما|سنة)?\b", "", text, flags=re.I)
+    text = re.sub(r"\b(?:under|below|less than|moins de|menores? de|unter|أقل من|دون)\s*15\s*(?:years? old|ans|años|Jahre[n]?|عامًا|عاماً|عاما|سنة)?\b", "", text, flags=re.I)
+    ages = {int(m.group(1)) for pattern in AGE_PATTERNS
+            for m in re.finditer(pattern, text, re.I)}
+    problems = []
+    if any(age < 15 for age in ages):
+        problems.append("explicit age below 15 in story or metadata; do not publish a post depicting an under-15 learner using LearningClarity (use an eligible teen or rewrite offline-only without implying platform access)")
+    if any(15 <= age <= 17 for age in ages):
+        # Require one paragraph establishing permission, terms and guardian context.
+        # Include FAQ as wording evidence, but require a body paragraph too.
+        paragraphs = re.split(r"\n\s*\n", body)
+        before = {"en": r"\bbefore\b", "ar": r"قبل", "es": r"\bantes\b", "fr": r"\bavant\b", "de": r"\bbevor\b|\bvor\b"}[lang]
+        guardian, *wording = GUARDIAN_RULES[lang]
+        if not re.search(guardian, body, re.I) or not any(
+                re.search(before, paragraph, re.I)
+                and all(re.search(p, paragraph, re.I) for p in wording)
+                for paragraph in paragraphs):
+            problems.append("teen story must explicitly state parent/legal guardian reviewed and agreed to Terms and gave permission before registration")
+        if re.search(r"supervision|الإشراف|supervisión|begleitung", body, re.I):
+            if not any(re.search(r"supervision|الإشراف|supervisión|begleitung", paragraph, re.I)
+                       and re.search(SUPERVISION_ACCEPTANCE[lang], paragraph, re.I)
+                       for paragraph in paragraphs):
+                problems.append("teen Supervision story must state that the learner separately accepted the request")
+    return problems
+
+
 def main(name):
     problems = []
     posts = {}
@@ -44,6 +110,8 @@ def main(name):
             problems.append(f"{lang}: front matter does not parse: {exc}")
     for lang, (fm, body) in posts.items():
         p = lambda msg: problems.append(f"{lang}: {msg}")
+        for problem in check_age_eligibility(fm, body, lang):
+            p(problem)
         if fm.get("lang") != lang:
             p(f"lang is {fm.get('lang')!r}")
         if not 50 <= len(fm.get("title", "")) <= 70:
