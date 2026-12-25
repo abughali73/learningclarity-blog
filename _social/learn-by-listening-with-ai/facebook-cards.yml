@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Your eyes are done for the day. Your brain isn't."
+    points: ["A long shift, then one more chapter", "Text blurs after a day of screens", "Still wants to keep learning"]
+    alt: "A tired woman at a kitchen table in the evening, rubbing her eyes beside a closed laptop and a pushed-away textbook, with the words: Your eyes are done for the day. Your brain isn't."
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Press Listen, close your eyes, and let the lesson come to you."
+    points: ["Listen reads Explain Mode aloud", "Take notes by hand while you hear it", "A podcast with a host and expert guest"]
+    alt: "Close-up of a woman leaning back on a sofa with headphones on and her eyes closed, listening with a faint smile, with the words: Press Listen, close your eyes, and let the lesson come to you."
+  - art: scene-4
+    kicker: "What you get"
+    headline: "Learning that fits a tired evening, or a family afternoon."
+    points: ["Knowledge Checks to see what stayed", "Listen together, then talk it over", "A free first week to try it"]
+    alt: "A mother and her young daughter at a kitchen table with mugs of cocoa, the girl explaining something with her hands while her mother listens, with the words: Learning that fits a tired evening, or a family afternoon."
