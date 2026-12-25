@@ -331,17 +331,17 @@ ideas:
     capability: age-adapted
     approach: two perspectives
     audience: Families learning together
-    challenge: "Tom wants to share his 9-year-old daughter Hana's sudden obsession with space but finds children's books too simple for him and adult articles too hard for her."
-    hook: "'Why doesn't the Moon fall down?' Hana asked, and Tom realised he didn't actually know."
+    challenge: "Owen wants to help his 16-year-old daughter Pia understand gravity for a secondary-school physics presentation; they need lessons at different levels."
+    hook: "'Why doesn't the Moon fall down?' Pia asked, and Owen realised he didn't actually know."
     features:
       - {name: Age-adapted explanations, helps: "The same topic is pitched differently on each account, using the date of birth from onboarding."}
       - {name: AI podcasts, helps: "They listen to an episode together in the car."}
     outline:
       challenge: "One question, two very different levels."
-      action: "Each creates 'how gravity holds the solar system together' on their own account; they compare what they learned over dinner."
-      outcome: "Hana explains orbits to her class; Tom finally knows the answer to her question."
+      action: "Before Pia registers, her father and legal guardian Owen reviews and agrees to the Terms with her and grants permission. They each create the gravity topic on their own account and compare notes."
+      outcome: "Pia explains orbits to her secondary-school physics class; Owen finally knows the answer."
     takeaway: "Learning the same thing at your own level makes it something to share."
-    cta: "Ask your child what they're curious about and learn it together."
+    cta: "Ask your eligible teen what they are curious about and learn together. Ages 15–17 require guardian agreement and permission before registration."
 
   - id: warehouse-lead-multi-device
     status: idea
