@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "You know every word. You still can't explain the idea."
+    points: ["Read the same passage seven times", "Two ideas keep blurring together", "Can't explain it without looking"]
+    alt: "A young woman at her desk at night, pen poised over a blank notebook page beside a printed passage, with the words: You know every word. You still can't explain the idea."
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Make it simpler. Then see it as a picture."
+    points: ["Simplify rewrites a passage in plain words", "Visualize draws a labelled illustration", "Ask your own precise question"]
+    alt: "A young woman at a sunny outdoor café table with a coffee and an iced drink, watching other students study and thinking, with the words: Make it simpler. Then see it as a picture."
+  - art: scene-3
+    kicker: "What you get"
+    headline: "An explanation in your own words, and one good question."
+    points: ["Knowledge Checks catch a wrong assumption", "Try another question after a mistake", "A free first week to try it"]
+    alt: "A young woman by a window at dusk, notebook held to her chest, explaining an idea out loud and counting points on her fingers, with the words: An explanation in your own words, and one good question."
