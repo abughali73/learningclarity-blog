@@ -1,0 +1,12 @@
+{%- assign g_lang = include.lang | default: page.lang | default: site.lang -%}
+{%- assign g_t = site.data.growth_i18n[g_lang] -%}
+{%- assign g_home = "/" -%}{%- for g_l in site.languages -%}{%- if g_l.code == g_lang -%}{%- assign g_home = g_l.home -%}{%- endif -%}{%- endfor -%}
+<nav class="growth-hub-links" aria-label="{{ g_t.discover | escape }}">
+  <h2>{{ g_t.discover }}</h2>
+  <ul>
+    {%- for g_entry in site.data.growth_hubs -%}
+    {%- assign g_key = g_entry[0] -%}{%- assign g_info = g_entry[1].locales[g_lang] -%}
+    <li><a href="{{ g_home | append: 'topics/' | append: g_key | append: '/' }}"{% if page.audience_hub == g_key %} aria-current="page"{% endif %}>{{ g_info.label }}</a></li>
+    {%- endfor -%}
+  </ul>
+</nav>

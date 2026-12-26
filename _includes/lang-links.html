@@ -9,7 +9,10 @@
 {%- for l in site.languages -%}
   {%- assign target = l.home -%}
   {%- assign exists = "0" -%}
-  {%- if page.ref -%}
+  {%- if page.audience_hub and site.data.growth_hubs[page.audience_hub] -%}
+    {%- assign target = l.home | append: "topics/" | append: page.audience_hub | append: "/" -%}
+    {%- assign exists = "1" -%}
+  {%- elsif page.ref -%}
     {%- assign twin = site.posts | where: "ref", page.ref | where: "lang", l.code | first -%}
     {%- if twin -%}{%- assign target = twin.url -%}{%- assign exists = "1" -%}{%- endif -%}
   {%- elsif page.search_page -%}
