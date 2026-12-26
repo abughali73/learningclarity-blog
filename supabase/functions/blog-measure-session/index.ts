@@ -35,8 +35,9 @@ Deno.serve(async req => {
     if(body.action!=="observe" || body.consent!==true || body.version!=="lc-blog-analytics-v1" ||
       !keys.every(k=>["action","session","article","locale","source","consent","version"].includes(k)) ||
       !articles.has(body.article) || !langs.has(body.locale) || !sources.has(body.source)) return send(400,{ok:false});
-    // Default closed. A separately approved deployment must explicitly enable collection. Forget remains above.
-    if(Deno.env.get("BLOG_MEASUREMENT_COLLECTION_DISABLED")!=="false")return send(503,{ok:false});
+    // The database RPC is authoritative and its collection status defaults to OFF. This optional
+    // emergency kill switch can only further restrict collection; erase remains above.
+    if(Deno.env.get("BLOG_MEASUREMENT_COLLECTION_DISABLED")==="true")return send(503,{ok:false});
     const {data,error}=await db().rpc("blog_measure_session",{p_session:body.session,p_article:body.article,
        p_locale:body.locale,p_source:body.source});
     return send(!error&&data===true?200:error?503:429,{ok:!error&&data===true});
