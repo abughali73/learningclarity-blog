@@ -127,3 +127,5 @@ Neris utilise [Quiz Mode (mode quiz)](https://www.learningclarity.ai/help/quiz-m
 Un quiz d’entraînement peut aider à évaluer les acquis, mais ne certifie pas l’exactitude d’un véritable compte rendu. La vérification des sources et la décision de diffuser le document restent humaines.
 
 Pour développer ces compétences, lisez notre [guide de culture de l’IA au travail](/fr/2026/12/ai-literacy-at-work-myth/) et consultez les [conditions d’utilisation](https://www.learningclarity.ai/termsofservice/) avant d’utiliser la plateforme. Commencez par une réunion inventée, une affirmation non étayée et une correction soigneuse. Savoir expliquer pourquoi une phrase est fausse compte davantage que lui donner une forme irréprochable.
+
+Pour prolonger l’entraînement de façon structurée, découvrez les [compétences en IA au travail](https://www.learningclarity.ai/for/fr/ai-skills-at-work/).
