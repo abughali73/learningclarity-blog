@@ -21,8 +21,9 @@ TODAY = lambda: datetime.now(ZoneInfo("Africa/Cairo")).date().isoformat()
 
 def read_post(path):
     raw = path.read_text(encoding="utf8")
-    _, content, body = raw.split("---", 2)
-    return yaml.safe_load(content), body
+    match = re.match(r"^---\r?\n(.*?)\r?\n---\r?\n(.*)$", raw, re.S)
+    if not match: raise ValueError(f"invalid front matter: {path.name}")
+    return yaml.safe_load(match.group(1)), match.group(2)
 
 def archive(root=ROOT):
     docs = []
