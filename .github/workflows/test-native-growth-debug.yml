@@ -1,0 +1,58 @@
+name: Native German mobile layout diagnostic
+on:
+  push:
+    branches: [test/native-growth-debug-20261226]
+permissions:
+  contents: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: 8aabdae4d0ee1f328f270047f89ccbe9552893ad
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
+      - run: gem install github-pages --no-document
+      - run: python3 -m pip install pyyaml beautifulsoup4 playwright
+      - run: python3 -m playwright install chromium
+      - name: Disposable enabled site
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('_data/growth_cta.json'); d=json.loads(p.read_text()); d['enabled']=True;p.write_text(json.dumps(d))
+          PY
+          printf 'measurement_collection: true\n' >/tmp/lc-enabled.yml
+          JEKYLL_ENV=production jekyll build --trace --config _config.yml,/tmp/lc-enabled.yml
+      - name: Capture German mobile DOM overflow
+        run: |
+          python3 -m http.server 8766 --bind 127.0.0.1 --directory _site >/tmp/debug-server.log 2>&1 &
+          mkdir -p /tmp/lc-layout-debug
+          cat > /tmp/layout.py <<'PY'
+          from playwright.sync_api import sync_playwright
+          import json,time,pathlib
+          with sync_playwright() as p:
+            b=p.chromium.launch()
+            pg=b.new_page(viewport={'width':390,'height':900})
+            base='http://127.0.0.1:8766'
+            pg.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base+'/') else r.abort())
+            pg.add_init_script('sessionStorage.setItem("lc.blog.measurement.v1",JSON.stringify({choice:"decline",created:Date.now()}))')
+            pg.goto(base+'/de/2026/12/verify-ai-meeting-summaries/')
+            pg.wait_for_timeout(500)
+            data=pg.evaluate('''()=>({root:document.documentElement.scrollWidth,client:document.documentElement.clientWidth,body:document.body.scrollWidth,over:[...document.querySelectorAll('*')].map(x=>({tag:x.tagName,cls:typeof x.className==='string'?x.className:'svg',txt:x.textContent.slice(0,70),right:x.getBoundingClientRect().right,left:x.getBoundingClientRect().left,client:x.clientWidth,scroll:x.scrollWidth,overflow:getComputedStyle(x).overflowX,parent:x.parentElement?.className})).filter(x=>x.right>391||x.left<-1||x.scroll>x.client+4).filter(x=>x.client>0).slice(0,120)})''')
+            print(json.dumps(data,ensure_ascii=False))
+            pg.screenshot(path='/tmp/lc-layout-debug/german-mobile.png',full_page=True)
+            pathlib.Path('/tmp/lc-layout-debug/german.html').write_text(pg.content())
+            b.close()
+          PY
+          python /tmp/layout.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: german-mobile-debug
+          path: /tmp/lc-layout-debug
