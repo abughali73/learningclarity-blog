@@ -1,0 +1,136 @@
+{
+  "homeschooling": {
+    "en": {
+      "title": "Weekly homeschool portfolio page",
+      "intro": "Use this free-standing worksheet with the fictional 16-year-old Mirela’s density example. It is a personal learning record, not an official qualification or accredited curriculum. LearningClarity registration is for ages 15 and over. For ages 15–17, a parent or legal guardian must review and agree to the Terms with the learner and grant permission before registration.",
+      "checklist": [
+        "Write one dated learning goal and a success criterion you can check.",
+        "Keep one worked example and explain the result in your own words; mark any help received.",
+        "Try a fresh question without notes and record what was clear or uncertain.",
+        "Review the evidence, identify one gap and choose a small task for next week."
+      ],
+      "example": "Fictional example: Monday goal: calculate density correctly. Wednesday: 120 g ÷ 40 cm³ = 3 g/cm³. Thursday: 180 g ÷ 60 cm³ = 3 g/cm³. Reflection: equal density can occur with different masses and volumes. Next: practise converting units.",
+      "blank_prompt": "Week of ___ | Subject and goal ___ | Success criterion ___ | Dated work and explanation ___ | Independent check/result ___ | Help needed ___ | Next week's task ___",
+      "cta_label": "Complete your weekly review"
+    },
+    "ar": {
+      "title": "صفحة ملف الإنجاز الأسبوعي للتعليم المنزلي",
+      "intro": "استخدم هذه الورقة المستقلة مع مثال الكثافة لميريلا، الشخصية الخيالية البالغة 16 عامًا. وهي سجل شخصي للتعلّم وليست شهادة رسمية أو منهجًا معتمدًا. التسجيل في LearningClarity متاح لمن بلغ 15 عامًا فأكثر. ومن عمر 15 إلى 17 عامًا، يجب أن يراجع ولي الأمر أو الوصي القانوني الشروط مع المتعلم ويوافق عليها ويمنحه الإذن قبل التسجيل.",
+      "checklist": [
+        "اكتب هدفًا دراسيًا واحدًا مؤرخًا ومعيارًا واضحًا للتحقق من تحقيقه.",
+        "احتفظ بمثال محلول واشرح النتيجة بكلماتك، وحدد أي مساعدة تلقيتها.",
+        "جرّب سؤالًا جديدًا دون ملاحظات ودوّن ما فهمته وما لم يتضح لك.",
+        "راجع الأدلة وحدد نقطة ضعف ومهمة صغيرة للأسبوع التالي."
+      ],
+      "example": "مثال خيالي: هدف الاثنين حساب الكثافة بدقة. الأربعاء: كتلة 120 غرامًا وحجم 40 سم³، والكثافة 3 غرامات/سم³. الخميس: كتلة 180 غرامًا وحجم 60 سم³، والكثافة أيضًا 3 غرامات/سم³. الاستنتاج: قد تتساوى الكثافة مع اختلاف الكتلة والحجم. التالي: التدريب على تحويل الوحدات.",
+      "blank_prompt": "أسبوع يبدأ في ___ | المادة والهدف ___ | معيار النجاح ___ | مثال مؤرخ وشرحه ___ | تحقق مستقل ونتيجته ___ | المساعدة المطلوبة ___ | مهمة الأسبوع التالي ___",
+      "cta_label": "أكمل مراجعتك الأسبوعية"
+    },
+    "de": {
+      "title": "Wochenblatt für das Lernportfolio zu Hause",
+      "intro": "Nutzen Sie dieses eigenständige Arbeitsblatt mit dem Dichtebeispiel der fiktiven 16-jährigen Mirela. Es ist ein persönlicher Lernnachweis, kein amtlicher Abschluss und kein anerkannter Lehrplan. Die Registrierung für LearningClarity ist ab 15 Jahren möglich. Im Alter von 15 bis 17 Jahren muss ein Elternteil oder gesetzlicher Vormund die Nutzungsbedingungen gemeinsam mit der lernenden Person prüfen, ihnen zustimmen und die Nutzung vor der Registrierung erlauben.",
+      "checklist": [
+        "Notieren Sie ein datiertes Lernziel mit einem überprüfbaren Erfolgskriterium.",
+        "Bewahren Sie ein gelöstes Beispiel auf, erläutern Sie das Ergebnis in eigenen Worten und kennzeichnen Sie erhaltene Hilfe.",
+        "Lösen Sie eine neue Aufgabe ohne Notizen und halten Sie fest, was klar oder unklar war.",
+        "Betrachten Sie die Belege, bestimmen Sie eine Lernlücke und wählen Sie eine kleine Aufgabe für die nächste Woche."
+      ],
+      "example": "Fiktives Beispiel: Montagsziel: Dichte richtig berechnen. Mittwoch: 120 g ÷ 40 cm³ = 3 g/cm³. Donnerstag: 180 g ÷ 60 cm³ = 3 g/cm³. Erkenntnis: Unterschiedliche Massen und Volumina können dieselbe Dichte ergeben. Als Nächstes: Einheiten umrechnen.",
+      "blank_prompt": "Woche ab ___ | Fach und Ziel ___ | Erfolgskriterium ___ | Datiertes Beispiel mit Erklärung ___ | Selbstständige Überprüfung/Ergebnis ___ | Benötigte Hilfe ___ | Aufgabe der nächsten Woche ___",
+      "cta_label": "Wochenrückblick ausfüllen"
+    },
+    "es": {
+      "title": "Ficha semanal del portafolio de aprendizaje en casa",
+      "intro": "Usa esta ficha independiente con el ejemplo de densidad de Mirela, personaje ficticio de 16 años. Es un registro personal de estudio, no una titulación oficial ni un currículo acreditado. El registro en LearningClarity está disponible a partir de los 15 años. Entre los 15 y 17 años, un padre, madre o tutor legal debe revisar y aceptar las condiciones con el estudiante y darle permiso antes del registro.",
+      "checklist": [
+        "Escribe una meta fechada y un criterio de éxito que puedas comprobar.",
+        "Conserva un ejercicio resuelto, explica el resultado con tus palabras y señala cualquier ayuda recibida.",
+        "Intenta una pregunta nueva sin apuntes y anota qué entiendes y qué dudas tienes.",
+        "Revisa las evidencias, determina una dificultad y elige una tarea pequeña para la semana siguiente."
+      ],
+      "example": "Ejemplo ficticio: objetivo del lunes: calcular la densidad correctamente. Miércoles: 120 g ÷ 40 cm³ = 3 g/cm³. Jueves: 180 g ÷ 60 cm³ = 3 g/cm³. Conclusión: distintas masas y volúmenes pueden tener la misma densidad. Siguiente paso: practicar conversiones de unidades.",
+      "blank_prompt": "Semana del ___ | Materia y objetivo ___ | Criterio de éxito ___ | Ejemplo fechado y explicación ___ | Comprobación autónoma/resultado ___ | Ayuda necesaria ___ | Próxima tarea ___",
+      "cta_label": "Completa tu revisión semanal"
+    },
+    "fr": {
+      "title": "Fiche hebdomadaire du portfolio d’apprentissage à domicile",
+      "intro": "Utilisez cette fiche autonome avec l’exemple de masse volumique de Mirela, personnage fictif de 16 ans. Il s’agit d’un relevé personnel de travail, non d’un diplôme officiel ni d’un cursus accrédité. L’inscription à LearningClarity est possible à partir de 15 ans. De 15 à 17 ans, un parent ou tuteur légal doit examiner et accepter les conditions avec l’apprenant et lui donner son autorisation avant l’inscription.",
+      "checklist": [
+        "Inscrivez un objectif daté et un critère de réussite vérifiable.",
+        "Conservez un exercice résolu ; expliquez le résultat avec vos mots et signalez l’aide reçue.",
+        "Essayez une nouvelle question sans les notes et repérez ce qui est compris ou incertain.",
+        "Examinez les traces, choisissez une notion à éclaircir et une petite tâche pour la semaine suivante."
+      ],
+      "example": "Exemple fictif : objectif du lundi : calculer correctement la masse volumique. Mercredi : 120 g ÷ 40 cm³ = 3 g/cm³. Jeudi : 180 g ÷ 60 cm³ = 3 g/cm³. Conclusion : des masses et volumes différents peuvent donner la même masse volumique. Ensuite : s’entraîner aux conversions d’unités.",
+      "blank_prompt": "Semaine du ___ | Matière et objectif ___ | Critère de réussite ___ | Exemple daté et explication ___ | Vérification autonome/résultat ___ | Aide nécessaire ___ | Prochaine tâche ___",
+      "cta_label": "Complétez votre bilan hebdomadaire"
+    }
+  },
+  "high-school": {
+    "en": {
+      "title": "Maths equation error-log worksheet",
+      "intro": "Use the worksheet independently with Farid, a fictional 16-year-old, and his distributive-law mistake. LearningClarity registration is for ages 15 and over. For ages 15–17, a parent or legal guardian must review and agree to the Terms with the learner and grant permission before registration. Practice does not guarantee exam grades.",
+      "checklist": [
+        "Keep the original solution and locate the first incorrect step.",
+        "Name the mistake and explain the correct rule in your own words.",
+        "Redo the original problem; substitute the answer into the original equation.",
+        "Solve the fresh example without copying, check both sides, and record whether the mistake recurred."
+      ],
+      "example": "Farid wrote 3(x − 2) = x + 8 as 3x − 2 = x + 8. Correct distribution: 3x − 6 = x + 8; 2x = 14; x = 7. Check: 3(7 − 2) = 15 = 7 + 8. Now solve 2(2x + 1) = x + 14 independently. Answer key (check afterward): x = 4; both sides equal 18.",
+      "blank_prompt": "Date ___ | Original question ___ | First incorrect step ___ | Rule I missed ___ | Correct solution ___ | Substitution check ___ | New example ___ | Repeated mistake? ___ | Next practice ___",
+      "cta_label": "Practise a fresh equation"
+    },
+    "ar": {
+      "title": "ورقة عمل لسجل أخطاء المعادلات الخطية",
+      "intro": "استخدم هذه الورقة مستقلًا مع فريد، الشخصية الخيالية البالغة 16 عامًا، وخطئه في خاصية التوزيع. التسجيل في LearningClarity متاح لمن بلغ 15 عامًا فأكثر. ومن عمر 15 إلى 17 عامًا، يجب على ولي الأمر أو الوصي القانوني مراجعة الشروط مع المتعلم والموافقة عليها ومنحه الإذن قبل التسجيل. التدريب لا يضمن درجات الامتحان.",
+      "checklist": [
+        "احتفظ بالحل الأصلي وحدد أول خطوة غير صحيحة.",
+        "سمّ الخطأ واشرح القاعدة الصحيحة بأسلوبك.",
+        "أعد حل المسألة الأصلية وعوّض بالإجابة في المعادلة الأصلية.",
+        "حل المثال الجديد دون نسخ، وتحقق من الطرفين ودوّن هل تكرر الخطأ."
+      ],
+      "example": "كتب فريد في المسألة 3(x − 2) = x + 8 التعبير 3x − 2 بدلًا من 3x − 6. التوزيع الصحيح يقود إلى 2x = 14، ومنه x = 7. بالتحقق: 3(7 − 2) = 15 و7 + 8 = 15. حل بنفسك 2(2x + 1) = x + 14. الإجابة للمراجعة بعد المحاولة: x = 4، والطرفان يساويان 18.",
+      "blank_prompt": "التاريخ ___ | السؤال الأصلي ___ | أول خطوة خاطئة ___ | القاعدة التي أغفلتها ___ | الحل الصحيح ___ | التحقق بالتعويض ___ | مثال جديد ___ | هل تكرر الخطأ؟ ___ | التدريب التالي ___",
+      "cta_label": "تدرّب على معادلة جديدة"
+    },
+    "de": {
+      "title": "Arbeitsblatt: Fehlerheft für lineare Gleichungen",
+      "intro": "Nutzen Sie dieses eigenständige Arbeitsblatt mit dem Verteilungsfehler des fiktiven 16-jährigen Farid. Die Registrierung für LearningClarity ist ab 15 Jahren möglich. Im Alter von 15 bis 17 Jahren muss ein Elternteil oder gesetzlicher Vormund die Nutzungsbedingungen gemeinsam mit der lernenden Person prüfen, ihnen zustimmen und die Nutzung vor der Registrierung erlauben. Üben garantiert keine Prüfungsnote.",
+      "checklist": [
+        "Bewahren Sie den ursprünglichen Lösungsweg auf und finden Sie den ersten falschen Schritt.",
+        "Benennen Sie den Fehler und erklären Sie die richtige Regel in eigenen Worten.",
+        "Lösen Sie die ursprüngliche Aufgabe erneut und setzen Sie die Lösung in die Ausgangsgleichung ein.",
+        "Lösen Sie das neue Beispiel ohne Abschreiben, prüfen Sie beide Seiten und notieren Sie, ob der Fehler erneut auftrat."
+      ],
+      "example": "Farid löste 3(x − 2) = x + 8 zunächst fälschlich als 3x − 2 = x + 8 auf. Richtig: 3x − 6 = x + 8; 2x = 14; x = 7. Probe: 3(7 − 2) = 15 = 7 + 8. Lösen Sie nun 2(2x + 1) = x + 14 selbstständig. Lösung erst danach prüfen: x = 4; beide Seiten ergeben 18.",
+      "blank_prompt": "Datum ___ | Ausgangsaufgabe ___ | Erster falscher Schritt ___ | Übersehene Regel ___ | Richtige Lösung ___ | Probe durch Einsetzen ___ | Neues Beispiel ___ | Fehler wiederholt? ___ | Nächste Übung ___",
+      "cta_label": "Eine neue Gleichung üben"
+    },
+    "es": {
+      "title": "Ficha del diario de errores de ecuaciones",
+      "intro": "Usa esta ficha independiente con Farid, personaje ficticio de 16 años, y su error de distributividad. El registro en LearningClarity está disponible a partir de los 15 años. Entre los 15 y 17 años, un padre, madre o tutor legal debe revisar y aceptar las condiciones con el estudiante y darle permiso antes del registro. Practicar no garantiza una nota.",
+      "checklist": [
+        "Conserva tu solución original e identifica el primer paso incorrecto.",
+        "Identifica el tipo de error y explica con tus palabras la regla correcta.",
+        "Repite el ejercicio inicial y sustituye la respuesta en la ecuación original.",
+        "Resuelve el ejemplo nuevo sin copiar, comprueba ambos miembros y anota si repetiste el error."
+      ],
+      "example": "Farid convirtió por error 3(x − 2) = x + 8 en 3x − 2 = x + 8. Distribución correcta: 3x − 6 = x + 8; 2x = 14; x = 7. Comprobación: 3(7 − 2) = 15 = 7 + 8. Ahora resuelve por tu cuenta 2(2x + 1) = x + 14. Solución para comprobar después: x = 4; ambos miembros valen 18.",
+      "blank_prompt": "Fecha ___ | Ejercicio inicial ___ | Primer paso incorrecto ___ | Regla olvidada ___ | Solución correcta ___ | Comprobación por sustitución ___ | Ejemplo nuevo ___ | ¿Se repitió el error? ___ | Próxima práctica ___",
+      "cta_label": "Practica una ecuación nueva"
+    },
+    "fr": {
+      "title": "Fiche de carnet d’erreurs : équations du premier degré",
+      "intro": "Utilisez cette fiche autonome avec l’erreur de distributivité de Farid, personnage fictif de 16 ans. L’inscription à LearningClarity est possible à partir de 15 ans. De 15 à 17 ans, un parent ou tuteur légal doit examiner et accepter les conditions avec l’apprenant et lui donner son autorisation avant l’inscription. L’entraînement ne garantit pas une note.",
+      "checklist": [
+        "Conservez votre démarche initiale et localisez la première étape incorrecte.",
+        "Nommez l’erreur et expliquez la bonne règle avec vos mots.",
+        "Refaites le premier exercice et vérifiez la réponse par substitution dans l’équation initiale.",
+        "Résolvez le nouvel exemple sans recopier, vérifiez les deux membres et notez si l’erreur s’est répétée."
+      ],
+      "example": "Farid a développé à tort 3(x − 2) = x + 8 en 3x − 2 = x + 8. Développement correct : 3x − 6 = x + 8 ; 2x = 14 ; x = 7. Vérification : 3(7 − 2) = 15 = 7 + 8. Résolvez maintenant seul 2(2x + 1) = x + 14. Corrigé à consulter ensuite : x = 4 ; les deux membres valent 18.",
+      "blank_prompt": "Date ___ | Exercice initial ___ | Première étape incorrecte ___ | Règle oubliée ___ | Solution correcte ___ | Vérification par substitution ___ | Nouvel exemple ___ | Erreur répétée ? ___ | Prochaine séance ___",
+      "cta_label": "Entraînez-vous sur une nouvelle équation"
+    }
+  }
+}
