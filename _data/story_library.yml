@@ -61,7 +61,8 @@ ideas:
     cta: "Upload one chapter of your own reader and take a five-question quiz before rereading it."
 
   - id: parent-fractions-two-voices
-    status: idea
+    status: flagged
+    needs_info: "Do not use: historical idea depicts an under-15 account. See corrected eligible-teen fractions article; avoid duplicating that intent."
     capability: age-adapted
     approach: two perspectives (parent and child)
     audience: Parents helping a child with school maths
