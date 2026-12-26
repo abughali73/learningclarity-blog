@@ -522,3 +522,12 @@ picture > source { display: none; } /* <source> is not hidden by default; inside
 #lc-blog-measurement button { cursor: pointer; margin: 4px; white-space: normal; }
 #lc-blog-measurement [data-change], #lc-blog-measurement [data-revoke] { border: 1px solid var(--blue-line); border-radius: 12px; padding: 9px 14px; background: var(--blue-tint); color: var(--ink); font: inherit; }
 #lc-blog-measurement button:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+
+/* Keep long compound words (especially German) within the real text column without
+   clipping, truncating, or hiding page-level overflow. Leave tables/carousels scrollable. */
+.post-head h1, .post-body h2, .post-body h3, .growth-hub-intro h1,
+.growth-contextual-cta h2, .growth-contextual-cta .btn, .growth-hub-links a {
+  max-inline-size: 100%;
+  overflow-wrap: anywhere;
+  hyphens: auto;
+}

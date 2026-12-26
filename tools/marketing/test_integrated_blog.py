@@ -133,8 +133,19 @@ def browser_checks(base,enabled,screenshots):
      r.fulfill(status=200 if ok else 503,content_type='application/json',body=json.dumps({'ok':ok}),headers={'Access-Control-Allow-Origin':'*'});return
     r.abort()
    page.route('**/*',route)
-   def overflow():assert page.evaluate('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'),(lang,width,page.url)
+   def overflow():
+    if not page.evaluate('document.documentElement.scrollWidth<=document.documentElement.clientWidth+1'):
+     details=page.evaluate('''()=>({width:document.documentElement.scrollWidth,client:document.documentElement.clientWidth,
+     elements:[...document.querySelectorAll('h1,h2,h3,main,article,button,.growth-hub-links,.growth-contextual-cta')].filter(e=>e.scrollWidth>e.clientWidth+1||e.getBoundingClientRect().right>innerWidth+1).map(e=>({tag:e.tagName,cls:e.className,text:e.textContent.slice(0,100),width:e.clientWidth,scroll:e.scrollWidth}))})''')
+     raise AssertionError((lang,width,page.url,details))
    def mark():return page.locator('#lc-blog-measurement')
+   # Visit every native hub and featured article for this exact locale/viewport before opt-in.
+   # In particular, long German compound headings and enabled CTA labels must wrap naturally.
+   for topic in HUBS:
+    page.goto(base+local(lang,f'topics/{topic}/'));overflow()
+   for ref in REFS:
+    page.goto(base+FEATURED[lang,ref]);overflow()
+   assert not calls and page.evaluate(f'sessionStorage.getItem("{MEAS_KEY}")') is None
    hub=local(lang,'topics/homeschooling/')
    page.goto(base+hub);overflow();assert page.locator('.growth-hub-featured .search-card img').evaluate('(img)=>img.complete && img.naturalWidth>0')
    assert page.locator('form.subscribe-form').count()==1
@@ -186,7 +197,7 @@ def browser_checks(base,enabled,screenshots):
   page.goto(base+FEATURED['en',REFS[0]]);assert page.locator('#lc-blog-measurement').is_hidden()
   assert not invoked and page.evaluate(f'sessionStorage.getItem("{MEAS_KEY}")') is None
   browser.close()
- print('PASS integrated browser: local/mocked collection', 'enabled' if enabled else 'disabled (erase only)',checks, 'GPC denied',flush=True)
+ print('PASS integrated browser: local/mocked collection', 'enabled' if enabled else 'disabled (erase only)',checks, 'all 98 locale/viewport hub + article route layouts; GPC denied',flush=True)
 
 def main():
  parser=argparse.ArgumentParser()
