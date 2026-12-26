@@ -1,0 +1,175 @@
+name: Native growth hubs and resource verification (isolated)
+on:
+  push:
+    branches: [test/native-growth-hubs-resources-v2]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ccc04958321ae0683d9e0db6c90828ac6bfe4193
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Exact source, editorial and resource validation
+        run: |
+          test "$(git rev-parse HEAD)" = ccc04958321ae0683d9e0db6c90828ac6bfe4193
+          python3 -m pip install pyyaml beautifulsoup4
+          python3 tools/check_growth.py
+          python3 -m unittest discover -s tools -p 'test_*.py'
+          test -z "$(git diff --name-only 72184229bbb20631f888067fd2913bd7e6dc00d1 HEAD -- _posts assets/img _social supabase .github)"
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
+      - name: Production build
+        run: |
+          gem install github-pages --no-document
+          JEKYLL_ENV=production jekyll build --trace
+      - name: Native hub and worksheet HTML, locale, SEO and links
+        run: |
+          PYTHONPATH=tools python3 - <<'PY'
+          import json,re,xml.etree.ElementTree as ET
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          from bs4 import BeautifulSoup
+          from editorial import ROOT,read_post
+          from verify_live_post import check_page
+          site=Path('_site'); base='https://blog.learningclarity.ai'
+          hubs=json.loads(Path('_data/growth_hubs.json').read_text())
+          resources=json.loads(Path('_data/growth_resources.json').read_text())
+          cfg=json.loads(Path('_data/growth_cta.json').read_text())
+          langs=['en','ar','es','fr','de']
+          sml={x.findtext('{*}loc'):x.findtext('{*}lastmod') for x in ET.parse(site/'sitemap.xml').getroot().findall('{*}url')}
+          llms=(site/'llms.txt').read_text()
+          def home(l):return '/' if l=='en' else '/'+l+'/'
+          def local(path):
+              p=site/urlsplit(path).path.lstrip('/')
+              if p.is_dir():p=p/'index.html'
+              assert p.is_file(),path
+              return BeautifulSoup(p.read_text(),'html.parser')
+          def verify_local_link(link,lang):
+              u=urlsplit(link)
+              assert not u.netloc or u.netloc=='blog.learningclarity.ai',link
+              target=local(u.path)
+              assert target.html['lang']==lang,(link,target.html['lang'])
+              if u.fragment:assert target.find(id=u.fragment),link
+          for l in langs:
+              homepage=local(home(l)); nav=homepage.select('.growth-hub-links a')
+              assert len(nav)==7 and all(a.get('href')==home(l)+'topics/'+k+'/' for a,k in zip(nav,hubs))
+              assert len(homepage.select('.home-post-grid .search-card'))==71
+              for a in nav:verify_local_link(a['href'],l)
+              for key,h in hubs.items():
+                  path=home(l)+'topics/'+key+'/'; url=base+path; s=local(path)
+                  assert s.html['dir']==('rtl' if l=='ar' else 'ltr')
+                  assert s.h1.get_text(strip=True)==h['locales'][l]['title']
+                  assert s.find('link',rel='canonical')['href']==url
+                  assert s.find('meta',attrs={'name':'description'})['content']==h['locales'][l]['description']
+                  assert all(s.find('link',attrs={'hreflang':x})['href']==base+home(x)+'topics/'+key+'/' for x in langs)
+                  assert s.find('link',attrs={'hreflang':'x-default'})['href']==base+'/topics/'+key+'/'
+                  assert url in sml and url in llms
+                  assert any(o.get('@type')=='CollectionPage' for x in s.select('script[type="application/ld+json"]') for o in json.loads(x.string).get('@graph',[]))
+                  links=[a['href'] for a in s.select('.growth-hub-featured .search-card a,.growth-hub-related .search-card a')]
+                  assert len(links)==len(set(links)) and len(links)>=4,(path,links)
+                  assert links[0].endswith('/'+h['featured']+'/')
+                  for ref in h['related']:assert any(x.endswith('/'+ref+'/') for x in links),(path,ref)
+                  for link in links:verify_local_link(link,l)
+                  r=s.select_one('.growth-hub-featured a.btn');assert r and r['href'].endswith('/'+h['featured']+'/#practice-resource')
+                  verify_local_link(r['href'],l)
+                  print('HUB OK',url,len(links),'articles',flush=True)
+                  ref=h['featured']; ap=links[0]; a=local(ap)
+                  file=next(p for p in (ROOT/'_posts'/l).glob('*.md') if p.name.endswith('-'+ref+'.md'))
+                  fm,_=read_post(file)
+                  expected={x:base+f'/{x}/2026/12/{ref}/' for x in langs}
+                  html=(site/ap.lstrip('/')/'index.html').read_text()
+                  assert not check_page(html,base+ap,fm,expected)
+                  assert str(sml[base+ap])[:10]=='2026-12-26'
+                  ws=a.select_one('#practice-resource')
+                  assert ws and ws.h2.get_text(strip=True)==resources[ref]['locales'][l]['title']
+                  assert len(ws.select('ol li'))==len(resources[ref]['locales'][l]['checklist'])
+                  assert ws.select_one('#growth-blank-template') and ws.select_one('#growth-print') and ws.select_one('#growth-copy')
+                  assert not ws.select('form,input'), 'worksheet must be ungated'
+                  c=a.select_one('.growth-contextual-cta');assert c
+                  assert c.select_one('a.btn')['href']==('https://www.learningclarity.ai/learn-from-blog?intent=lc-blog-v1&article='+ref+'&lng='+l if cfg['enabled'] else 'https://www.learningclarity.ai/auth/signup?lng='+l)
+                  assert c.find('a',href=resources[ref]['help_url']) and c.find('a',href='https://www.learningclarity.ai/termsofservice/')
+                  assert any(x['href']==path for x in a.select('.growth-post-links a'))
+                  print('RESOURCE OK',base+ap,flush=True)
+          print('PASS 35 native hubs, 35 free resources, all canonical/hreflang/schema/sitemap/llms/related/CTA checks; existing article metadata maintained')
+          PY
+      - name: Check current public Help and fallback routes (no account or submissions)
+        run: |
+          python3 - <<'PY'
+          import urllib.request,json
+          from urllib.parse import urlsplit
+          from pathlib import Path
+          resources=json.loads(Path('_data/growth_resources.json').read_text())
+          urls={r['help_url'] for r in resources.values()}|{'https://www.learningclarity.ai/termsofservice/'}|{'https://www.learningclarity.ai/auth/signup?lng='+l for l in ['en','ar','es','fr','de']}
+          for url in sorted(urls):
+              with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'LearningClarityEditorialCheck/1.0'}),timeout=25) as r:
+                  assert r.status==200 and urlsplit(r.geturl()).netloc=='www.learningclarity.ai',(url,r.status,r.geturl())
+              print('PUBLIC LINK OK',url)
+          PY
+      - name: Desktop, mobile and right-to-left browser tests
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install chromium
+          python3 -m http.server 8766 --bind 127.0.0.1 --directory _site >/tmp/growth-http.log 2>&1 &
+          sleep 2
+          mkdir -p /tmp/growth-screens
+          python3 - <<'PY'
+          from playwright.sync_api import sync_playwright
+          import json
+          from pathlib import Path
+          hubs=json.loads(Path('_data/growth_hubs.json').read_text())
+          with sync_playwright() as p:
+              b=p.chromium.launch()
+              page=b.new_page()
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:') else r.abort())
+              for l in ['en','ar']:
+                  home='/' if l=='en' else '/'+l+'/'
+                  for w,h in [(1440,900),(390,844)]:
+                      page.set_viewport_size({'width':w,'height':h})
+                      page.goto('http://127.0.0.1:8766'+home)
+                      assert page.locator('.growth-hub-links a').count()==7
+                      assert page.evaluate('document.documentElement.scrollWidth')<=w+1
+                      for key,hub in hubs.items():
+                          url=home+'topics/'+key+'/'
+                          page.goto('http://127.0.0.1:8766'+url,wait_until='domcontentloaded')
+                          assert page.locator('.growth-hub-links a[aria-current=page]').count()==1
+                          width=page.evaluate('document.documentElement.scrollWidth')
+                          if width>w+1:
+                              print('OVERFLOW DIAG',l,w,key,width,page.evaluate("()=>[...document.querySelectorAll('*')].map(e=>({tag:e.tagName,cls:e.className?.baseVal??e.className,left:e.getBoundingClientRect().left,right:e.getBoundingClientRect().right,w:e.getBoundingClientRect().width})).filter(e=>e.left < -2 || e.right > innerWidth+2).slice(0,12)"),flush=True)
+                          assert width<=w+1,(l,w,key,'hub overflow',width)
+                          assert page.locator('html').get_attribute('dir')==('rtl' if l=='ar' else 'ltr')
+                          page.locator('.growth-hub-featured .btn').click()
+                          assert page.locator('#practice-resource').is_visible()
+                          assert '#practice-resource' in page.url
+                          width=page.evaluate('document.documentElement.scrollWidth')
+                          if width>w+1:
+                              print('OVERFLOW DIAG',l,w,key,width,page.evaluate("()=>[...document.querySelectorAll('*')].map(e=>({tag:e.tagName,cls:e.className?.baseVal??e.className,left:e.getBoundingClientRect().left,right:e.getBoundingClientRect().right,w:e.getBoundingClientRect().width})).filter(e=>e.left < -2 || e.right > innerWidth+2).slice(0,12)"),flush=True)
+                          assert width<=w+1,(l,w,key,'article overflow',width)
+                          page.evaluate("() => { window.__copied=null; Object.defineProperty(navigator,'clipboard',{configurable:true,value:{writeText: (s)=>{window.__copied=s;return Promise.resolve();}}}); window.print=()=>{window.__printed=true;}; }")
+                          page.locator('#growth-copy').click()
+                          assert page.evaluate('window.__copied') and '__' in page.evaluate('window.__copied')
+                          assert page.locator('#growth-copy-status').inner_text()
+                          page.locator('#growth-print').click()
+                          assert page.evaluate('window.__printed && document.body.classList.contains("print-practice-resource")')
+                          page.emulate_media(media='print')
+                          assert page.locator('#practice-resource').is_visible() and not page.locator('.post-body').is_visible() and not page.locator('.growth-contextual-cta').is_visible()
+                          page.emulate_media(media='screen')
+                          page.evaluate("window.dispatchEvent(new Event('afterprint'))")
+                          assert not page.evaluate('document.body.classList.contains("print-practice-resource")')
+                          if key=='high-school':
+                              page.locator('#practice-resource').scroll_into_view_if_needed()
+                              page.screenshot(path=f'/tmp/growth-screens/{l}-{w}-worksheet.png')
+                          print('BROWSER OK',l,w,key,flush=True)
+              b.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-growth-preview
+          path: /tmp/growth-screens/
+          retention-days: 3
