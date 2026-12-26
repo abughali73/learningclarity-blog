@@ -8,20 +8,20 @@ permalink: /de/privacy/
 
 # Datenschutzerklärung für den Learning Clarity Blog
 
-**Gültig ab:** 4. November 2026
+**Gültig ab:** 26. Dezember 2026
 
 Diese Datenschutzerklärung gilt nur für den Learning Clarity Blog unter blog.learningclarity.ai. Für die LearningClarity-App und die Website gilt eine [eigene Datenschutzerklärung](https://www.learningclarity.ai/privacypolicy/).
 
 ## Kurz gesagt
 
-- Die einzige personenbezogene Angabe, die der Blog erhebt, ist **Ihre E-Mail-Adresse**, und zwar nur, wenn Sie sich für ein Abonnement entscheiden.
+- Wenn Sie sich für ein Abonnement entscheiden, erfassen wir **Ihre E-Mail-Adresse**, Ihre Sprache und Ihr optional gewähltes Thema.
 - Wir speichern sie **sicher** und behandeln sie **streng vertraulich**.
 - Wir **verkaufen, vermieten oder teilen** Ihre E-Mail-Adresse **niemals** mit Dritten.
 - Sie können sich **jederzeit** mit einem Klick **abmelden**.
 
 ## Welche Daten wir erheben
 
-Wenn Sie neue Beiträge abonnieren, erheben wir Ihre E-Mail-Adresse und die Sprache, in der Sie sich angemeldet haben. Wir fragen weder nach Ihrem Namen noch nach anderen Angaben, und zum Lesen des Blogs benötigen Sie kein Konto.
+Wenn Sie neue Beiträge abonnieren, erheben wir Ihre E-Mail-Adresse, die Abonnementsprache und Ihr optional gewähltes Thema. Neue Abonnenten bestätigen, dass sie mindestens 15 Jahre alt sind und bei einem Alter von 15 bis 17 Jahren die Zustimmung eines Elternteils oder einer gesetzlichen Vertretung haben; wir erfassen weder Geburtsdatum noch Namen, und zum Lesen des Blogs benötigen Sie kein Konto.
 
 Um automatisierte Spam-Anmeldungen zu verhindern, speichert das Anmeldeformular zusätzlich einen kurzen Code, der durch Verschlüsselung Ihrer Netzwerkadresse entsteht. Dieser Code ist nicht umkehrbar: Ihre Adresse lässt sich daraus nicht wiederherstellen, und er ändert sich täglich.
 
@@ -30,9 +30,13 @@ Um automatisierte Spam-Anmeldungen zu verhindern, speichert das Anmeldeformular 
 Wir verwenden sie ausschließlich für zwei Zwecke:
 
 1. Um Ihnen eine E-Mail zur Bestätigung Ihres Abonnements zu senden.
-2. Um Sie in Ihrer Sprache zu informieren, wenn ein neuer Beitrag im Blog erscheint.
+2. Um Sie in Ihrer Sprache über neue Beiträge zu Ihrem gewählten Thema (oder über alle Themen, wenn Sie alle gewählt haben) zu informieren.
 
 Für nichts anderes: keine sonstige Werbung, keine Profilbildung und kein Verkauf.
+
+## Anfragen von Organisationen
+
+Wenn Sie ein Gespräch über den Einsatz von Learning Clarity in Ihrer Organisation anfragen, erfassen wir Ihre berufliche E-Mail-Adresse, Name und Art der Organisation, Funktion, ungefähre Lernendenzahl, Ziel, Sprache, Ihre ausdrückliche Bestätigung der Volljährigkeit und Zustimmung zur Kontaktaufnahme sowie gegebenenfalls eine grobe Herkunftskategorie. Wir nutzen diese Angaben ausschließlich zur Bearbeitung und Beantwortung Ihrer Anfrage. Wir erstellen kein Konto und kein Newsletter-Abonnement automatisch. Zur Spam-Abwehr speichern wir ein täglich wechselndes Pseudonym der Netzwerkadresse, nicht die Rohadresse. Das Formular bestätigt die E-Mail-Adresse nicht automatisch; unser Team prüft Anfragen vor einer Qualifizierung. Sie können über den unten genannten Datenschutzkontakt die Löschung Ihrer Anfrage verlangen.
 
 ## Wie wir sie schützen
 
@@ -44,7 +48,7 @@ Wir behandeln Ihre E-Mail-Adresse streng vertraulich und geben sie an keine Drit
 
 ## Abmeldung und Löschung Ihrer Daten
 
-Jede E-Mail, die wir senden, enthält eine Schaltfläche **Abmelden**. Sobald Sie sich abmelden, schreiben wir Ihnen nicht mehr. Wir bewahren einen kurzen Vermerk über Ihre Abmeldung und etwaiges Feedback, das Sie uns freiwillig gegeben haben, auf, damit wir Sie nicht versehentlich erneut anschreiben. Wenn Sie möchten, dass wir Ihre E-Mail-Adresse vollständig löschen, schreiben Sie uns an die unten genannte Adresse, und wir löschen sie.
+Jede E-Mail über einen neuen Beitrag enthält eine Schaltfläche **Abmelden** und einen sicheren Link zur Themenverwaltung, damit Sie Ihre Einstellung ohne Anzeige Ihrer E-Mail-Adresse ändern können. Sobald Sie sich abmelden, schreiben wir Ihnen nicht mehr. Wir bewahren einen kurzen Vermerk über Ihre Abmeldung und etwaiges Feedback, das Sie uns freiwillig gegeben haben, auf, damit wir Sie nicht versehentlich erneut anschreiben. Wenn Sie möchten, dass wir Ihre E-Mail-Adresse vollständig löschen, schreiben Sie uns an die unten genannte Adresse, und wir löschen sie.
 
 ## Werbung und Cookies
 

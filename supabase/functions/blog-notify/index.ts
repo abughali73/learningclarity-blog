@@ -1,8 +1,9 @@
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import {
   asLang, BLOG_URL, db, json, mailProblem, Lang, newPostEmailHtml, PostInfo, sendMail, senderMailbox, sleep,
-  unsubscribeUrl, UUID_RE,
+  unsubscribeUrl, preferencesUrl, UUID_RE,
 } from "../_shared/blog.ts";
+import { matchesInterest, newsletterArticleUrl } from "../_shared/newsletter-interest.ts";
 
 // Emails active subscribers about newly published blog posts, in their language.
 // Called every 15 minutes by the database job blog-notify-subscribers__every_15m (pg_cron + pg_net)
@@ -22,7 +23,7 @@ const SEND_GAP_MS = 2_200;          // ~27 a minute: the sender mailbox allows 3
 const MAX_POST_AGE_MS = 3 * 24 * 3600 * 1000;   // never announce a post older than this
 const WAIT_FOR_IMAGE_MS = 6 * 3600 * 1000;      // hold a post up to 6 h for its picture, then send without it
 
-interface FeedPost { url: string; ref: string; lang: string; title: string; description: string; eyebrow?: string; image?: string; date: string }
+interface FeedPost { url: string; ref: string; lang: string; title: string; description: string; eyebrow?: string; image?: string; date: string; audience?: string | null }
 
 function timingSafeEqual(a: string, b: string): boolean {
   if (a.length !== b.length) return false;
@@ -42,7 +43,7 @@ async function imageOk(url?: string): Promise<boolean> {
 }
 
 const info = (p: FeedPost, image: string | null): PostInfo =>
-  ({ url: p.url, title: p.title, description: p.description, image, eyebrow: p.eyebrow });
+  ({ url: newsletterArticleUrl(p.url, p.ref), title: p.title, description: p.description, image, eyebrow: p.eyebrow });
 
 Deno.serve(async (req: Request) => {
   const started = Date.now();
@@ -71,10 +72,10 @@ Deno.serve(async (req: Request) => {
     const lang = asLang(body.lang);
     const post = feed.find((p) => p.lang === lang);
     if (!post) return json(req, { ok: false, error: "no post" }, 404);
-    const { data: sub } = await supabase.from("blog_subscribers").select("unsubscribe_token").eq("email", to).maybeSingle();
+    const { data: sub } = await supabase.from("blog_subscribers").select("unsubscribe_token, preferences_token").eq("email", to).maybeSingle();
     const token = sub?.unsubscribe_token ?? "00000000-0000-4000-8000-000000000000";
     const image = (await imageOk(post.image)) ? post.image! : null;
-    const err = await sendMail({ to, subject: post.title, html: newPostEmailHtml(lang, info(post, image), unsubscribeUrl(lang, token)), ref: `blog-test:${post.ref}`, unsubscribeUrl: unsubscribeUrl(lang, token) });
+    const err = await sendMail({ to, subject: post.title, html: newPostEmailHtml(lang, info(post, image), unsubscribeUrl(lang, token), sub?.preferences_token ? preferencesUrl(lang, sub.preferences_token) : undefined), ref: `blog-test:${post.ref}`, unsubscribeUrl: unsubscribeUrl(lang, token) });
     return json(req, { ok: !err, test: true, post: post.url, error: err });
   }
 
@@ -118,18 +119,20 @@ Deno.serve(async (req: Request) => {
     }
     const image = (await imageOk(post.image)) ? post.image! : null;
 
-    const { data: subs } = await supabase.from("blog_subscribers").select("id, email, unsubscribe_token")
+    const { data: subs, error: subsErr } = await supabase.from("blog_subscribers").select("id, email, unsubscribe_token, interest, preferences_token")
       .eq("status", "active").eq("lang", lang).lte("verified_at", row.first_seen_at);
-    const { data: done } = await supabase.from("blog_post_deliveries").select("subscriber_id").eq("post_url", row.url);
+    const { data: done, error: doneErr } = await supabase.from("blog_post_deliveries").select("subscriber_id").eq("post_url", row.url);
+    // Do not mark a post complete when a schema/read failure prevents safe audience selection.
+    if (subsErr || doneErr) { errors.push("Subscriber or delivery lookup unavailable"); remaining = true; break; }
     const doneSet = new Set((done ?? []).map((d) => d.subscriber_id));
-    const todo = (subs ?? []).filter((s) => !doneSet.has(s.id) && UUID_RE.test(s.unsubscribe_token));
+    const todo = (subs ?? []).filter((s) => !doneSet.has(s.id) && UUID_RE.test(s.unsubscribe_token) && matchesInterest(s.interest, post.audience));
 
     for (const s of todo) {
       if (Date.now() - started > TIME_BUDGET_MS) { remaining = true; break; }
       const err = await sendMail({
         to: s.email,
         subject: post.title,
-        html: newPostEmailHtml(lang, info(post, image), unsubscribeUrl(lang, s.unsubscribe_token)),
+        html: newPostEmailHtml(lang, info(post, image), unsubscribeUrl(lang, s.unsubscribe_token), UUID_RE.test(s.preferences_token) ? preferencesUrl(lang, s.preferences_token) : undefined),
         ref: `blog-post:${post.ref}:${lang}:${s.id}`,
         unsubscribeUrl: unsubscribeUrl(lang, s.unsubscribe_token),
       });

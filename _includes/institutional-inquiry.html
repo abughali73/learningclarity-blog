@@ -1,0 +1,48 @@
+{%- assign n = site.data.institution_i18n[page.lang] -%}
+<link rel="stylesheet" href="{{ '/assets/css/newsletter.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<section class="hero">
+<h1>{{ n.title | escape }}</h1>
+<p>{{ n.lead | escape }}</p>
+<p><a class="btn" rel="noopener" href="https://org.learningclarity.ai/signup">{{ n.trial | escape }}</a>
+<a href="https://org.learningclarity.ai/" rel="noopener">{{ n.org | escape }}</a></p>
+</section>
+<section class="post-body">
+<h2>{{ n.inquiry | escape }}</h2><p>{{ n.intro | escape }}</p><p>{{ n.note | escape }}</p>
+<form class="institutional-form" id="institutional-form" data-lang="{{ page.lang }}" data-endpoint="{{ site.subscribe.endpoint }}/blog-institutional-inquiry"
+ data-success="{{ n.success | escape }}" data-invalid="{{ n.invalid | escape }}" data-rate="{{ n.rate | escape }}" data-error="{{ n.error | escape }}" data-sending="{{ n.sending | escape }}">
+ <div><label for="institution-email">{{ n.email | escape }}</label><input id="institution-email" name="email" type="email" autocomplete="email" maxlength="254" required dir="ltr"></div>
+ <div><label for="institution-name">{{ n.name | escape }}</label><input id="institution-name" name="organization_name" autocomplete="organization" minlength="2" maxlength="120" required></div>
+ {%- assign type_ids = "school,homeschool_group,tutoring_business,university,training_company,corporate,other" | split: "," -%}
+ <div><label for="institution-type">{{ n.type | escape }}</label><select id="institution-type" name="organization_type" required><option value="">{{ n.choose | escape }}</option>{% for id in type_ids %}<option value="{{ id }}">{{ n.types[forloop.index0] | escape }}</option>{% endfor %}</select></div>
+ {%- assign role_ids = "owner,educator,training_manager,administrator,other" | split: "," -%}
+ <div><label for="institution-role">{{ n.role | escape }}</label><select id="institution-role" name="role" required><option value="">{{ n.choose | escape }}</option>{% for id in role_ids %}<option value="{{ id }}">{{ n.roles[forloop.index0] | escape }}</option>{% endfor %}</select></div>
+ {%- assign size_ids = "1-10,11-50,51-250,251+,not_sure" | split: "," -%}
+ <div><label for="institution-size">{{ n.size | escape }}</label><select id="institution-size" name="size_range" required><option value="">{{ n.choose | escape }}</option>{% for id in size_ids %}<option value="{{ id }}">{{ n.sizes[forloop.index0] | escape }}</option>{% endfor %}</select></div>
+ {%- assign objective_ids = "pilot,tutoring,staff_training,learning_assessment,other" | split: "," -%}
+ <div><label for="institution-objective">{{ n.objective | escape }}</label><select id="institution-objective" name="objective" required><option value="">{{ n.choose | escape }}</option>{% for id in objective_ids %}<option value="{{ id }}">{{ n.objectives[forloop.index0] | escape }}</option>{% endfor %}</select></div>
+ <input class="hp" type="text" name="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+ <label class="newsletter-eligibility full"><input name="adult_confirmed" type="checkbox" required><span>{{ n.adult | escape }}</span></label>
+ <label class="newsletter-eligibility full"><input name="consent" type="checkbox" required><span>{{ n.consent | escape }}</span></label>
+ <p class="full"><a href="{% if page.lang == 'en' %}/{% else %}/{{ page.lang }}/{% endif %}privacy/">{{ n.privacy | escape }}</a></p>
+ <div class="full"><button class="btn" type="submit">{{ n.submit | escape }}</button></div>
+ <p class="full" id="institutional-status" role="status" aria-live="polite"></p>
+</form>
+<p><a href="https://www.learningclarity.ai/help/business/create-organization/" rel="noopener">{{ n.help | escape }}</a></p>
+</section>
+<script>
+(function () {
+  const f=document.getElementById("institutional-form"); if(!f)return;
+  const status=document.getElementById("institutional-status"),button=f.querySelector("button");
+  function source(){const p=new URLSearchParams(location.search),s=(p.get("utm_source")||"").toLowerCase();return s==="learningclarity_newsletter"&&p.get("utm_medium")==="email"?"newsletter":s==="linkedin"?"linkedin":s==="youtube"?"youtube":s==="partner"?"partner":"direct_or_unknown";}
+  f.addEventListener("submit",async function(e){
+    e.preventDefault(); if(!f.checkValidity()){ f.reportValidity();status.textContent=f.dataset.invalid;return; }
+    button.disabled=true;status.textContent=f.dataset.sending;
+    const body={email:f.email.value,organization_name:f.organization_name.value,organization_type:f.organization_type.value,role:f.role.value,size_range:f.size_range.value,objective:f.objective.value,lang:f.dataset.lang,source:source(),adult_confirmed:f.adult_confirmed.checked,consent:f.consent.checked,hp:f.hp.value};
+    try {
+      const res=await fetch(f.dataset.endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
+      const d=await res.json().catch(function(){return{};});if(res.ok&&d.ok){status.textContent=f.dataset.success;f.reset();}
+      else status.textContent=res.status===429?f.dataset.rate:res.status===400?f.dataset.invalid:f.dataset.error;
+    } catch {status.textContent=f.dataset.error;} finally {button.disabled=false;}
+  });
+})();
+</script>

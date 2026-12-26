@@ -79,7 +79,7 @@ en:
   confirm_text: "Click the button below to start receiving new posts by email."
   confirm_button: "Confirm my subscription"
   subscribed_title: You're subscribed
-  subscribed_text: Thanks for confirming your email. We'll let you know whenever a new post is published on the Learning Clarity Blog.
+  subscribed_text: Thanks for confirming your email. We'll let you know about new posts matching your selected topic, or all posts if you selected all.
   subscribed_invalid_title: This link has expired
   subscribed_invalid_text: The confirmation link is invalid or more than 7 days old. Please subscribe again, and we'll send you a new one.
   unsub_title: Unsubscribe
@@ -176,7 +176,7 @@ ar:
   confirm_text: "انقر على الزر أدناه لتبدأ في تلقّي المقالات الجديدة عبر البريد الإلكتروني."
   confirm_button: "تأكيد اشتراكي"
   subscribed_title: تم اشتراكك
-  subscribed_text: شكرًا لتأكيد بريدك الإلكتروني. سنُعلمك كلما نُشر مقال جديد في مدونة Learning Clarity.
+  subscribed_text: شكرًا لتأكيد بريدك الإلكتروني. سنُعلمك بالمقالات الجديدة في الموضوع الذي اخترته، أو بجميع المقالات الجديدة إذا اخترت الكل.
   subscribed_invalid_title: انتهت صلاحية هذا الرابط
   subscribed_invalid_text: رابط التأكيد غير صالح أو مضى عليه أكثر من 7 أيام. يُرجى الاشتراك مرة أخرى وسنرسل إليك رابطًا جديدًا.
   unsub_title: إلغاء الاشتراك
@@ -273,7 +273,7 @@ es:
   confirm_text: "Pulsa el botón de abajo para empezar a recibir los nuevos artículos por correo."
   confirm_button: "Confirmar mi suscripción"
   subscribed_title: ¡Ya estás suscrito!
-  subscribed_text: Gracias por confirmar tu correo. Te avisaremos cada vez que publiquemos un artículo nuevo en el blog de Learning Clarity.
+  subscribed_text: Gracias por confirmar tu correo. Te avisaremos de los nuevos artículos de tu tema elegido, o de todos si elegiste todos los temas.
   subscribed_invalid_title: Este enlace ha caducado
   subscribed_invalid_text: El enlace de confirmación no es válido o tiene más de 7 días. Suscríbete de nuevo y te enviaremos otro.
   unsub_title: Darse de baja
@@ -370,7 +370,7 @@ fr:
   confirm_text: "Cliquez sur le bouton ci-dessous pour commencer à recevoir les nouveaux articles par e-mail."
   confirm_button: "Confirmer mon abonnement"
   subscribed_title: Vous êtes abonné
-  subscribed_text: Merci d’avoir confirmé votre adresse e-mail. Nous vous préviendrons à chaque nouvel article publié sur le blog Learning Clarity.
+  subscribed_text: Merci d’avoir confirmé votre adresse e-mail. Nous vous préviendrons des nouveaux articles de votre thème choisi, ou de tous si vous avez choisi tous les thèmes.
   subscribed_invalid_title: Ce lien a expiré
   subscribed_invalid_text: Le lien de confirmation n’est pas valide ou date de plus de 7 jours. Abonnez-vous à nouveau et nous vous en enverrons un autre.
   unsub_title: Se désabonner
@@ -467,7 +467,7 @@ de:
   confirm_text: "Klicken Sie auf die Schaltfläche unten, um neue Beiträge per E-Mail zu erhalten."
   confirm_button: "Abonnement bestätigen"
   subscribed_title: Ihr Abonnement ist aktiv
-  subscribed_text: Vielen Dank für die Bestätigung Ihrer E-Mail-Adresse. Wir informieren Sie über jeden neuen Beitrag im Learning Clarity Blog.
+  subscribed_text: Vielen Dank für die Bestätigung Ihrer E-Mail-Adresse. Wir informieren Sie über neue Beiträge zu Ihrem gewählten Thema oder über alle Beiträge, wenn Sie alle gewählt haben.
   subscribed_invalid_title: Dieser Link ist abgelaufen
   subscribed_invalid_text: Der Bestätigungslink ist ungültig oder älter als 7 Tage. Bitte abonnieren Sie erneut, dann senden wir Ihnen einen neuen Link.
   unsub_title: Abmelden

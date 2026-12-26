@@ -8,20 +8,20 @@ permalink: /es/privacy/
 
 # Política de privacidad del blog de Learning Clarity
 
-**Fecha de entrada en vigor:** 4 de noviembre de 2026
+**Fecha de entrada en vigor:** 26 de diciembre de 2026
 
 Esta política se aplica solo al blog de Learning Clarity, en blog.learningclarity.ai. La aplicación y el sitio web de LearningClarity tienen su [propia política de privacidad](https://www.learningclarity.ai/privacypolicy/).
 
 ## En resumen
 
-- El único dato personal que recoge el blog es **tu dirección de correo electrónico**, y solo si decides suscribirte.
+- Si decides suscribirte, recogemos **tu dirección de correo electrónico**, tu idioma y el tema que elijas de forma opcional.
 - La guardamos **de forma segura** y la tratamos con **estricta confidencialidad**.
 - **Nunca vendemos, alquilamos ni compartimos** tu correo con terceros.
 - Puedes **darte de baja cuando quieras** con un solo clic.
 
 ## Qué datos recogemos
 
-Cuando te suscribes a los nuevos artículos, recogemos tu dirección de correo y el idioma en el que te suscribiste. No te pedimos tu nombre ni ningún otro dato, y no necesitas una cuenta para leer el blog.
+Cuando te suscribes a los nuevos artículos, recogemos tu dirección de correo, tu idioma de suscripción y tu tema opcional. Los nuevos suscriptores confirman que tienen al menos 15 años y que, si tienen entre 15 y 17 años, cuentan con autorización parental o de su tutor legal; no recogemos nombres ni fechas de nacimiento, y no necesitas una cuenta para leer el blog.
 
 Para bloquear las suscripciones automáticas de spam, el formulario también guarda un código corto obtenido al cifrar tu dirección de red. Es irreversible: no permite recuperar tu dirección y cambia cada día.
 
@@ -30,9 +30,13 @@ Para bloquear las suscripciones automáticas de spam, el formulario también gua
 Solo para dos cosas:
 
 1. Enviarte un correo para que confirmes tu suscripción.
-2. Avisarte cuando publiquemos un artículo nuevo en el blog, en tu idioma.
+2. Avisarte de nuevos artículos en tu idioma sobre el tema elegido, o de todos los temas si elegiste todos.
 
 No lo usamos para nada más: ni otro marketing, ni elaboración de perfiles, ni venta.
+
+## Consultas de organizaciones
+
+Si solicitas una conversación sobre Learning Clarity para tu organización, recogemos tu correo profesional, el nombre y tipo de organización, tu función, número aproximado de alumnos, objetivo, idioma, tu confirmación expresa de mayoría de edad y autorización de contacto, y una categoría general de procedencia si está disponible. Usamos estos datos solo para revisar y responder a tu consulta. No creamos una cuenta ni una suscripción al boletín automáticamente. Guardamos un seudónimo diario de la dirección de red para reducir el spam, no la dirección original. El formulario no verifica automáticamente el correo; nuestro equipo revisa cada consulta antes de calificarla. Puedes solicitar su eliminación mediante el contacto de privacidad indicado abajo.
 
 ## Cómo lo protegemos
 
@@ -44,7 +48,7 @@ Tratamos tu dirección de correo con estricta confidencialidad y no la compartim
 
 ## Darte de baja y borrar tus datos
 
-Cada correo que enviamos incluye un botón **Darse de baja**. Cuando te das de baja, dejamos de escribirte de inmediato. Conservamos un breve registro de tu baja, y de los comentarios que hayas querido dejarnos, para no volver a contactarte por error. Si quieres que borremos tu dirección por completo, escríbenos a la dirección de abajo y la eliminaremos.
+Cada correo sobre un artículo nuevo incluye un botón **Darse de baja** y un enlace seguro para gestionar temas sin mostrar tu dirección de correo. Cuando te das de baja, dejamos de escribirte de inmediato. Conservamos un breve registro de tu baja, y de los comentarios que hayas querido dejarnos, para no volver a contactarte por error. Si quieres que borremos tu dirección por completo, escríbenos a la dirección de abajo y la eliminaremos.
 
 ## Publicidad y cookies
 
