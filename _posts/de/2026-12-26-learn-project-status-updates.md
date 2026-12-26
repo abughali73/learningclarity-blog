@@ -74,3 +74,5 @@ Anschließend gleicht sie ihren Entwurf mit jeder einzelnen Information des erfu
 Lesen Sie auch unsere [Geschichte zum lauten Üben für ein Vorstellungsgespräch](/de/2026/12/graduate-interview-practice-out-loud/). Der [Leitfaden zum Lernen im Beruf](https://www.learningclarity.ai/help/learning-for-work/) zeigt, wie Sie ein berufliches Lernziel in kurze Einheiten unterteilen können.
 
 Wählen Sie heute eine konkrete Kompetenz. Verwenden Sie fiktive oder zulässige öffentliche Materialien, beachten Sie die Vertraulichkeitsregeln Ihres Arbeitgebers und lesen Sie die [Nutzungsbedingungen](https://www.learningclarity.ai/termsofservice/) vor der Anmeldung. LearningClarity hilft beim Lernen; für Ihre berufliche Arbeit bleiben Sie verantwortlich.
+
+Entdecken Sie [LearningClarity für junge Berufstätige](https://www.learningclarity.ai/for/de/young-professionals/) für weitere berufliche Lernideen.
