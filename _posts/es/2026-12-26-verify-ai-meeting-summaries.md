@@ -127,3 +127,5 @@ Neris utiliza [Quiz Mode (modo cuestionario)](https://www.learningclarity.ai/hel
 Un cuestionario de práctica puede ayudar a evaluar lo aprendido, pero no certifica la exactitud de un resumen de reunión real. Una persona sigue teniendo que contrastarlo con la fuente y decidir si corresponde compartirlo.
 
 Si quieres ampliar tus habilidades, consulta nuestra [guía de alfabetización en IA en el trabajo](/es/2026/12/ai-literacy-at-work-myth/) y revisa las [condiciones de servicio](https://www.learningclarity.ai/termsofservice/) antes de utilizar la plataforma. Empieza con una reunión inventada, una afirmación dudosa y una corrección bien respaldada. Saber explicar por qué una frase es incorrecta vale más que conseguir que suene impecable.
+
+Para seguir practicando de forma estructurada, explora [las habilidades de IA en el trabajo](https://www.learningclarity.ai/for/es/ai-skills-at-work/).
