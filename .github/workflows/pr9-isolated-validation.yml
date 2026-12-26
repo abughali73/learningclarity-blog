@@ -1,0 +1,91 @@
+name: PR 9 isolated Jekyll validation
+on:
+  push:
+    branches: [test/pr9-jekyll-20261226]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: b6ded5dfaa25950ed3b65dcb945985fe3080e30f
+          persist-credentials: false
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
+      - name: Build with GitHub Pages dependencies
+        run: |
+          test "$(git rev-parse HEAD)" = b6ded5dfaa25950ed3b65dcb945985fe3080e30f
+          gem install github-pages --no-document
+          JEKYLL_ENV=production jekyll build --trace
+      - name: Validate generated article SEO and corrections
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          from html.parser import HTMLParser
+          import xml.etree.ElementTree as ET
+          import json, re
+          root = Path('_site')
+          xml = ET.parse(root / 'sitemap.xml')
+          entries = {node.find('{*}loc').text: node.findtext('{*}lastmod') for node in xml.findall('{*}url')}
+          langs = ('en','ar','es','fr','de')
+          slugs = {
+            ('10','learningclarity-ai-study-app-faq'): '2026-12-26',
+            ('11','ai-study-platform-subscription-plans'): '2026-12-26',
+            ('11','help-child-with-fractions-homework'): '2026-12-26',
+            ('12','explain-gravity-to-a-child'): '2026-12-25',
+          }
+          class Parser(HTMLParser):
+            def __init__(self):
+              super().__init__(); self.data=[]; self.json=False; self.buf=''; self.blocks=[]; self.alt={}; self.canonical=None; self.sources=[]
+            def handle_starttag(self,tag,attrs):
+              a=dict(attrs)
+              if tag=='script' and a.get('type')=='application/ld+json': self.json=True; self.buf=''
+              if tag=='link' and a.get('rel')=='alternate' and 'hreflang' in a: self.alt[a['hreflang']]=a.get('href')
+              if tag=='link' and a.get('rel')=='canonical': self.canonical=a.get('href')
+              for k in ('src','srcset','content'):
+                if k in a: self.sources.append(a[k] or '')
+            def handle_endtag(self,tag):
+              if tag=='script' and self.json:
+                self.blocks.append(json.loads(self.buf)); self.json=False
+            def handle_data(self,text):
+              if self.json: self.buf+=text
+              self.data.append(text)
+          def recursive(obj):
+            if isinstance(obj,dict):
+              yield obj
+              for v in obj.values(): yield from recursive(v)
+            elif isinstance(obj,list):
+              for v in obj: yield from recursive(v)
+          for lang in langs:
+            for (month,slug), day in slugs.items():
+              path=f'/{lang}/2026/{month}/{slug}/'
+              url='https://blog.learningclarity.ai'+path
+              f=root / path.lstrip('/') / 'index.html'
+              html=f.read_text(encoding='utf8')
+              parsed=Parser(); parsed.feed(html)
+              articles=[x for b in parsed.blocks for x in recursive(b) if x.get('@type')=='BlogPosting' and x.get('url')==url]
+              assert articles,(path,'missing article schema')
+              assert day in articles[0]['dateModified'],(path,articles[0]['dateModified'])
+              assert parsed.canonical==url,(path,parsed.canonical)
+              assert all(parsed.alt.get(l)=='https://blog.learningclarity.ai'+path.replace('/'+lang+'/', '/'+l+'/',1) for l in langs),(path,parsed.alt)
+              assert entries.get(url) and day in entries[url],(path,'sitemap',entries.get(url))
+              if 'faq' in slug:
+                assert 'YouTube' in html and '1.99' in html.replace(',','.'),path
+                assert '4.99' not in html.replace(',','.'),path
+              if 'subscription' in slug:
+                assert '1.99' in html.replace(',','.') and '4.99' not in html.replace(',','.'),path
+              if 'fractions' in slug:
+                assert 'help-child-with-fractions-homework-scene-2' in html,path
+                # Verify only the adult depiction is used for this article;
+                # old assets may exist elsewhere in the archive but are not embedded.
+                assert not any(re.search(r'help-child-with-fractions-homework-(?:scene-[1345]|cinematic)\b', s) for s in parsed.sources),path
+                assert (root/'assets/img/posts/help-child-with-fractions-homework-scene-2.jpg').is_file()
+                assert not re.search(r'fictional 11-year-old',html,re.I),path
+              print('PASS',path,articles[0]['dateModified'],entries[url])
+          print('PASS: 20 localized rendered articles, canonical/hreflang/schema/sitemap and targeted fixes')
+          PY
