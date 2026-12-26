@@ -2,7 +2,7 @@
 title: "Preguntas frecuentes de la plataforma de estudio Learning Clarity"
 description: "Preguntas frecuentes de la plataforma de estudio Learning Clarity: precio y planes, archivos, idiomas, seguridad, podcasts, certificados y más."
 date: 2026-10-23 18:06:25 +0300
-last_modified_at: 2026-12-26 18:15:00 +0200
+last_modified_at: 2026-12-26 18:54:17 +0200
 lang: es
 ref: learningclarity-ai-study-app-faq
 capability: faq
@@ -84,7 +84,7 @@ faq:
     a: "No se pueden subir archivos de audio o vídeo. Usa la opción Desde un vídeo de YouTube para vídeos públicos con enseñanza oral de 2 a 60 minutos. No se admiten vídeos privados, en directo, restringidos por edad o solo musicales. Si no, usa las diapositivas, apuntes o una transcripción. [Crea tu primer tema](https://www.learningclarity.ai/help/create-topic/)."
   - group: "Crear temas y subir material"
     q: "¿Por qué no se ha podido subir mi PDF?"
-    a: "Las causas más habituales son un PDF escaneado sin capa de texto (si no puedes seleccionar el texto, la app tampoco puede leerlo), un PDF protegido con contraseña o un archivo que supera el límite de tamaño. Desbloquea el archivo, usa una versión con texto o divide el material extenso en temas más pequeños."
+    a: "La web reconoce texto en PDF escaneados; las páginas tenues, manuscritas o de baja resolución pueden necesitar una copia más clara u original. Las aplicaciones móviles y las cuentas de organizaciones aún no tienen el nuevo tratamiento de escaneos. También pueden fallar los archivos protegidos por contraseña o demasiado grandes: desbloquéalos si tienes autorización o divide el material. [Guía actual de carga](https://www.learningclarity.ai/help/own-notes/)."
   - group: "Crear temas y subir material"
     q: "¿Puedo estudiar programación, matemáticas o documentación técnica?"
     a: "Sí. Los temas técnicos incluyen ejemplos resueltos, diagramas y recuadros destacados, y puedes subir listas de problemas de matemáticas en PDF o como imágenes para que las preguntas sigan tu tipo de problema. Exporta los sitios de documentación a PDF; los repositorios y los enlaces a sitios web no se pueden leer directamente. [Código y material técnico](https://www.learningclarity.ai/help/technical-material/)."
