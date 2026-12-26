@@ -1,0 +1,45 @@
+name: Newsletter acquisition isolated tests
+on:
+  push:
+    branches: [test/newsletter-acquisition-20261226]
+    paths: ['.github/workflows/test-newsletter-acquisition.yml']
+permissions:
+  contents: read
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: 79b2a1e3bb3fbc8d199f8b8e8c275708098313f9
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --test tools/marketing/newsletter.test.ts
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - run: deno check supabase/functions/blog-subscribe/index.ts supabase/functions/blog-notify/index.ts supabase/functions/blog-preferences/index.ts supabase/functions/blog-institutional-inquiry/index.ts
+      - run: PGPASSWORD=postgres psql -h 127.0.0.1 -U postgres -d postgres -f tools/marketing/newsletter-db.test.sql
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
+      - run: gem install github-pages --no-document
+      - run: JEKYLL_ENV=production jekyll build --trace
+      - run: python3 -m pip install pyyaml beautifulsoup4 playwright
+      - run: python3 -m playwright install chromium
+      - run: |
+          python3 -m http.server 8766 --bind 127.0.0.1 --directory _site &
+          python3 tools/marketing/test_newsletter_browser.py
+      - run: python3 tools/marketing/draft_distribution.py
