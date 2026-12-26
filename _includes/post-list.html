@@ -5,6 +5,7 @@
   <h1>{{ t.home_title }}</h1>
   <p>{{ t.home_intro }}</p>
 </section>
+{% include growth-hub-links.html lang=include.lang %}
 <div class="home-top">
 <section class="search-panel" aria-labelledby="search-panel-title">
   <form class="search-form search-form-big" action="{{ search_url }}" method="get" role="search" id="search-form">

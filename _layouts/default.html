@@ -30,6 +30,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="/assets/css/style.css?v={{ site.time | date: '%s' }}">
+  {%- if site.subscribe.enabled or page.ref == "institutional-pilots" %}
+  <link rel="stylesheet" href="{{ '/assets/css/newsletter.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  {%- endif %}
   {%- include adsense-head.html %}
 </head>
 <body class="lang-{{ lang }}">
@@ -57,12 +60,14 @@
     {%- if site.subscribe.enabled %}{%- unless page.no_subscribe %}
     {% include subscribe.html lang=lang %}
     {%- endunless %}{%- endif %}
+    {% include blog-measurement.html lang=lang %}
   </main>
   <footer class="site-footer">
     <div class="wrap">
       <p class="footer-title">{{ t.qr_title }}</p>
       {% include stores.html lang=lang %}
       <ul class="footer-links">
+        <li><a href="{{ lang_home | default: '/' }}institutions/">{{ site.data.institution_i18n[lang].nav | escape }}</a></li>
         <li><a href="{{ lang_home | default: '/' }}privacy/">{{ t.privacy }}</a></li>
         <li><a href="{{ site.legal.terms }}" rel="noopener">{{ t.terms }}</a></li>
       </ul>

@@ -8,20 +8,20 @@ permalink: /privacy/
 
 # Privacy policy for the Learning Clarity Blog
 
-**Effective date:** 4 November 2026
+**Effective date:** 26 December 2026
 
 This policy applies only to the Learning Clarity Blog at blog.learningclarity.ai. The LearningClarity app and website have their [own privacy policy](https://www.learningclarity.ai/privacypolicy/).
 
 ## In short
 
-- The only personal information the blog collects is **your email address**, and only if you choose to subscribe.
+- If you subscribe, we collect **your email address**, your language and any topic preference you choose. Optional measurement is a separate choice; it uses a random session identifier, not your name or email.
 - We store it **securely** and keep it **strictly confidential**.
 - We **never sell, rent or share** your email address with any third party.
 - You can **unsubscribe at any time** with one click.
 
 ## What we collect
 
-When you subscribe to new posts, we collect your email address and the language you subscribed in. We don't ask for your name or any other details, and you don't need an account to read the blog.
+When you subscribe to new posts, we collect your email address, subscription language and optional topic preference. New subscribers confirm that they are at least 15 years old and have parent or guardian permission if aged 15–17; we do not collect birth dates or names, and you don't need an account to read the blog.
 
 To block automated spam sign-ups, the sign-up form also keeps a short code made by scrambling your network address. It is one-way: it cannot be turned back into your address, and it changes every day.
 
@@ -30,9 +30,13 @@ To block automated spam sign-ups, the sign-up form also keeps a short code made 
 We use it for two things only:
 
 1. To send you one email asking you to confirm your subscription.
-2. To let you know when a new post is published on the blog, in your language.
+2. To let you know when a new post is published on the blog, in your language and matching your topic preference (or every topic if you chose all).
 
 We don't use it for anything else: no other marketing, no profiling and no selling.
+
+## Institutional inquiries
+
+If you request a discussion about using Learning Clarity in your organization, we collect your work email, organization name and type, role, approximate learner range, objective and language, your explicit adult and contact-permission confirmation, and a broad referral category if available. We use these details only to review and respond to your inquiry. We do not automatically create an account or subscribe you to the newsletter. We keep a short daily pseudonym of your network address to reduce spam; we do not retain the raw address. The form does not verify your email automatically; an inquiry is not a qualified lead until reviewed by our team. You may ask us to delete your inquiry using the privacy contact below.
 
 ## How we keep it safe
 
@@ -44,7 +48,11 @@ We keep your email address strictly confidential and do not share it with any th
 
 ## Unsubscribing and deleting your data
 
-Every email we send has an **Unsubscribe** button. When you unsubscribe, we stop emailing you straight away. We keep a short record that you unsubscribed, and any feedback you chose to give us, so that we never contact you again by mistake. If you would like your email address deleted completely, write to us at the address below and we will delete it.
+Every new-post email includes an **Unsubscribe** button and a secure **Manage topics** link, so you can change your preference without sharing your email address on the page. When you unsubscribe, we stop emailing you straight away. We keep a short record that you unsubscribed, and any feedback you chose to give us, so that we never contact you again by mistake. If you would like your email address deleted completely, write to us at the address below and we will delete it.
+
+## Optional blog measurement
+
+On selected guide articles, you may choose to let us count your visit. Only after you explicitly agree, we create a random identifier in this tab’s session storage (for up to 24 hours) and send one article reference, language, broad source (newsletter, search, direct/unknown or other) and the identifier to our first-party measurement service hosted by Supabase. We do not send your email, full referring URL, search terms, raw network address, advertising IDs or learning records for this measurement. The service keeps session-level observations for up to 120 days, then deletes them. Only authorized staff see aggregate reports. This is not advertising profiling and it is not linked to your LearningClarity account or newsletter subscription. The app has its own separate analytics choices. Refusing leaves all articles, links and subscription features available. Use the measurement control to withdraw and request deletion while the session identifier remains in your browser; if the request fails, you can retry. Global Privacy Control disables this optional measurement.
 
 ## Advertising and cookies
 

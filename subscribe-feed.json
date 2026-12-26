@@ -22,6 +22,7 @@ sitemap: false
       "url": {{ p.url | absolute_url | jsonify }},
       "ref": {{ p.ref | default: p.slug | jsonify }},
       "lang": {{ p.lang | jsonify }},
+      "audience": {{ p.audience | default: "" | jsonify }},
       "title": {{ p.title | strip_html | jsonify }},
       "description": {{ p.description | strip_html | jsonify }},
       "eyebrow": {{ p.ad.eyebrow | default: "" | jsonify }},

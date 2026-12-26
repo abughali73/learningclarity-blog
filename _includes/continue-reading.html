@@ -2,6 +2,7 @@
   "Continue reading": the three posts most related to this one, shown as cards at the end of every post.
   Relatedness is worked out on the English version of each post (matched by `ref`), so every language
   shows the same three stories:
+    +8  same editorial audience (when known)
     +6  same capability
     +2  each shared hashtag (brand and generic hashtags don't count)
     +1  each LearningClarity feature that both posts mention
@@ -21,6 +22,7 @@
 {%- for p in cr_pool -%}
   {%- if p.ref != page.ref -%}
     {%- assign s = 0 -%}
+    {%- if cr_me.audience and p.audience == cr_me.audience -%}{%- assign s = s | plus: 8 -%}{%- endif -%}
     {%- if p.capability and p.capability == cr_me.capability -%}{%- assign s = s | plus: 6 -%}{%- endif -%}
     {%- for tg in p.tags -%}
       {%- if cr_me.tags contains tg -%}{%- unless cr_generic contains tg -%}{%- assign s = s | plus: 2 -%}{%- endunless -%}{%- endif -%}

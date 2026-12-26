@@ -1,0 +1,47 @@
+{
+  "en": {
+    "topic": "Email topics (optional)", "all": "All new articles",
+    "homeschooling":"Homeschooling", "high-school":"High school", "career-advancement":"Career advancement", "parents":"Parents helping teenagers", "private-tutors":"Private tutors", "workplace-ai":"Practical AI at work", "university":"University", "adult-professionals":"Other professional learning",
+    "intro":"Receive new blog posts in your language, for all topics or just your chosen topic.",
+    "eligible":"I am 18 or older, or I am 15–17 and my parent or legal guardian has given permission to subscribe.",
+    "required":"Please confirm the age and permission condition.",
+    "preferences_title":"Manage your newsletter topics","preferences_text":"Choose all posts or one topic. This changes your existing subscription only. No new emails will be sent by saving this preference.",
+    "load":"Load your preferences","save":"Save preferences","saved":"Your preference is saved.","invalid":"This link is invalid or the subscription is inactive. Open a recent subscription email, or subscribe again.","failed":"Could not save your preference. Please try again.","loading":"Loading…","home":"Return to the blog","subscribe_note":"We will send a confirmation email if your address needs confirmation. Already subscribed? Use Manage topics in a recent blog email."
+  },
+  "ar": {
+    "topic":"موضوعات البريد الإلكتروني (اختياري)","all":"جميع المقالات الجديدة",
+    "homeschooling":"التعليم المنزلي","high-school":"المرحلة الثانوية","career-advancement":"التقدّم المهني","parents":"أولياء أمور المراهقين","private-tutors":"المعلّمون الخصوصيون","workplace-ai":"الذكاء الاصطناعي في العمل","university":"الجامعة","adult-professionals":"تعلّم مهني آخر",
+    "intro":"تلقَّ المقالات الجديدة بلغتك في جميع الموضوعات أو الموضوع الذي تختاره.",
+    "eligible":"عمري 18 عامًا أو أكثر، أو عمري من 15 إلى 17 عامًا وقد أذن لي ولي أمري أو الوصي القانوني بالاشتراك.",
+    "required":"يرجى تأكيد شرط العمر والإذن.",
+    "preferences_title":"إدارة موضوعات النشرة","preferences_text":"اختر جميع المقالات أو موضوعًا واحدًا. يؤدي ذلك إلى تغيير اشتراكك الحالي فقط، ولا يرسل الحفظ رسائل جديدة.",
+    "load":"تحميل تفضيلاتك","save":"حفظ التفضيلات","saved":"تم حفظ تفضيلك.","invalid":"الرابط غير صالح أو اشتراكك غير نشط. افتح رسالة حديثة من المدونة أو اشترك مجددًا.","failed":"تعذّر حفظ التفضيل. حاول مرة أخرى.","loading":"جارٍ التحميل…","home":"العودة إلى المدونة","subscribe_note":"سنرسل رسالة تأكيد إذا كان عنوانك يحتاج إلى التأكيد. هل أنت مشترك؟ استخدم رابط إدارة الموضوعات في رسالة حديثة من المدونة."
+  },
+  "es": {
+    "topic":"Temas del boletín (opcional)","all":"Todos los artículos nuevos",
+    "homeschooling":"Educación en casa","high-school":"Secundaria","career-advancement":"Desarrollo profesional","parents":"Familias de adolescentes","private-tutors":"Profesores particulares","workplace-ai":"IA práctica en el trabajo","university":"Universidad","adult-professionals":"Otra formación profesional",
+    "intro":"Recibe nuevos artículos en tu idioma, de todos los temas o solo del tema que elijas.",
+    "eligible":"Tengo 18 años o más, o tengo entre 15 y 17 años y mi padre, madre o tutor legal me ha autorizado a suscribirme.",
+    "required":"Confirma el requisito de edad y autorización.",
+    "preferences_title":"Gestiona los temas de tu boletín","preferences_text":"Elige todos los temas o uno solo. Cambia únicamente tu suscripción actual. Guardar esta preferencia no envía correos nuevos.",
+    "load":"Cargar tus preferencias","save":"Guardar preferencias","saved":"Preferencia guardada.","invalid":"El enlace no es válido o la suscripción está inactiva. Abre un correo reciente del blog o vuelve a suscribirte.","failed":"No se pudo guardar tu preferencia. Inténtalo de nuevo.","loading":"Cargando…","home":"Volver al blog","subscribe_note":"Si tu dirección necesita confirmación, te enviaremos un correo. ¿Ya estás suscrito? Usa Gestionar temas en un correo reciente del blog."
+  },
+  "fr": {
+    "topic":"Thèmes de la newsletter (facultatif)","all":"Tous les nouveaux articles",
+    "homeschooling":"Instruction en famille","high-school":"Lycée","career-advancement":"Évolution professionnelle","parents":"Parents d’adolescents","private-tutors":"Professeurs particuliers","workplace-ai":"IA pratique au travail","university":"Université","adult-professionals":"Autres formations professionnelles",
+    "intro":"Recevez les nouveaux articles dans votre langue, sur tous les thèmes ou uniquement sur celui que vous choisissez.",
+    "eligible":"J’ai 18 ans ou plus, ou j’ai entre 15 et 17 ans et mon parent ou tuteur légal m’a autorisé à m’abonner.",
+    "required":"Veuillez confirmer la condition d’âge et d’autorisation.",
+    "preferences_title":"Gérer les thèmes de votre newsletter","preferences_text":"Choisissez tous les thèmes ou un seul. Seul votre abonnement actuel sera modifié. L’enregistrement n’envoie aucun nouvel e-mail.",
+    "load":"Charger vos préférences","save":"Enregistrer les préférences","saved":"Votre préférence est enregistrée.","invalid":"Ce lien est invalide ou votre abonnement est inactif. Ouvrez un e-mail récent du blog ou réabonnez-vous.","failed":"Impossible d’enregistrer votre préférence. Réessayez.","loading":"Chargement…","home":"Retour au blog","subscribe_note":"Si votre adresse doit être confirmée, nous vous enverrons un e-mail. Déjà abonné ? Utilisez Gérer les thèmes dans un e-mail récent du blog."
+  },
+  "de": {
+    "topic":"Newsletter-Themen (optional)","all":"Alle neuen Beiträge",
+    "homeschooling":"Lernen zu Hause","high-school":"Weiterführende Schule","career-advancement":"Berufliche Weiterentwicklung","parents":"Eltern von Jugendlichen","private-tutors":"Nachhilfelehrkräfte","workplace-ai":"Praktische KI im Beruf","university":"Hochschule","adult-professionals":"Weitere berufliche Weiterbildung",
+    "intro":"Erhalten Sie neue Beiträge in Ihrer Sprache zu allen Themen oder nur zum gewählten Thema.",
+    "eligible":"Ich bin mindestens 18 Jahre alt oder 15–17 Jahre alt und meine Eltern bzw. meine gesetzliche Vertretung haben der Anmeldung zugestimmt.",
+    "required":"Bitte bestätigen Sie die Alters- und Einwilligungsbedingung.",
+    "preferences_title":"Newsletter-Themen verwalten","preferences_text":"Wählen Sie alle Themen oder ein einzelnes Thema. Nur Ihr bestehendes Abonnement wird geändert. Beim Speichern wird keine neue E-Mail versendet.",
+    "load":"Einstellungen laden","save":"Einstellungen speichern","saved":"Ihre Einstellung wurde gespeichert.","invalid":"Dieser Link ist ungültig oder Ihr Abonnement ist nicht aktiv. Öffnen Sie eine aktuelle Blog-E-Mail oder melden Sie sich erneut an.","failed":"Die Einstellung konnte nicht gespeichert werden. Bitte versuchen Sie es erneut.","loading":"Wird geladen…","home":"Zurück zum Blog","subscribe_note":"Falls Ihre Adresse bestätigt werden muss, senden wir Ihnen eine E-Mail. Bereits angemeldet? Nutzen Sie Themen verwalten in einer aktuellen Blog-E-Mail."
+  }
+}
