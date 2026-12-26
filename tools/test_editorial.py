@@ -1,7 +1,7 @@
 import tempfile
 import unittest
 from pathlib import Path
-from editorial import audience_plan, validate, TERMS, AUDIENCES
+from editorial import audience_plan, validate, TERMS, AUDIENCES, read_post, ROOT
 from verify_live_post import check_page
 import json
 import yaml
@@ -75,6 +75,23 @@ class EditorialTests(unittest.TestCase):
             self.assertTrue(any("professional_skill" in e for e in self.errors()))
             for lang in self.posts:
                 for path in (self.root / "_posts" / lang).glob("2026-11-*-prior-*.md"): path.unlink()
+    def test_corrected_localized_upload_claims(self):
+        stale = {
+            "en": ("can't be uploaded directly", "YouTube links aren't supported", "scanned PDF without a text layer"),
+            "ar": ("لا يمكن رفع مستندات Word", "لا يدعم ملفات الفيديو وروابط YouTube", "بلا طبقة نصية"),
+            "es": ("no se pueden subir directamente", "No admite video ni enlaces de YouTube", "sin capa de texto"),
+            "fr": ("ne peuvent pas être importés directement", "Vidéos et liens YouTube non pris en charge", "sans couche de texte"),
+            "de": ("lassen sich nicht direkt hochladen", "Keine Videos und keine YouTube-Links", "ohne Textebene"),
+        }
+        for lang, phrases in stale.items():
+            fm, body = read_post(ROOT / "_posts" / lang / "2026-10-23-study-your-own-pdfs-with-ai.md")
+            self.assertTrue(all(word in body for word in (".docx", ".pptx", "https://www.learningclarity.ai/help/own-notes/", "https://www.learningclarity.ai/help/create-topic/", "2", "60")))
+            self.assertTrue(str(fm["last_modified_at"]).startswith("2026-12-26"))
+            faq, faq_body = read_post(ROOT / "_posts" / lang / "2026-10-23-learningclarity-ai-study-app-faq.md")
+            self.assertTrue(str(faq["last_modified_at"]).startswith("2026-12-26"))
+            for phrase in phrases:
+                self.assertNotIn(phrase, str(fm["ad"]) + body + str(faq["faq"]) + faq_body)
+            self.assertTrue(any("https://www.learningclarity.ai/help/own-notes/" in item.get("a","") for item in faq["faq"]))
     def test_rendered_page_check(self):
         url="https://blog.learningclarity.ai/en/2026/12/new-guide/"
         expected={"en":url,"ar":url.replace("/en/","/ar/")}
