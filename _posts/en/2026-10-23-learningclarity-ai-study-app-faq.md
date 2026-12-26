@@ -2,7 +2,7 @@
 title: "Learning Clarity Study Platform FAQ: your questions answered"
 description: "Learning Clarity Study Platform FAQ: costs and plans, file uploads, languages, data safety, podcasts, certificates and more than 60 answers."
 date: 2026-10-23 18:06:25 +0300
-last_modified_at: 2026-12-26 18:15:00 +0200
+last_modified_at: 2026-12-26 18:54:17 +0200
 lang: en
 ref: learningclarity-ai-study-app-faq
 capability: faq
@@ -84,7 +84,7 @@ faq:
     a: "Audio and video files cannot be uploaded. Choose From a YouTube video for public videos with spoken teaching between 2 and 60 minutes. Private, live, age-restricted and music-only videos are not supported. Otherwise use slides, notes or a transcript. [Creating your first topic](https://www.learningclarity.ai/help/create-topic/)."
   - group: "Creating topics and uploading material"
     q: "Why did my PDF fail to upload?"
-    a: "The most common causes are a scanned PDF without a text layer (if you can't select the text, the app can't read it), a password-protected PDF, or a file over the size limit. Unlock the file, use a text-based version, or split large material into smaller topics."
+    a: "The web app recognizes text in scanned PDFs; very faint, handwritten or low-resolution pages may need a clearer or original copy. Phone apps and organization accounts do not yet support the newer scan handling. Password-protected files and uploads over the limit can also fail: unlock the file if authorized or split the material. [Current upload guide](https://www.learningclarity.ai/help/own-notes/)."
   - group: "Creating topics and uploading material"
     q: "Can I study code, maths or technical documentation?"
     a: "Yes. Technical topics get worked examples, diagrams and callouts, and maths problem sets can be uploaded as PDFs or images so the questions follow your problem type. Export documentation sites to PDF; repositories and website links can't be read directly. [Code and technical material](https://www.learningclarity.ai/help/technical-material/)."

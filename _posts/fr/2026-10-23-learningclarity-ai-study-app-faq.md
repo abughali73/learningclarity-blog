@@ -2,7 +2,7 @@
 title: "FAQ de la plateforme d'étude Learning Clarity : vos réponses"
 description: "FAQ de la plateforme d'étude Learning Clarity : prix et formules, fichiers acceptés, langues, sécurité, podcasts, certificats et plus de 60 réponses."
 date: 2026-10-23 18:06:25 +0300
-last_modified_at: 2026-12-26 18:15:00 +0200
+last_modified_at: 2026-12-26 18:54:17 +0200
 lang: fr
 ref: learningclarity-ai-study-app-faq
 capability: faq
@@ -84,7 +84,7 @@ faq:
     a: "Les fichiers audio et vidéo ne peuvent pas être importés. Choisissez À partir d’une vidéo YouTube pour les vidéos publiques contenant un enseignement oral de 2 à 60 minutes. Les vidéos privées, en direct, avec restriction d’âge ou uniquement musicales ne sont pas acceptées. Sinon utilisez les diapositives, notes ou une transcription. [Créer un sujet](https://www.learningclarity.ai/help/create-topic/)."
   - group: "Créer des sujets et importer des supports"
     q: "Pourquoi l'import de mon PDF a-t-il échoué ?"
-    a: "Les causes les plus fréquentes sont un PDF scanné sans couche de texte (si vous ne pouvez pas sélectionner le texte, l'application ne peut pas le lire), un PDF protégé par mot de passe ou un fichier qui dépasse la taille maximale. Déverrouillez le fichier, utilisez une version textuelle ou répartissez les supports volumineux sur plusieurs sujets plus petits."
+    a: "Le web reconnaît le texte des PDF scannés ; une page pâle, manuscrite ou de faible résolution peut nécessiter une copie plus nette ou originale. Les applications mobiles et comptes d’organisation ne disposent pas encore du nouveau traitement des scans. Un fichier protégé par mot de passe ou trop volumineux peut aussi échouer : déverrouillez-le si vous êtes autorisé ou divisez les supports. [Guide d’importation actualisé](https://www.learningclarity.ai/help/own-notes/)."
   - group: "Créer des sujets et importer des supports"
     q: "Puis-je étudier du code, des mathématiques ou de la documentation technique ?"
     a: "Oui. Les sujets techniques bénéficient d'exemples résolus, de schémas et d'encadrés, et les séries d'exercices de mathématiques peuvent être importées en PDF ou en images pour que les questions suivent votre type de problème. Exportez les sites de documentation en PDF : les dépôts de code et les liens vers des sites web ne peuvent pas être lus directement. [Code et supports techniques](https://www.learningclarity.ai/help/technical-material/)."

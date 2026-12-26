@@ -2,7 +2,7 @@
 title: "Réviser ses PDF avec l'IA : vos fichiers de cours en leçons"
 description: "Réviser ses PDF avec l'IA : importez diapos, notes ou manuel de formation, et LearningClarity crée un sujet à apprendre, à tester en quiz et à maîtriser."
 date: 2026-10-23 12:15:17 +0300
-last_modified_at: 2026-10-27 11:00:00 +0300
+last_modified_at: 2026-12-26 18:54:17 +0200
 lang: fr
 ref: study-your-own-pdfs-with-ai
 capability: upload-material
@@ -18,7 +18,7 @@ ad:
   items:
     - icon: upload
       title: "Importez ce que vous avez"
-      bullets: ["PDF, images ou fichiers texte brut", "Exportez d'abord Word et diapos en PDF"]
+      bullets: ["PDF, images et texte brut", "Web : Word, PowerPoint, Markdown et liens"]
     - icon: target
       title: "Étudiez ce qui est exigé"
       bullets: ["Exactement ce que couvre votre cours", "Ou ce que votre employeur exige"]
@@ -27,7 +27,7 @@ ad:
       bullets: ["Modes explication, quiz et examen", "Progression suivie par sous-sujet"]
     - icon: bulb
       title: "Bon à savoir"
-      bullets: ["Vidéos et liens YouTube non pris en charge", "PDF scannés ou protégés illisibles"]
+      bullets: ["YouTube public parlé : 2 à 60 min", "Web : scans acceptés, PDF protégés non"]
   footnote: ""
 hero_image:
   src: /assets/img/posts/study-your-own-pdfs-with-ai-cinematic.webp
@@ -63,17 +63,17 @@ C'est la semaine des examens, et tout votre cours tient dans un dossier : une pi
 
 Les applications d'étude généralistes enseignent une matière en général. Or votre examen porte sur *votre* cours : les définitions de votre enseignant, les cas de votre polycopié, les procédures du manuel de votre entreprise. Quand vous apprenez à partir de vos propres supports, vous étudiez exactement ce que votre cours ou votre employeur exige, et rien de ce qu'on ne vous demandera jamais.
 
-Et cela ne concerne pas que les étudiants. Un nouveau salarié peut importer un guide d'intégration. Une équipe formation peut partir du manuel qu'elle a déjà rédigé. Un parent peut importer une fiche d'exercices ou des notes de cours qu'un enfant a rapportées à la maison.
+Cela dépasse le cadre des études. Un nouveau salarié peut apprendre avec un guide d’intégration autorisé et non confidentiel ; une équipe de formation peut utiliser des ressources publiques ou autorisées. Un parent peut étudier une fiche sur son propre compte pour aider l’apprenant hors plateforme. N’importez pas de données confidentielles du travail, de clients ou d’élèves sans autorisation ; utilisez des exemples fictifs ou des ressources publiques réutilisables.
 
 ## Réviser ses PDF avec l'IA : des diapos aux leçons
 
 {% include scene.html n=2 %}
 
-1. **Importez un fichier.** LearningClarity accepte les PDF, les images (PNG, JPG ou JPEG) et les fichiers texte brut. Les documents Word et les présentations PowerPoint ne peuvent pas être importés directement : exportez-les d'abord en PDF, ce que tout traitement de texte et tout logiciel de présentation permet depuis le menu Fichier.
+1. **Importez vos supports.** Sur le web, les PDF et Word (.docx) sont acceptés jusqu’à 40 Mo, les PowerPoint (.pptx) jusqu’à 100 Mo, les images PNG/JPG/JPEG jusqu’à 10 Mo (50 images par import), Markdown ou texte brut jusqu’à 5 Mo et les pages HTTPS publiques. Les applications mobiles et comptes d’organisation acceptent actuellement PDF, images et texte brut ; convertissez Word et les diapos en PDF pour ces comptes. Consultez le [guide d’importation actualisé](https://www.learningclarity.ai/help/own-notes/).
 2. **Laissez-le créer le sujet.** LearningClarity lit le contenu et en tire un sujet, avec ses propres sous-sujets.
 3. **Choisissez sur quoi vous concentrer.** Sélectionnez les sous-sujets dont vous avez besoin maintenant. La progression est suivie pour chacun, pour que vous voyiez ce qu'il reste avant l'examen.
 
-Deux choses à savoir avant de commencer. Les fichiers vidéo, les enregistrements audio et les liens YouTube ne sont pas pris en charge comme sources : tenez-vous-en aux documents. Et un PDF doit contenir du vrai texte : une page scannée sans couche de texte, ou un fichier protégé par mot de passe, ne peut pas être lu. Si vous avez seulement besoin d'un aperçu rapide d'une matière, décrire le sujet en quelques lignes est la voie la plus rapide.
+Sur le web, les PDF scannés sont lus par reconnaissance de texte ; une page pâle ou manuscrite peut nécessiter une copie plus nette. Les PDF protégés par mot de passe ne sont pas lus. Les fichiers audio et vidéo ne peuvent pas être importés ; vous pouvez [créer un sujet à partir de YouTube](https://www.learningclarity.ai/help/create-topic/) si la vidéo est publique, parlée et dure de 2 à 60 minutes. Les vidéos privées, en direct, soumises à une limite d’âge ou uniquement musicales ne sont pas acceptées. Pour un aperçu général, décrivez le sujet avec vos mots.
 
 ## De vos notes à une vraie compréhension
 
@@ -93,4 +93,4 @@ Quand vous pensez avoir compris, passez à **Quiz Mode (mode quiz)** pour vous e
 - **Jours 2 à 4 :** travaillez-les en mode explication, quelques-uns chaque jour.
 - **Jour 5 :** faites un quiz sur les sous-sujets les plus fragiles, puis un examen sur le sujet complet.
 
-Prêt à essayer avec vos propres fichiers ? [Créez votre compte LearningClarity gratuit](https://www.learningclarity.ai). Chaque nouveau compte commence avec une première semaine gratuite d'utilisation raisonnable.
+Prêt à essayer avec vos propres supports autorisés ? [Commencez avec LearningClarity](https://www.learningclarity.ai). Les nouveaux comptes admissibles bénéficient d’une première semaine gratuite en usage raisonnable. Les apprenants doivent avoir au moins 15 ans ; de 15 à 17 ans, un parent ou tuteur légal doit examiner et accepter les [conditions](https://www.learningclarity.ai/termsofservice/) avec eux et donner son autorisation avant l’inscription.
