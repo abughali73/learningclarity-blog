@@ -10,7 +10,9 @@ from zoneinfo import ZoneInfo
 import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
-AUDIENCES = ("homeschooling", "high-school", "parents", "private-tutors", "university", "adult-professionals")
+AUDIENCES = ("homeschooling", "high-school", "career-advancement", "parents", "private-tutors", "workplace-ai", "university", "adult-professionals")
+PROFESSIONAL_AUDIENCES = {"career-advancement", "workplace-ai"}
+PROFESSIONAL_LANDINGS = {"career-advancement": "young-professionals", "workplace-ai": "ai-skills-at-work"}
 FORMATS = {"guide", "worked-example", "checklist", "faq", "story"}
 HOST = "www.learningclarity.ai"
 BLOG = "blog.learningclarity.ai"
@@ -69,11 +71,20 @@ def validate(name, posts, root=ROOT, verify=live_url, today=None):
         errors.append("en: intent_key already used")
     if en.get("editorial_format") not in FORMATS:
         errors.append("en: invalid/missing editorial_format")
+    if a in PROFESSIONAL_AUDIENCES:
+        skill = en.get("professional_skill")
+        if not isinstance(skill, str) or not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)+", skill):
+            errors.append("en: professional audience needs a specific hyphenated professional_skill")
+        if en.get("workplace_data") != "synthetic-public-only":
+            errors.append("en: professional content must declare workplace_data: synthetic-public-only")
     seen = {}
     for lang, (fm, body) in posts.items():
         def problem(msg): errors.append(f"{lang}: {msg}")
         for field in ("audience", "intent_key", "editorial_format", "date"):
             if fm.get(field) != en.get(field): problem(f"{field} differs from en")
+        if a in PROFESSIONAL_AUDIENCES:
+            for field in ("professional_skill", "workplace_data"):
+                if fm.get(field) != en.get(field): problem(f"{field} differs from en")
         if fm.get("ref") != name[11:-3]: problem("ref must match post filename slug")
         keys = fm.get("keywords") or []
         if not isinstance(keys, list) or not 4 <= len(keys) <= 6 or not all(isinstance(k, str) and k.strip() for k in keys) or len(set(map(str.casefold, keys))) != len(keys):
@@ -129,6 +140,8 @@ def validate(name, posts, root=ROOT, verify=live_url, today=None):
                     sections = parts.path.strip("/").split("/")
                     if (lang == "en" and len(sections) != 2) or (lang != "en" and (len(sections) != 3 or sections[1] != lang)):
                         problem(f"wrong locale audience landing page: {link}")
+                    if a in PROFESSIONAL_LANDINGS and sections[-1] != PROFESSIONAL_LANDINGS[a]:
+                        problem(f"landing page does not match professional audience: {link}")
                 urls.add(link)
         if docs and not internal:
             problem("need at least one earlier published same-language contextual article link")
