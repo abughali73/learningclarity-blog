@@ -1,0 +1,509 @@
+{
+  "homeschool-weekly-learning-portfolio": {
+    "audience": "homeschooling",
+    "help_url": "https://www.learningclarity.ai/help/progress/",
+    "locales": {
+      "en": {
+        "title": "Weekly homeschool portfolio page",
+        "intro": "Use this free-standing worksheet with the fictional 16-year-old Mirela’s density example. It is a personal learning record, not an official qualification or accredited curriculum. LearningClarity registration is for ages 15 and over. For ages 15–17, a parent or legal guardian must review and agree to the Terms with the learner and grant permission before registration.",
+        "checklist": [
+          "Write one dated learning goal and a success criterion you can check.",
+          "Keep one worked example and explain the result in your own words; mark any help received.",
+          "Try a fresh question without notes and record what was clear or uncertain.",
+          "Review the evidence, identify one gap and choose a small task for next week."
+        ],
+        "example": "Fictional example: Monday goal: calculate density correctly. Wednesday: 120 g ÷ 40 cm³ = 3 g/cm³. Thursday: 180 g ÷ 60 cm³ = 3 g/cm³. Reflection: equal density can occur with different masses and volumes. Next: practise converting units.",
+        "blank_prompt": "Week of ___ | Subject and goal ___ | Success criterion ___ | Dated work and explanation ___ | Independent check/result ___ | Help needed ___ | Next week's task ___",
+        "cta_label": "Complete your weekly review"
+      },
+      "ar": {
+        "title": "صفحة ملف الإنجاز الأسبوعي للتعليم المنزلي",
+        "intro": "استخدم هذه الورقة المستقلة مع مثال الكثافة لميريلا، الشخصية الخيالية البالغة 16 عامًا. وهي سجل شخصي للتعلّم وليست شهادة رسمية أو منهجًا معتمدًا. التسجيل في LearningClarity متاح لمن بلغ 15 عامًا فأكثر. ومن عمر 15 إلى 17 عامًا، يجب أن يراجع ولي الأمر أو الوصي القانوني الشروط مع المتعلم ويوافق عليها ويمنحه الإذن قبل التسجيل.",
+        "checklist": [
+          "اكتب هدفًا دراسيًا واحدًا مؤرخًا ومعيارًا واضحًا للتحقق من تحقيقه.",
+          "احتفظ بمثال محلول واشرح النتيجة بكلماتك، وحدد أي مساعدة تلقيتها.",
+          "جرّب سؤالًا جديدًا دون ملاحظات ودوّن ما فهمته وما لم يتضح لك.",
+          "راجع الأدلة وحدد نقطة ضعف ومهمة صغيرة للأسبوع التالي."
+        ],
+        "example": "مثال خيالي: هدف الاثنين حساب الكثافة بدقة. الأربعاء: كتلة 120 غرامًا وحجم 40 سم³، والكثافة 3 غرامات/سم³. الخميس: كتلة 180 غرامًا وحجم 60 سم³، والكثافة أيضًا 3 غرامات/سم³. الاستنتاج: قد تتساوى الكثافة مع اختلاف الكتلة والحجم. التالي: التدريب على تحويل الوحدات.",
+        "blank_prompt": "أسبوع يبدأ في ___ | المادة والهدف ___ | معيار النجاح ___ | مثال مؤرخ وشرحه ___ | تحقق مستقل ونتيجته ___ | المساعدة المطلوبة ___ | مهمة الأسبوع التالي ___",
+        "cta_label": "أكمل مراجعتك الأسبوعية"
+      },
+      "de": {
+        "title": "Wochenblatt für das Lernportfolio zu Hause",
+        "intro": "Nutzen Sie dieses eigenständige Arbeitsblatt mit dem Dichtebeispiel der fiktiven 16-jährigen Mirela. Es ist ein persönlicher Lernnachweis, kein amtlicher Abschluss und kein anerkannter Lehrplan. Die Registrierung für LearningClarity ist ab 15 Jahren möglich. Im Alter von 15 bis 17 Jahren muss ein Elternteil oder gesetzlicher Vormund die Nutzungsbedingungen gemeinsam mit der lernenden Person prüfen, ihnen zustimmen und die Nutzung vor der Registrierung erlauben.",
+        "checklist": [
+          "Notieren Sie ein datiertes Lernziel mit einem überprüfbaren Erfolgskriterium.",
+          "Bewahren Sie ein gelöstes Beispiel auf, erläutern Sie das Ergebnis in eigenen Worten und kennzeichnen Sie erhaltene Hilfe.",
+          "Lösen Sie eine neue Aufgabe ohne Notizen und halten Sie fest, was klar oder unklar war.",
+          "Betrachten Sie die Belege, bestimmen Sie eine Lernlücke und wählen Sie eine kleine Aufgabe für die nächste Woche."
+        ],
+        "example": "Fiktives Beispiel: Montagsziel: Dichte richtig berechnen. Mittwoch: 120 g ÷ 40 cm³ = 3 g/cm³. Donnerstag: 180 g ÷ 60 cm³ = 3 g/cm³. Erkenntnis: Unterschiedliche Massen und Volumina können dieselbe Dichte ergeben. Als Nächstes: Einheiten umrechnen.",
+        "blank_prompt": "Woche ab ___ | Fach und Ziel ___ | Erfolgskriterium ___ | Datiertes Beispiel mit Erklärung ___ | Selbstständige Überprüfung/Ergebnis ___ | Benötigte Hilfe ___ | Aufgabe der nächsten Woche ___",
+        "cta_label": "Wochenrückblick ausfüllen"
+      },
+      "es": {
+        "title": "Ficha semanal del portafolio de aprendizaje en casa",
+        "intro": "Usa esta ficha independiente con el ejemplo de densidad de Mirela, personaje ficticio de 16 años. Es un registro personal de estudio, no una titulación oficial ni un currículo acreditado. El registro en LearningClarity está disponible a partir de los 15 años. Entre los 15 y 17 años, un padre, madre o tutor legal debe revisar y aceptar las condiciones con el estudiante y darle permiso antes del registro.",
+        "checklist": [
+          "Escribe una meta fechada y un criterio de éxito que puedas comprobar.",
+          "Conserva un ejercicio resuelto, explica el resultado con tus palabras y señala cualquier ayuda recibida.",
+          "Intenta una pregunta nueva sin apuntes y anota qué entiendes y qué dudas tienes.",
+          "Revisa las evidencias, determina una dificultad y elige una tarea pequeña para la semana siguiente."
+        ],
+        "example": "Ejemplo ficticio: objetivo del lunes: calcular la densidad correctamente. Miércoles: 120 g ÷ 40 cm³ = 3 g/cm³. Jueves: 180 g ÷ 60 cm³ = 3 g/cm³. Conclusión: distintas masas y volúmenes pueden tener la misma densidad. Siguiente paso: practicar conversiones de unidades.",
+        "blank_prompt": "Semana del ___ | Materia y objetivo ___ | Criterio de éxito ___ | Ejemplo fechado y explicación ___ | Comprobación autónoma/resultado ___ | Ayuda necesaria ___ | Próxima tarea ___",
+        "cta_label": "Completa tu revisión semanal"
+      },
+      "fr": {
+        "title": "Fiche hebdomadaire du portfolio d’apprentissage à domicile",
+        "intro": "Utilisez cette fiche autonome avec l’exemple de masse volumique de Mirela, personnage fictif de 16 ans. Il s’agit d’un relevé personnel de travail, non d’un diplôme officiel ni d’un cursus accrédité. L’inscription à LearningClarity est possible à partir de 15 ans. De 15 à 17 ans, un parent ou tuteur légal doit examiner et accepter les conditions avec l’apprenant et lui donner son autorisation avant l’inscription.",
+        "checklist": [
+          "Inscrivez un objectif daté et un critère de réussite vérifiable.",
+          "Conservez un exercice résolu ; expliquez le résultat avec vos mots et signalez l’aide reçue.",
+          "Essayez une nouvelle question sans les notes et repérez ce qui est compris ou incertain.",
+          "Examinez les traces, choisissez une notion à éclaircir et une petite tâche pour la semaine suivante."
+        ],
+        "example": "Exemple fictif : objectif du lundi : calculer correctement la masse volumique. Mercredi : 120 g ÷ 40 cm³ = 3 g/cm³. Jeudi : 180 g ÷ 60 cm³ = 3 g/cm³. Conclusion : des masses et volumes différents peuvent donner la même masse volumique. Ensuite : s’entraîner aux conversions d’unités.",
+        "blank_prompt": "Semaine du ___ | Matière et objectif ___ | Critère de réussite ___ | Exemple daté et explication ___ | Vérification autonome/résultat ___ | Aide nécessaire ___ | Prochaine tâche ___",
+        "cta_label": "Complétez votre bilan hebdomadaire"
+      }
+    }
+  },
+  "maths-revision-equation-error-log": {
+    "audience": "high-school",
+    "help_url": "https://www.learningclarity.ai/help/quiz-mode/",
+    "locales": {
+      "en": {
+        "title": "Maths equation error-log worksheet",
+        "intro": "Use the worksheet independently with Farid, a fictional 16-year-old, and his distributive-law mistake. LearningClarity registration is for ages 15 and over. For ages 15–17, a parent or legal guardian must review and agree to the Terms with the learner and grant permission before registration. Practice does not guarantee exam grades.",
+        "checklist": [
+          "Keep the original solution and locate the first incorrect step.",
+          "Name the mistake and explain the correct rule in your own words.",
+          "Redo the original problem; substitute the answer into the original equation.",
+          "Solve the fresh example without copying, check both sides, and record whether the mistake recurred."
+        ],
+        "example": "Farid wrote 3(x − 2) = x + 8 as 3x − 2 = x + 8. Correct distribution: 3x − 6 = x + 8; 2x = 14; x = 7. Check: 3(7 − 2) = 15 = 7 + 8. Now solve 2(2x + 1) = x + 14 independently. Answer key (check afterward): x = 4; both sides equal 18.",
+        "blank_prompt": "Date ___ | Original question ___ | First incorrect step ___ | Rule I missed ___ | Correct solution ___ | Substitution check ___ | New example ___ | Repeated mistake? ___ | Next practice ___",
+        "cta_label": "Practise a fresh equation"
+      },
+      "ar": {
+        "title": "ورقة عمل لسجل أخطاء المعادلات الخطية",
+        "intro": "استخدم هذه الورقة مستقلًا مع فريد، الشخصية الخيالية البالغة 16 عامًا، وخطئه في خاصية التوزيع. التسجيل في LearningClarity متاح لمن بلغ 15 عامًا فأكثر. ومن عمر 15 إلى 17 عامًا، يجب على ولي الأمر أو الوصي القانوني مراجعة الشروط مع المتعلم والموافقة عليها ومنحه الإذن قبل التسجيل. التدريب لا يضمن درجات الامتحان.",
+        "checklist": [
+          "احتفظ بالحل الأصلي وحدد أول خطوة غير صحيحة.",
+          "سمّ الخطأ واشرح القاعدة الصحيحة بأسلوبك.",
+          "أعد حل المسألة الأصلية وعوّض بالإجابة في المعادلة الأصلية.",
+          "حل المثال الجديد دون نسخ، وتحقق من الطرفين ودوّن هل تكرر الخطأ."
+        ],
+        "example": "كتب فريد في المسألة 3(x − 2) = x + 8 التعبير 3x − 2 بدلًا من 3x − 6. التوزيع الصحيح يقود إلى 2x = 14، ومنه x = 7. بالتحقق: 3(7 − 2) = 15 و7 + 8 = 15. حل بنفسك 2(2x + 1) = x + 14. الإجابة للمراجعة بعد المحاولة: x = 4، والطرفان يساويان 18.",
+        "blank_prompt": "التاريخ ___ | السؤال الأصلي ___ | أول خطوة خاطئة ___ | القاعدة التي أغفلتها ___ | الحل الصحيح ___ | التحقق بالتعويض ___ | مثال جديد ___ | هل تكرر الخطأ؟ ___ | التدريب التالي ___",
+        "cta_label": "تدرّب على معادلة جديدة"
+      },
+      "de": {
+        "title": "Arbeitsblatt: Fehlerheft für lineare Gleichungen",
+        "intro": "Nutzen Sie dieses eigenständige Arbeitsblatt mit dem Verteilungsfehler des fiktiven 16-jährigen Farid. Die Registrierung für LearningClarity ist ab 15 Jahren möglich. Im Alter von 15 bis 17 Jahren muss ein Elternteil oder gesetzlicher Vormund die Nutzungsbedingungen gemeinsam mit der lernenden Person prüfen, ihnen zustimmen und die Nutzung vor der Registrierung erlauben. Üben garantiert keine Prüfungsnote.",
+        "checklist": [
+          "Bewahren Sie den ursprünglichen Lösungsweg auf und finden Sie den ersten falschen Schritt.",
+          "Benennen Sie den Fehler und erklären Sie die richtige Regel in eigenen Worten.",
+          "Lösen Sie die ursprüngliche Aufgabe erneut und setzen Sie die Lösung in die Ausgangsgleichung ein.",
+          "Lösen Sie das neue Beispiel ohne Abschreiben, prüfen Sie beide Seiten und notieren Sie, ob der Fehler erneut auftrat."
+        ],
+        "example": "Farid löste 3(x − 2) = x + 8 zunächst fälschlich als 3x − 2 = x + 8 auf. Richtig: 3x − 6 = x + 8; 2x = 14; x = 7. Probe: 3(7 − 2) = 15 = 7 + 8. Lösen Sie nun 2(2x + 1) = x + 14 selbstständig. Lösung erst danach prüfen: x = 4; beide Seiten ergeben 18.",
+        "blank_prompt": "Datum ___ | Ausgangsaufgabe ___ | Erster falscher Schritt ___ | Übersehene Regel ___ | Richtige Lösung ___ | Probe durch Einsetzen ___ | Neues Beispiel ___ | Fehler wiederholt? ___ | Nächste Übung ___",
+        "cta_label": "Eine neue Gleichung üben"
+      },
+      "es": {
+        "title": "Ficha del diario de errores de ecuaciones",
+        "intro": "Usa esta ficha independiente con Farid, personaje ficticio de 16 años, y su error de distributividad. El registro en LearningClarity está disponible a partir de los 15 años. Entre los 15 y 17 años, un padre, madre o tutor legal debe revisar y aceptar las condiciones con el estudiante y darle permiso antes del registro. Practicar no garantiza una nota.",
+        "checklist": [
+          "Conserva tu solución original e identifica el primer paso incorrecto.",
+          "Identifica el tipo de error y explica con tus palabras la regla correcta.",
+          "Repite el ejercicio inicial y sustituye la respuesta en la ecuación original.",
+          "Resuelve el ejemplo nuevo sin copiar, comprueba ambos miembros y anota si repetiste el error."
+        ],
+        "example": "Farid convirtió por error 3(x − 2) = x + 8 en 3x − 2 = x + 8. Distribución correcta: 3x − 6 = x + 8; 2x = 14; x = 7. Comprobación: 3(7 − 2) = 15 = 7 + 8. Ahora resuelve por tu cuenta 2(2x + 1) = x + 14. Solución para comprobar después: x = 4; ambos miembros valen 18.",
+        "blank_prompt": "Fecha ___ | Ejercicio inicial ___ | Primer paso incorrecto ___ | Regla olvidada ___ | Solución correcta ___ | Comprobación por sustitución ___ | Ejemplo nuevo ___ | ¿Se repitió el error? ___ | Próxima práctica ___",
+        "cta_label": "Practica una ecuación nueva"
+      },
+      "fr": {
+        "title": "Fiche de carnet d’erreurs : équations du premier degré",
+        "intro": "Utilisez cette fiche autonome avec l’erreur de distributivité de Farid, personnage fictif de 16 ans. L’inscription à LearningClarity est possible à partir de 15 ans. De 15 à 17 ans, un parent ou tuteur légal doit examiner et accepter les conditions avec l’apprenant et lui donner son autorisation avant l’inscription. L’entraînement ne garantit pas une note.",
+        "checklist": [
+          "Conservez votre démarche initiale et localisez la première étape incorrecte.",
+          "Nommez l’erreur et expliquez la bonne règle avec vos mots.",
+          "Refaites le premier exercice et vérifiez la réponse par substitution dans l’équation initiale.",
+          "Résolvez le nouvel exemple sans recopier, vérifiez les deux membres et notez si l’erreur s’est répétée."
+        ],
+        "example": "Farid a développé à tort 3(x − 2) = x + 8 en 3x − 2 = x + 8. Développement correct : 3x − 6 = x + 8 ; 2x = 14 ; x = 7. Vérification : 3(7 − 2) = 15 = 7 + 8. Résolvez maintenant seul 2(2x + 1) = x + 14. Corrigé à consulter ensuite : x = 4 ; les deux membres valent 18.",
+        "blank_prompt": "Date ___ | Exercice initial ___ | Première étape incorrecte ___ | Règle oubliée ___ | Solution correcte ___ | Vérification par substitution ___ | Nouvel exemple ___ | Erreur répétée ? ___ | Prochaine séance ___",
+        "cta_label": "Entraînez-vous sur une nouvelle équation"
+      }
+    }
+  },
+  "learn-project-status-updates": {
+    "audience": "career-advancement",
+    "help_url": "https://www.learningclarity.ai/help/create-topic/",
+    "locales": {
+      "en": {
+        "title": "Practise a decision-ready project update",
+        "intro": "Use this short exercise with Dalia's fictional training-manual project. Learn to distinguish facts, risks and decisions before writing an update yourself.",
+        "checklist": [
+          "State what is complete and what remains.",
+          "Identify the uncertain risk, not an invented cause.",
+          "Name the next action, owner and deadline.",
+          "Specify the decision required and preserve uncertainty."
+        ],
+        "example": "Seven of eight sections are complete; the last requires a technical review. Friday delivery is at risk because Wednesday reviewer availability is unconfirmed. The project lead will check by Tuesday afternoon; approve an alternative reviewer if confirmation is not received.",
+        "blank_prompt": "Practise with invented facts: Current position: __. Risk or issue: __. Next action: __. Owner and deadline: __. Decision needed: __. Write your own three-sentence update.",
+        "cta_label": "Learn to write project updates"
+      },
+      "ar": {
+        "title": "تدرّب على تقرير تقدّم يساعد في اتخاذ القرار",
+        "intro": "استخدم هذا التمرين القصير مع مشروع دليل التدريب الخيالي لداليا. تعلّم التمييز بين الحقائق والمخاطر والقرارات قبل أن تكتب التقرير بنفسك.",
+        "checklist": [
+          "حدد ما أُنجز وما تبقّى.",
+          "بيّن الخطر غير المؤكد دون اختلاق سبب.",
+          "حدّد الإجراء التالي والمسؤول عنه وموعده.",
+          "اذكر القرار المطلوب وما لم يُحسم بعد."
+        ],
+        "example": "اكتملت سبعة من ثمانية أقسام، ويحتاج القسم الأخير إلى مراجعة فنية. التسليم يوم الجمعة معرّض للتأخير لأن توافر المراجع يوم الأربعاء لم يُؤكد. سيتحقق قائد المشروع بحلول عصر الثلاثاء؛ ويُطلب اعتماد مراجع بديل إذا لم يصل التأكيد.",
+        "blank_prompt": "تدرّب بحقائق مختلقة: الوضع الحالي: __. الخطر أو المشكلة: __. الإجراء التالي: __. المسؤول والموعد: __. القرار المطلوب: __. اكتب تقريرك الخاص في ثلاث جمل.",
+        "cta_label": "تعلّم كتابة تقارير تقدّم المشاريع"
+      },
+      "es": {
+        "title": "Practica un informe de proyecto útil para decidir",
+        "intro": "Utiliza el proyecto ficticio de Dalia sobre un manual de formación. Aprende a distinguir hechos, riesgos y decisiones antes de redactar tu propio informe.",
+        "checklist": [
+          "Indica lo terminado y lo pendiente.",
+          "Identifica el riesgo incierto sin inventar causas.",
+          "Define la siguiente acción, su responsable y plazo.",
+          "Explicita la decisión necesaria sin ocultar incertidumbres."
+        ],
+        "example": "Siete de ocho secciones están listas; la última necesita revisión técnica. La entrega del viernes corre riesgo porque no se ha confirmado la disponibilidad del revisor el miércoles. El responsable del proyecto lo comprobará antes del martes por la tarde; solicita aprobar otro revisor si no hay confirmación.",
+        "blank_prompt": "Practica con datos inventados: Situación actual: __. Riesgo o incidencia: __. Próxima acción: __. Responsable y plazo: __. Decisión requerida: __. Redacta tres frases propias.",
+        "cta_label": "Aprende a informar del progreso"
+      },
+      "fr": {
+        "title": "Entraînez-vous à un point projet utile à la décision",
+        "intro": "Reprenez le projet fictif de manuel de formation de Dalia. Apprenez à distinguer faits, risques et décisions avant de rédiger votre propre point d’avancement.",
+        "checklist": [
+          "Indiquez ce qui est terminé et ce qui reste à faire.",
+          "Identifiez le risque sans inventer de cause.",
+          "Précisez la prochaine action, son responsable et son délai.",
+          "Formulez la décision attendue en conservant les incertitudes."
+        ],
+        "example": "Sept sections sur huit sont terminées ; la dernière nécessite une relecture technique. La livraison de vendredi est menacée faute de confirmation de disponibilité du relecteur mercredi. Le chef de projet vérifiera d’ici mardi après-midi ; demandez l’approbation d’un autre relecteur en l’absence de confirmation.",
+        "blank_prompt": "Exercez-vous sur des faits inventés : Situation actuelle : __. Risque ou problème : __. Prochaine action : __. Responsable et délai : __. Décision attendue : __. Rédigez trois phrases.",
+        "cta_label": "Apprenez à rédiger un point projet"
+      },
+      "de": {
+        "title": "Üben Sie einen entscheidungsreifen Projektstatus",
+        "intro": "Nutzen Sie Dalias fiktives Projekt für ein Schulungshandbuch. Lernen Sie, Fakten, Risiken und Entscheidungen zu unterscheiden, bevor Sie selbst einen Statusbericht schreiben.",
+        "checklist": [
+          "Nennen Sie erledigte und offene Arbeiten.",
+          "Benennen Sie das ungewisse Risiko ohne erfundene Ursache.",
+          "Bestimmen Sie nächste Aufgabe, Zuständigkeit und Frist.",
+          "Formulieren Sie die benötigte Entscheidung und bestehende Unsicherheit."
+        ],
+        "example": "Sieben von acht Abschnitten sind fertig; der letzte benötigt eine technische Prüfung. Die Lieferung am Freitag ist gefährdet, da die Verfügbarkeit des Prüfers am Mittwoch unbestätigt ist. Die Projektleitung klärt dies bis Dienstagnachmittag; ohne Bestätigung soll ein alternativer Prüfer genehmigt werden.",
+        "blank_prompt": "Üben Sie mit erfundenen Fakten: Aktueller Stand: __. Risiko oder Problem: __. Nächste Aufgabe: __. Zuständigkeit und Frist: __. Benötigte Entscheidung: __. Schreiben Sie drei eigene Sätze.",
+        "cta_label": "Projektstatus schreiben lernen"
+      }
+    }
+  },
+  "help-teen-after-practice-quiz": {
+    "audience": "parents",
+    "help_url": "https://www.learningclarity.ai/help/quiz-mode/",
+    "locales": {
+      "en": {
+        "title": "A calmer post-quiz conversation",
+        "intro": "Use this worksheet together after a disappointing practice quiz. Ask permission before discussing results; the learner chooses what to share. Samara, 16, and her mother Tamsin are fictional. LC is for learners aged 15+. For ages 15–17, guardian review, agreement to Terms and permission are required before registration.",
+        "checklist": [
+          "Offer a pause before discussing the result.",
+          "Ask the learner to explain one missed question in their own words.",
+          "Identify the gap: recall, applying a method, or reading the question.",
+          "Choose one new practice example and agree when to check back."
+        ],
+        "example": "Samara knows that a hot drink cools, but cannot explain why a colder room changes the cooling rate. She draws arrows showing energy flowing from warmer to cooler surroundings, then explains a different example aloud. Tamsin asks what has become clearer the next evening, rather than demanding a higher score.",
+        "blank_prompt": "Would you like to talk now or later? The question I chose: ___. What I already know: ___. My uncertainty: ___. One new example I will try: ___. Our next check-in: ___.",
+        "cta_label": "Plan one calm learning conversation"
+      },
+      "ar": {
+        "title": "ورقة حوار هادئ بعد اختبار تدريبي",
+        "intro": "استخدما هذه الورقة معًا بعد نتيجة تدريبية غير مرضية. استأذن المراهق قبل الحديث، ودعه يختار ما يشاركه. سمارة البالغة 16 عامًا ووالدتها تامسين شخصيتان خياليتان. منصة LearningClarity متاحة للمتعلمين من سن 15 عامًا؛ ومن 15 إلى 17 عامًا، يلزم أن يراجع ولي الأمر شروط الاستخدام مع المتعلم ويوافق عليها ويمنحه الإذن قبل التسجيل.",
+        "checklist": [
+          "امنح المتعلم فرصة للراحة قبل مناقشة النتيجة.",
+          "اطلب منه شرح سؤال واحد أخطأ فيه بكلماته.",
+          "حددا موضع الصعوبة: تذكر المعلومة أو تطبيق الطريقة أو قراءة السؤال.",
+          "اختارا مثالًا جديدًا واحدًا واتفقا على موعد المتابعة."
+        ],
+        "example": "تعرف سمارة أن المشروب الساخن يبرد لكنها لا تستطيع شرح تأثير برودة الغرفة. ترسم اتجاه انتقال الطاقة من الجسم الأكثر دفئًا إلى الوسط الأبرد، ثم تشرح مثالًا جديدًا. تسأل تامسين في المساء التالي عما اتضح بدلًا من المطالبة بدرجة أعلى.",
+        "blank_prompt": "هل تفضل الحديث الآن أم لاحقًا؟ السؤال الذي اخترته: ___. ما أعرفه: ___. ما لم أفهمه بعد: ___. المثال الجديد الذي سأجربه: ___. موعد المتابعة: ___.",
+        "cta_label": "خطط لحوار تعليمي هادئ"
+      },
+      "de": {
+        "title": "Ruhiges Nachgespräch nach einem Quiz",
+        "intro": "Nutzen Sie dieses Blatt nach einem enttäuschenden Übungsquiz. Fragen Sie zuerst, ob Ihr Teenager darüber sprechen möchte. Samara, 16, und ihre Mutter Tamsin sind fiktiv. LC ist für Lernende ab 15 Jahren bestimmt. Bei 15- bis 17-Jährigen müssen die Erziehungsberechtigten die Nutzungsbedingungen gemeinsam prüfen, ihnen zustimmen und die Nutzung vor der Anmeldung erlauben.",
+        "checklist": [
+          "Bieten Sie vor dem Gespräch eine Pause an.",
+          "Lassen Sie eine schwierige Frage in eigenen Worten erklären.",
+          "Unterscheiden Sie Erinnern, Anwenden und Lesen der Frage.",
+          "Vereinbaren Sie ein neues Beispiel und einen späteren Gesprächstermin."
+        ],
+        "example": "Samara weiß, dass ein warmes Getränk abkühlt, versteht aber den Einfluss der Raumtemperatur nicht. Sie zeichnet den Energiefluss vom wärmeren Körper zur kälteren Umgebung und erklärt ein neues Beispiel. Tamsin fragt am nächsten Abend, was klarer geworden ist, statt eine höhere Punktzahl zu verlangen.",
+        "blank_prompt": "Jetzt sprechen oder später? Meine ausgewählte Frage: ___. Das weiß ich: ___. Hier bin ich unsicher: ___. Mein neues Übungsbeispiel: ___. Unser nächstes Gespräch: ___.",
+        "cta_label": "Ein ruhiges Lerngespräch planen"
+      },
+      "es": {
+        "title": "Una conversación tranquila después del cuestionario",
+        "intro": "Usad esta hoja tras un cuestionario de práctica difícil. Pregunta primero si quiere hablar y deja que el adolescente decida qué compartir. Samara, de 16 años, y su madre Tamsin son ficticias. LC está disponible a partir de los 15 años. Entre los 15 y los 17 años, el representante legal debe revisar y aceptar las condiciones con el menor y dar permiso antes del registro.",
+        "checklist": [
+          "Ofrece una pausa antes de hablar del resultado.",
+          "Pide que explique una pregunta difícil con sus propias palabras.",
+          "Distingue entre recordar, aplicar un método y leer la pregunta.",
+          "Elegid otro ejemplo y acordad cuándo volver a hablar."
+        ],
+        "example": "Samara sabe que una bebida caliente se enfría, pero no explica por qué una habitación más fría influye. Dibuja el flujo de energía hacia el entorno más frío y después explica otro ejemplo. Tamsin pregunta al día siguiente qué entiende mejor, sin exigir una puntuación superior.",
+        "blank_prompt": "¿Hablar ahora o más tarde? Mi pregunta elegida: ___. Lo que ya sé: ___. Lo que me cuesta: ___. Otro ejemplo que practicaré: ___. Próximo seguimiento: ___.",
+        "cta_label": "Planificar una conversación tranquila"
+      },
+      "fr": {
+        "title": "Une conversation calme après un quiz difficile",
+        "intro": "Utilisez cette fiche après un quiz d’entraînement décevant. Demandez d’abord si votre ado souhaite en parler et ce qu’il veut partager. Samara, 16 ans, et sa mère Tamsin sont fictives. LC est accessible à partir de 15 ans. Entre 15 et 17 ans, le représentant légal doit examiner et accepter les conditions avec l’élève et donner son autorisation avant l’inscription.",
+        "checklist": [
+          "Proposez une pause avant d’évoquer le résultat.",
+          "Demandez-lui d’expliquer une question difficile avec ses mots.",
+          "Distinguez mémorisation, application et lecture de la question.",
+          "Choisissez un nouvel exemple et convenez d’un prochain échange."
+        ],
+        "example": "Samara sait qu’une boisson chaude refroidit mais ne comprend pas l’influence de la température ambiante. Elle dessine le transfert d’énergie vers un environnement plus froid, puis explique un autre exemple. Tamsin demande le lendemain ce qui est plus clair sans réclamer un meilleur score.",
+        "blank_prompt": "En parler maintenant ou plus tard ? Ma question choisie : ___. Ce que je sais : ___. Ce qui reste flou : ___. Un nouvel exemple à essayer : ___. Notre prochain échange : ___.",
+        "cta_label": "Préparer une conversation calme"
+      }
+    }
+  },
+  "plan-first-tutoring-session-quiz": {
+    "audience": "private-tutors",
+    "help_url": "https://www.learningclarity.ai/help/explain-mode/",
+    "locales": {
+      "en": {
+        "title": "First-session diagnostic worksheet",
+        "intro": "Use this sheet to plan an individual tutoring session, even without an app. Leandro and Elina, 16, are fictional. LC is for learners aged 15+. Eligible learners aged 15–17 need guardian review, agreement to Terms and permission before registration. Keep records confidential and use only authorised learning material.",
+        "checklist": [
+          "Agree a narrow, observable learning objective.",
+          "Prepare two or three contrasting questions and ask the learner to explain why.",
+          "Record the reasoning, not just the score; select one misconception to address.",
+          "Agree an individual practice task and a date to review it."
+        ],
+        "example": "Recipe: three cups of flour serve two people; four people need six cups. Taxi: a fixed charge of $4 plus $2 per kilometre costs $8 for two kilometres but $12, not $16, for four. Elina explains why the fixed charge does not double. Follow-up: invent one proportional and one non-proportional example, with reasons.",
+        "blank_prompt": "Learning objective: ___. Diagnostic question A: ___. Question B (contrasting case): ___. Learner’s explanation: ___. Misconception: ___. Explanatory activity: ___. Individual practice: ___. Review date: ___.",
+        "cta_label": "Plan an individual learning session"
+      },
+      "ar": {
+        "title": "ورقة تشخيص للجلسة التعليمية الأولى",
+        "intro": "استخدم هذه الورقة لتخطيط جلسة تعليم فردي حتى من دون تطبيق. لياندرو وإلينا البالغة 16 عامًا شخصيتان خياليتان. منصة LearningClarity للمتعلمين من سن 15 عامًا؛ ومن 15 إلى 17 عامًا يلزم أن يراجع ولي الأمر الشروط ويوافق عليها مع المتعلم ويمنحه الإذن قبل التسجيل. احفظ السجلات بسرية واستعمل مواد مصرحًا بها.",
+        "checklist": [
+          "اتفق مع المتعلم على هدف واضح يمكن ملاحظته.",
+          "أعد سؤالين أو ثلاثة متباينة واطلب تفسير الإجابات.",
+          "سجل طريقة التفكير وحدد موضع التباس واحد لمعالجته.",
+          "اتفقا على تمرين فردي وموعد لمراجعته."
+        ],
+        "example": "وصفة تحتاج ثلاثة أكواب لشخصين، وستة لأربعة أشخاص. أجرة سيارة افتراضية تبدأ بأربع وحدات نقدية ويضاف وحدتان لكل كيلومتر: ثماني وحدات لمسافة كيلومترين واثنتا عشرة لأربعة كيلومترات، لا ست عشرة. تشرح إلينا لماذا لا يتضاعف الرسم الثابت. المتابعة: ابتكار مثال متناسب وآخر غير متناسب وتبريرهما.",
+        "blank_prompt": "هدف التعلم: ___. السؤال التشخيصي الأول: ___. السؤال الثاني (حالة مختلفة): ___. شرح المتعلم: ___. موضع الالتباس: ___. نشاط الشرح: ___. تمرين فردي: ___. موعد المراجعة: ___.",
+        "cta_label": "خطط لجلسة تعليم فردية"
+      },
+      "de": {
+        "title": "Diagnose-Arbeitsblatt für die erste Nachhilfestunde",
+        "intro": "Planen Sie mit diesem Blatt eine individuelle Stunde, auch ohne App. Leandro und Elina, 16, sind fiktiv. LC ist für Lernende ab 15 Jahren bestimmt. Bei 15- bis 17-Jährigen müssen die Erziehungsberechtigten die Bedingungen gemeinsam prüfen, ihnen zustimmen und die Nutzung vor der Anmeldung erlauben. Behandeln Sie Unterlagen vertraulich und verwenden Sie nur freigegebenes Lernmaterial.",
+        "checklist": [
+          "Vereinbaren Sie ein eng umrissenes, beobachtbares Lernziel.",
+          "Wählen Sie zwei oder drei unterschiedliche Fragen und lassen Sie die Gründe erklären.",
+          "Notieren Sie den Denkweg und ein konkretes Missverständnis, nicht nur die Punktzahl.",
+          "Vereinbaren Sie eine individuelle Folgeaufgabe und den nächsten Termin."
+        ],
+        "example": "Rezept: drei Tassen Mehl für zwei Personen, sechs für vier. Taxi: 4 Euro Grundgebühr plus 2 Euro pro Kilometer; zwei Kilometer kosten 8 Euro, vier kosten 12 Euro statt 16. Elina erklärt, warum sich die Grundgebühr nicht verdoppelt. Folgeaufgabe: ein proportionales und ein nicht proportionales Beispiel erfinden und begründen.",
+        "blank_prompt": "Lernziel: ___. Diagnosefrage A: ___. Frage B (Gegenbeispiel): ___. Erklärung der Lernenden: ___. Missverständnis: ___. Erkläraktivität: ___. Individuelle Übung: ___. Nachbesprechung: ___.",
+        "cta_label": "Individuelle Lernstunde planen"
+      },
+      "es": {
+        "title": "Hoja diagnóstica para la primera tutoría",
+        "intro": "Usa esta ficha para organizar una clase individual, incluso sin una aplicación. Leandro y Elina, de 16 años, son ficticios. LC está disponible a partir de los 15 años. Entre los 15 y los 17 años, el representante legal debe revisar y aceptar las condiciones con el menor y autorizarlo antes del registro. Protege los registros y utiliza material autorizado.",
+        "checklist": [
+          "Acordad un objetivo concreto y observable.",
+          "Prepara dos o tres preguntas contrastadas y pide que explique por qué.",
+          "Anota el razonamiento y una dificultad específica, no solo la puntuación.",
+          "Acordad una tarea individual y la fecha para revisarla."
+        ],
+        "example": "Receta: tres tazas para dos personas y seis para cuatro. Taxi: 4 euros de tarifa inicial más 2 por kilómetro; dos kilómetros cuestan 8 euros y cuatro cuestan 12, no 16. Elina explica por qué no se duplica la tarifa inicial. Seguimiento: inventar un ejemplo proporcional y otro no proporcional y justificar ambos.",
+        "blank_prompt": "Objetivo: ___. Pregunta diagnóstica A: ___. Pregunta B (caso de contraste): ___. Explicación del estudiante: ___. Dificultad: ___. Actividad explicativa: ___. Tarea individual: ___. Fecha de revisión: ___.",
+        "cta_label": "Planificar una sesión individual"
+      },
+      "fr": {
+        "title": "Fiche diagnostique pour le premier cours particulier",
+        "intro": "Planifiez un cours individuel à l’aide de cette fiche, même sans application. Leandro et Elina, 16 ans, sont fictifs. LC est accessible à partir de 15 ans. Entre 15 et 17 ans, le représentant légal doit examiner et accepter les conditions avec l’élève et autoriser l’utilisation avant l’inscription. Protégez les données et utilisez uniquement des supports autorisés.",
+        "checklist": [
+          "Convenez d’un objectif précis et observable.",
+          "Préparez deux ou trois questions contrastées et demandez pourquoi.",
+          "Notez le raisonnement et une difficulté précise, pas seulement le score.",
+          "Convenez d’un exercice individuel et du prochain échange."
+        ],
+        "example": "Recette : trois tasses pour deux personnes, six pour quatre. Taxi : 4 euros de prise en charge, puis 2 par kilomètre ; deux kilomètres coûtent 8 euros et quatre 12 euros, pas 16. Elina explique pourquoi la prise en charge ne double pas. Suivi : inventer une situation proportionnelle et une non proportionnelle, puis justifier chacune.",
+        "blank_prompt": "Objectif : ___. Question diagnostique A : ___. Question B (cas contrasté) : ___. Explication de l’élève : ___. Difficulté : ___. Activité d’explication : ___. Exercice individuel : ___. Prochain échange : ___.",
+        "cta_label": "Planifier une séance individuelle"
+      }
+    }
+  },
+  "verify-ai-meeting-summaries": {
+    "audience": "workplace-ai",
+    "help_url": "https://www.learningclarity.ai/help/create-topic/",
+    "locales": {
+      "en": {
+        "title": "Practise checking an AI meeting summary",
+        "intro": "Use Neris’s entirely invented meeting notes. Compare a draft with its source, correct unsupported claims yourself and test your understanding without sharing workplace data.",
+        "checklist": [
+          "Separate discussions from confirmed decisions.",
+          "Check each action against its source.",
+          "Confirm the owner and deadline; mark missing information.",
+          "Keep supported statements and correct unsupported ones.",
+          "Use the usual human review process before sharing."
+        ],
+        "example": "Friday was discussed, not confirmed. Lina will compare two designs by Wednesday, not choose one. Omar will check the delivery date; no deadline was agreed. The next planning meeting is Monday.",
+        "blank_prompt": "Use invented notes only. Draft claim: __. Supporting note: __. Status (supported or unsupported): __. Correction: __. Repeat for each claim, then write the corrected summary yourself.",
+        "cta_label": "Learn to verify AI summaries"
+      },
+      "ar": {
+        "title": "تدرّب على التحقق من ملخص اجتماع بالذكاء الاصطناعي",
+        "intro": "استخدم ملاحظات الاجتماع الخيالية بالكامل لنيريس. قارن المسودة بالمصدر، وصحح بنفسك الادعاءات غير المدعومة، واختبر فهمك دون مشاركة بيانات العمل.",
+        "checklist": [
+          "ميّز بين النقاش والقرار المؤكد.",
+          "طابق كل مهمة مع مصدرها.",
+          "تحقق من المسؤول والموعد وميّز المعلومات الناقصة.",
+          "احتفظ بالادعاءات المدعومة وصحح غير المدعومة.",
+          "اتبع إجراءات المراجعة البشرية المعتادة قبل المشاركة."
+        ],
+        "example": "نوقش الجمعة ولم يُعتمد. ستقارن لينا تصميمين بحلول الأربعاء، لا تختار أحدهما. سيتحقق عمر من تاريخ التسليم دون موعد نهائي متفق عليه. الاجتماع التالي يوم الاثنين.",
+        "blank_prompt": "استخدم ملاحظات مختلقة فقط. ادعاء المسودة: __. الملاحظة الداعمة: __. الحالة (مدعوم أو غير مدعوم): __. التصحيح: __. كرر لكل ادعاء، ثم اكتب الملخص المصحح بنفسك.",
+        "cta_label": "تعلّم التحقق من ملخصات الذكاء الاصطناعي"
+      },
+      "es": {
+        "title": "Practica la verificación de resúmenes con IA",
+        "intro": "Usa las notas de reunión totalmente inventadas de Neris. Contrasta el borrador con su fuente, corrige por tu cuenta afirmaciones sin respaldo y comprueba tu comprensión sin compartir datos laborales.",
+        "checklist": [
+          "Distingue debates de decisiones confirmadas.",
+          "Contrasta cada acción con las notas originales.",
+          "Comprueba responsable y plazo; señala lo que falta.",
+          "Conserva lo respaldado y corrige lo no respaldado.",
+          "Sigue el procedimiento habitual de revisión humana antes de compartir."
+        ],
+        "example": "Se debatió el viernes, pero no se confirmó. Lina comparará dos diseños antes del miércoles, no seleccionará uno. Omar comprobará la fecha de entrega; no se acordó un plazo. La próxima reunión será el lunes.",
+        "blank_prompt": "Usa solo notas inventadas. Afirmación del borrador: __. Nota que la respalda: __. Estado (respaldada o no): __. Corrección: __. Repite con cada afirmación y escribe tú el resumen corregido.",
+        "cta_label": "Aprende a verificar resúmenes con IA"
+      },
+      "fr": {
+        "title": "Entraînez-vous à vérifier un compte rendu généré par IA",
+        "intro": "Utilisez les notes de réunion entièrement inventées de Neris. Comparez le brouillon à sa source, corrigez vous-même les affirmations non étayées et testez votre compréhension sans partager de données professionnelles.",
+        "checklist": [
+          "Distinguez discussions et décisions confirmées.",
+          "Comparez chaque action aux notes d’origine.",
+          "Vérifiez responsable et délai ; signalez les informations manquantes.",
+          "Conservez les éléments étayés et corrigez les autres.",
+          "Suivez la procédure habituelle de validation humaine avant diffusion."
+        ],
+        "example": "Vendredi a été évoqué, pas confirmé. Lina comparera deux maquettes d’ici mercredi, sans en choisir une. Omar vérifiera la date de livraison ; aucune échéance n’a été fixée. La prochaine réunion aura lieu lundi.",
+        "blank_prompt": "Utilisez uniquement des notes inventées. Affirmation du brouillon : __. Note justificative : __. Statut (étayé ou non) : __. Correction : __. Répétez puis rédigez vous-même le compte rendu corrigé.",
+        "cta_label": "Apprenez à vérifier les résumés générés par IA"
+      },
+      "de": {
+        "title": "Üben Sie die Prüfung eines KI-Besprechungsprotokolls",
+        "intro": "Nutzen Sie Neris' vollständig erfundene Besprechungsnotizen. Vergleichen Sie den Entwurf mit der Quelle, korrigieren Sie unbelegte Aussagen selbst und testen Sie Ihr Verständnis ohne Weitergabe von Arbeitsplatzdaten.",
+        "checklist": [
+          "Unterscheiden Sie Diskussionen von bestätigten Beschlüssen.",
+          "Gleichen Sie jede Aufgabe mit ihrer Quelle ab.",
+          "Prüfen Sie Zuständigkeit und Frist; markieren Sie Fehlendes.",
+          "Behalten Sie belegte Aussagen und korrigieren Sie unbelegte.",
+          "Befolgen Sie vor der Weitergabe das übliche menschliche Prüfverfahren."
+        ],
+        "example": "Freitag wurde diskutiert, nicht bestätigt. Lina vergleicht bis Mittwoch zwei Entwürfe, ohne einen auszuwählen. Omar prüft den Liefertermin; eine Frist wurde nicht vereinbart. Die nächste Besprechung findet Montag statt.",
+        "blank_prompt": "Verwenden Sie ausschließlich erfundene Notizen. Entwurfsaussage: __. Belegende Notiz: __. Status (belegt oder unbelegt): __. Korrektur: __. Wiederholen Sie dies und verfassen Sie das korrigierte Protokoll selbst.",
+        "cta_label": "KI-Zusammenfassungen überprüfen lernen"
+      }
+    }
+  },
+  "open-book-university-exam": {
+    "audience": "university",
+    "help_url": "https://www.learningclarity.ai/help/exam-mode/",
+    "locales": {
+      "en": {
+        "title": "Open-book exam: one-question rehearsal sheet",
+        "intro": "Use this sheet with a practice question before your exam. Check your university’s permitted materials, time limit and AI rules first. The goal is to practise reasoning and locating evidence, not to predict your grade.",
+        "checklist": [
+          "Write the question’s command verb (compare, explain or evaluate) and what your answer must demonstrate.",
+          "Create an index entry: concept | why it matters | limitation | page or file reference.",
+          "Attempt the question without notes; then verify the concept and supporting evidence in permitted materials.",
+          "Rehearse under the actual time and resource limits. Use AI only during preparation unless explicitly permitted in the exam.",
+          "Classify the error: wrong concept, slow lookup, misread question or weak justification. Change one thing and retry."
+        ],
+        "example": "Fictional example: Mireya, 22, has one practice question about two student clubs competing for one timetable slot. She chooses opportunity cost, finds the relevant definition in week 3, page 12, and explains what benefit she would forgo by selecting one club. If she wrote only that the club had already spent money, she would correct the distinction between opportunity cost and sunk cost before trying a new case.",
+        "blank_prompt": "Question: __ | Command verb: __ | Concept: __ | Why it applies: __ | Evidence location: __ | Limitation: __ | My unaided answer: __ | What I corrected: __ | Next practice task: __",
+        "cta_label": "Practise one open-book question"
+      },
+      "ar": {
+        "title": "ورقة تدريب على سؤال واحد في امتحان الكتاب المفتوح",
+        "intro": "استخدم هذه الورقة مع سؤال تدريبي قبل الامتحان. تحقق أولًا من المراجع المسموح بها والمدة وقواعد استخدام الذكاء الاصطناعي في جامعتك. الهدف هو التدرب على التحليل والوصول إلى الدليل، وليس توقع الدرجة.",
+        "checklist": [
+          "حدد فعل السؤال (قارن أو فسّر أو قيّم) وما الذي يجب أن تثبته إجابتك.",
+          "أعد مدخلًا في الفهرس: المفهوم | أهميته | حدوده | الصفحة أو الملف.",
+          "حاول الإجابة دون ملاحظات، ثم تحقق من المفهوم والدليل في المصادر المسموح بها.",
+          "تدرب ضمن الوقت والموارد المحددة في الامتحان. استخدم الذكاء الاصطناعي أثناء التحضير فقط، إلا إذا سُمح به صراحة في الامتحان.",
+          "صنّف الخطأ: مفهوم غير مناسب، بحث بطيء، سوء فهم السؤال أو تبرير ناقص. عدّل شيئًا واحدًا وأعد المحاولة."
+        ],
+        "example": "مثال خيالي: تتدرب ميرِيا، وهي طالبة تبلغ 22 عامًا، على سؤال عن ناديين طلابيين يتنافسان على موعد نشاط واحد. تختار مفهوم تكلفة الفرصة البديلة، وتجد تعريفه في الأسبوع الثالث، الصفحة 12، وتشرح المنفعة التي ستفقدها إن اختارت أحد الناديين. إذا خلطت بين ذلك ونفقة سابقة لا يمكن استردادها، فإنها توضح الفرق ثم تحاول تطبيق المفهوم على حالة جديدة.",
+        "blank_prompt": "السؤال: __ | فعل السؤال: __ | المفهوم: __ | سبب انطباقه: __ | موضع الدليل: __ | حدوده: __ | إجابتي دون مساعدة: __ | ما صححته: __ | مهمة التدريب التالية: __",
+        "cta_label": "تدرّب على سؤال واحد بالكتاب المفتوح"
+      },
+      "de": {
+        "title": "Open-Book-Prüfung: Übungsblatt für eine Frage",
+        "intro": "Nutzen Sie dieses Blatt vor der Prüfung mit einer Übungsaufgabe. Prüfen Sie zunächst die erlaubten Hilfsmittel, das Zeitlimit und die KI-Regeln Ihrer Hochschule. Ziel ist, Belege schnell zu finden und nachvollziehbar zu argumentieren, nicht eine Note vorherzusagen.",
+        "checklist": [
+          "Notieren Sie das Aufgabenverb (vergleichen, erklären oder beurteilen) und was Ihre Antwort zeigen muss.",
+          "Erstellen Sie einen Verzeichniseintrag: Begriff | Bedeutung | Grenze | Seite oder Dateiname.",
+          "Beantworten Sie die Frage zunächst ohne Notizen und überprüfen Sie anschließend Begriff und Beleg in erlaubten Unterlagen.",
+          "Üben Sie mit der tatsächlichen Zeit und den zugelassenen Hilfsmitteln. Verwenden Sie KI nur zur Vorbereitung, sofern sie nicht ausdrücklich auch in der Prüfung erlaubt ist.",
+          "Ordnen Sie den Fehler zu: falscher Begriff, langes Suchen, missverstandene Aufgabe oder schwache Begründung. Ändern Sie einen Punkt und versuchen Sie es noch einmal."
+        ],
+        "example": "Fiktives Beispiel: Mireya, 22 Jahre alt, übt eine Frage über zwei Hochschulvereine, die denselben Termin möchten. Sie wählt Opportunitätskosten, findet die Definition in Vorlesung 3 auf Seite 12 und erläutert, auf welchen Nutzen sie bei der Wahl eines Vereins verzichten würde. Falls sie stattdessen nur bereits entstandene Ausgaben nennt, klärt sie den Unterschied zu versunkenen Kosten und versucht danach einen anderen Fall.",
+        "blank_prompt": "Aufgabe: __ | Aufgabenverb: __ | Begriff: __ | Warum er passt: __ | Fundstelle: __ | Einschränkung: __ | Meine eigene Antwort: __ | Korrektur: __ | Nächste Übungsaufgabe: __",
+        "cta_label": "Eine Open-Book-Aufgabe üben"
+      },
+      "es": {
+        "title": "Examen con libro abierto: hoja para ensayar una pregunta",
+        "intro": "Usa esta hoja con una pregunta de práctica antes del examen. Comprueba primero los materiales permitidos, el tiempo y las reglas sobre IA de tu universidad. El objetivo es practicar cómo razonar y encontrar pruebas, no predecir tu nota.",
+        "checklist": [
+          "Anota el verbo de la consigna (compara, explica o evalúa) y qué debe demostrar tu respuesta.",
+          "Crea una entrada del índice: concepto | utilidad | límite | página o archivo.",
+          "Responde primero sin apuntes y después comprueba el concepto y las pruebas en los materiales autorizados.",
+          "Ensaya con el tiempo y los recursos reales. Usa IA solo para prepararte, salvo autorización expresa durante el examen.",
+          "Clasifica el error: concepto incorrecto, búsqueda lenta, consigna mal entendida o justificación débil. Cambia algo y vuelve a intentarlo."
+        ],
+        "example": "Ejemplo ficticio: Mireya, de 22 años, practica una pregunta sobre dos asociaciones universitarias que quieren la misma franja horaria. Elige el coste de oportunidad, encuentra la definición en el tema 3, página 12, y explica a qué beneficio renunciaría si escogiera una asociación. Si se limita a mencionar un gasto anterior que no puede recuperar, corrige la diferencia con el coste hundido y prueba otro caso.",
+        "blank_prompt": "Pregunta: __ | Verbo de la consigna: __ | Concepto: __ | Por qué se aplica: __ | Ubicación de la prueba: __ | Limitación: __ | Mi respuesta sin ayuda: __ | Qué corregí: __ | Próxima tarea: __",
+        "cta_label": "Practica una pregunta con libro abierto"
+      },
+      "fr": {
+        "title": "Examen à livre ouvert : fiche pour s’entraîner sur une question",
+        "intro": "Utilisez cette fiche avec une question d’entraînement avant l’épreuve. Vérifiez d’abord les documents autorisés, la durée et les règles relatives à l’IA de votre université. Le but est de vous exercer à raisonner et à trouver les éléments pertinents, non de prédire une note.",
+        "checklist": [
+          "Notez le verbe de consigne (comparer, expliquer ou évaluer) et ce que votre réponse doit démontrer.",
+          "Créez une entrée d’index : notion | utilité | limite | page ou fichier.",
+          "Répondez d’abord sans notes, puis vérifiez la notion et les éléments justificatifs dans les documents autorisés.",
+          "Simulez les conditions réelles de durée et de ressources. Utilisez l’IA uniquement pour la préparation, sauf autorisation expresse à l’examen.",
+          "Identifiez l’erreur : notion inadéquate, recherche lente, consigne mal comprise ou justification insuffisante. Corrigez un point et recommencez."
+        ],
+        "example": "Exemple fictif : Mireya, 22 ans, s’exerce sur un cas où deux associations universitaires souhaitent le même créneau. Elle choisit le coût d’opportunité, retrouve sa définition au cours 3, page 12, et explique à quel bénéfice elle renoncerait en sélectionnant une association. Si elle ne cite qu’une dépense passée impossible à récupérer, elle clarifie la distinction avec un coût irrécupérable avant d’essayer un autre cas.",
+        "blank_prompt": "Question : __ | Verbe de consigne : __ | Notion : __ | Pourquoi elle s’applique : __ | Référence : __ | Limite : __ | Ma réponse sans aide : __ | Correction : __ | Prochain exercice : __",
+        "cta_label": "S’entraîner sur une question à livre ouvert"
+      }
+    }
+  }
+}

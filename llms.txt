@@ -23,6 +23,13 @@ permalink: /llms.txt
 {% endif -%}
 {%- endfor %}
 
+## Topics and free practical resources
+{% for l in site.languages -%}
+{% for h in site.data.growth_hubs %}
+- [{{ h[1].locales[l.code].title }}]({{ l.home | append: 'topics/' | append: h[0] | append: '/' | absolute_url }}): {{ h[1].locales[l.code].description }}
+{%- endfor %}
+{%- endfor %}
+
 ## Product
 - [LearningClarity web app](https://www.learningclarity.ai): sign up, plans and features
 - [Help center](https://www.learningclarity.ai/help/): guides and frequently asked questions

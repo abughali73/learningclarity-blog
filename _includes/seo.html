@@ -77,6 +77,8 @@
 {%- if page.faq %},
 {"@type":"FAQPage","@id":{{ seo_url | append: '#faq' | jsonify }},"inLanguage":{{ lang | jsonify }},"mainEntity":[{% for q in page.faq %}{"@type":"Question","name":{{ q.q | jsonify }},"acceptedAnswer":{"@type":"Answer","text":{{ q.a | markdownify | strip_html | strip | jsonify }}}}{% unless forloop.last %},{% endunless %}{% endfor %}]}
 {%- endif %}
+{%- elsif page.audience_hub %}
+{"@type":"CollectionPage","@id":{{ seo_url | append: '#collection' | jsonify }},"name":{{ page.title | jsonify }},"description":{{ seo_desc | jsonify }},"url":{{ seo_url | jsonify }},"inLanguage":{{ lang | jsonify }},"isPartOf":{"@type":"Blog","name":{{ t.home_title | jsonify }},"url":{{ seo_home | absolute_url | jsonify }}},"publisher":{"@id":{{ org.url | append: '#organization' | jsonify }}}}
 {%- elsif page.author_page %}
 {{ person_json }},
 {"@type":"ProfilePage","@id":{{ seo_url | jsonify }},"url":{{ seo_url | jsonify }},"name":{{ page.title | jsonify }},"inLanguage":{{ lang | jsonify }},"mainEntity":{"@id":{{ author.url | absolute_url | append: '#person' | jsonify }}}}

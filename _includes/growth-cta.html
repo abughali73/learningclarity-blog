@@ -1,0 +1,22 @@
+{%- assign gr = site.data.growth_resources[page.ref] -%}
+{%- assign r = gr.locales[page.lang] -%}
+{%- assign gt = site.data.growth_i18n[page.lang] -%}
+{%- assign cta_config = site.data.growth_cta -%}
+{%- if r %}
+<aside class="cta growth-contextual-cta">
+  <h2>{{ r.cta_label }}</h2>
+  <p>{{ gt.eligibility }} <a href="{{ site.legal.terms }}">{{ gt.terms }}</a></p>
+  {%- if cta_config.enabled and cta_config.articles contains page.ref -%}
+  <a class="btn" href="{{ cta_config.url | append: '?intent=lc-blog-v1&article=' | append: page.ref | append: '&lng=' | append: page.lang | escape }}" rel="noopener">{{ r.cta_label }}</a>
+  {%- else -%}
+  <a class="btn" href="{{ 'https://www.learningclarity.ai/auth/signup?lng=' | append: page.lang }}" rel="noopener">{{ gt.app }}</a>
+  {%- endif -%}
+  <p><a href="{{ gr.help_url }}" rel="noopener">{{ gt.help }}</a></p>
+</aside>
+{%- else %}
+<aside class="cta">
+  <h2>{{ t.cta_title }}</h2>
+  <p>{{ t.cta_text }}</p>
+  <a class="btn" href="{{ site.app.web }}" rel="noopener">{{ t.cta_button }}</a>
+</aside>
+{%- endif %}

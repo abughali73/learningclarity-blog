@@ -44,6 +44,7 @@ layout: default
     {{ content }}
     {%- if page.faq %}{% include faq.html items=page.faq heading=page.faq_heading lang=page.lang %}{% endif %}
   </div>
+  {% include growth-resource.html %}
   {% include ad-slot.html name="post_bottom" lang=page.lang %}
   {%- if page.tags and page.tags.size > 0 %}
   <p class="hashtags" aria-label="{{ t.hashtags_label }}">
@@ -52,10 +53,7 @@ layout: default
   {%- endif %}
   {% include author-box.html key=author_key lang=page.lang %}
   {% include social.html lang=page.lang %}
+  {% include growth-post-links.html %}
   {% include continue-reading.html %}
-  <aside class="cta">
-    <h2>{{ t.cta_title }}</h2>
-    <p>{{ t.cta_text }}</p>
-    <a class="btn" href="{{ site.app.web }}" rel="noopener">{{ t.cta_button }}</a>
-  </aside>
+  {% include growth-cta.html %}
 </article>

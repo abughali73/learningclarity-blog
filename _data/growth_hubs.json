@@ -1,0 +1,290 @@
+{
+  "homeschooling": {
+    "featured": "homeschool-weekly-learning-portfolio",
+    "related": [
+      "why-more-content-does-not-solve-learning-problems",
+      "upload-notes-slides-photos-and-links-to-study",
+      "study-in-your-native-language",
+      "learn-by-listening-with-ai"
+    ],
+    "locales": {
+      "en": {
+        "label": "Homeschooling (15+)",
+        "title": "Homeschooling: plan, practise and record learning",
+        "description": "Plan a week of home study, collect evidence of understanding and choose the next step. Find practical learning articles for eligible teens and their families.",
+        "intro": "Start with one goal you can check, not a list of hours. Use a notebook to keep a dated example and an independent check, then decide what to study next."
+      },
+      "ar": {
+        "label": "التعليم المنزلي (15+)",
+        "title": "التعليم المنزلي: التخطيط والتدريب وتوثيق التعلّم",
+        "description": "خطط لأسبوع من الدراسة المنزلية واجمع أدلة الفهم وحدد الخطوة التالية. مقالات عملية للمراهقين المؤهلين وأسرهم.",
+        "intro": "ابدأ بهدف واحد يمكنك التحقق منه بدلًا من عدّ الساعات. احتفظ بمثال مؤرخ وتحقق مستقل في دفتر، ثم حدد ما ستدرسه لاحقًا."
+      },
+      "es": {
+        "label": "Educación en casa (15+)",
+        "title": "Educación en casa: planificar, practicar y documentar",
+        "description": "Planifica una semana de estudio, reúne evidencias de comprensión y elige el siguiente paso. Artículos prácticos para adolescentes elegibles y sus familias.",
+        "intro": "Empieza por un objetivo comprobable, no por contar horas. Guarda un ejercicio fechado y una comprobación autónoma; después decide qué estudiar."
+      },
+      "fr": {
+        "label": "Instruction à domicile (15+)",
+        "title": "Instruction à domicile : planifier, pratiquer et documenter",
+        "description": "Préparez une semaine d’étude, rassemblez des preuves de compréhension et choisissez la suite. Articles pratiques pour les adolescents éligibles et leurs familles.",
+        "intro": "Commencez par un objectif vérifiable, plutôt que par un nombre d’heures. Conservez un exercice daté et une vérification autonome, puis choisissez la prochaine notion."
+      },
+      "de": {
+        "label": "Lernen zu Hause (15+)",
+        "title": "Lernen zu Hause: planen, üben und dokumentieren",
+        "description": "Planen Sie eine Lernwoche, sammeln Sie Belege für Verständnis und bestimmen Sie die nächsten Schritte. Praktische Artikel für berechtigte Jugendliche und Familien.",
+        "intro": "Beginnen Sie mit einem überprüfbaren Ziel statt einer Stundenzahl. Bewahren Sie ein datiertes Beispiel und eine selbstständige Überprüfung auf und wählen Sie den nächsten Lernschritt."
+      }
+    }
+  },
+  "high-school": {
+    "featured": "maths-revision-equation-error-log",
+    "related": [
+      "rhetorical-analysis-essay-second-language",
+      "help-child-with-fractions-homework",
+      "explain-gravity-to-a-child",
+      "practice-quizzes-stop-guessing"
+    ],
+    "locales": {
+      "en": {
+        "label": "High school (15+)",
+        "title": "High school study and revision skills",
+        "description": "Learn how to revise for high school, explain your reasoning, notice recurring mistakes and practise independently with practical study guides.",
+        "intro": "When a practice answer is wrong, find the first incorrect step and explain the rule you missed. Solve a fresh question before deciding you understand the concept."
+      },
+      "ar": {
+        "label": "الثانوية (15+)",
+        "title": "مهارات الدراسة والمراجعة للمرحلة الثانوية",
+        "description": "تعلّم كيف تراجع دروس الثانوية وتشرح تفكيرك وتحدد الأخطاء المتكررة وتتدرب باستقلالية مع أدلة عملية.",
+        "intro": "عندما تخطئ في إجابة تدريبية، حدد أول خطوة غير صحيحة واشرح القاعدة التي أغفلتها. حل سؤالًا جديدًا قبل أن تحكم على فهمك."
+      },
+      "es": {
+        "label": "Secundaria (15+)",
+        "title": "Técnicas de estudio y repaso en secundaria",
+        "description": "Aprende a repasar, explicar tu razonamiento, detectar errores recurrentes y practicar de forma autónoma con guías de estudio.",
+        "intro": "Cuando falles una respuesta, localiza el primer paso incorrecto y explica la regla que olvidaste. Resuelve otra pregunta antes de dar por dominado el concepto."
+      },
+      "fr": {
+        "label": "Lycée (15+)",
+        "title": "Méthodes de travail et de révision au lycée",
+        "description": "Apprenez à réviser, expliquer votre raisonnement, repérer les erreurs récurrentes et vous entraîner de manière autonome.",
+        "intro": "Après une erreur, repérez la première étape incorrecte et expliquez la règle oubliée. Résolvez une nouvelle question avant de considérer la notion comme acquise."
+      },
+      "de": {
+        "label": "Sekundarstufe (15+)",
+        "title": "Lern- und Wiederholungsstrategien für die Sekundarstufe",
+        "description": "Lernen Sie, gezielt zu wiederholen, Ihren Lösungsweg zu erklären, wiederkehrende Fehler zu erkennen und selbstständig zu üben.",
+        "intro": "Finden Sie bei einer falschen Antwort den ersten fehlerhaften Schritt und erklären Sie die übersehene Regel. Lösen Sie eine neue Aufgabe, bevor Sie ein Thema als verstanden ansehen."
+      }
+    }
+  },
+  "career-advancement": {
+    "featured": "learn-project-status-updates",
+    "related": [
+      "graduate-interview-practice-out-loud",
+      "return-to-work-after-career-break",
+      "ai-learning-plan-career-change",
+      "prove-skills-to-clients-certificate",
+      "short-study-sessions-bus-driver"
+    ],
+    "locales": {
+      "en": {
+        "label": "Career skills",
+        "title": "Build skills for the next step in your career",
+        "description": "Practise workplace communication, prepare for interviews and build transferable skills through manageable study sessions and fictional exercises.",
+        "intro": "Choose one skill you need to demonstrate. Practise it with a fictional case, compare your explanation against the task and repeat with a new situation. Progress is not a promise of promotion."
+      },
+      "ar": {
+        "label": "مهارات المسار المهني",
+        "title": "طوّر مهاراتك للخطوة التالية في مسارك المهني",
+        "description": "تدرّب على التواصل في العمل والاستعداد للمقابلات وبناء مهارات قابلة للنقل من خلال جلسات قصيرة وتمارين خيالية.",
+        "intro": "اختر مهارة واحدة تحتاج إلى إظهارها. تدرّب عليها في حالة خيالية وقارن شرحك بالمطلوب ثم كرر التدريب مع موقف جديد. التقدم لا يضمن الترقية."
+      },
+      "es": {
+        "label": "Competencias profesionales",
+        "title": "Desarrolla competencias para tu próximo paso profesional",
+        "description": "Practica la comunicación en el trabajo, prepara entrevistas y desarrolla habilidades transferibles con sesiones manejables y ejercicios ficticios.",
+        "intro": "Elige una habilidad que necesites demostrar. Practícala en un caso ficticio, contrasta tu explicación con el objetivo y repite con otra situación. El progreso no garantiza un ascenso."
+      },
+      "fr": {
+        "label": "Compétences professionnelles",
+        "title": "Développez les compétences utiles à votre évolution professionnelle",
+        "description": "Entraînez-vous à communiquer au travail, préparez les entretiens et développez des compétences transférables avec des exercices fictifs.",
+        "intro": "Choisissez une compétence à démontrer. Exercez-vous sur un cas fictif, comparez votre explication à la consigne et recommencez avec une autre situation. Les progrès ne garantissent pas une promotion."
+      },
+      "de": {
+        "label": "Berufliche Kompetenzen",
+        "title": "Kompetenzen für den nächsten Karriereschritt entwickeln",
+        "description": "Üben Sie berufliche Kommunikation, bereiten Sie Vorstellungsgespräche vor und entwickeln Sie übertragbare Fähigkeiten mit überschaubaren Lerneinheiten.",
+        "intro": "Wählen Sie eine Fähigkeit, die Sie nachweisen möchten. Üben Sie anhand eines fiktiven Falls, vergleichen Sie Ihre Erklärung mit der Aufgabe und wiederholen Sie sie in einer neuen Situation. Fortschritt garantiert keine Beförderung."
+      }
+    }
+  },
+  "parents": {
+    "featured": "help-teen-after-practice-quiz",
+    "related": [
+      "support-teenager-studies-night-shifts",
+      "affordable-tutoring-alternative-two-kids",
+      "help-child-with-fractions-homework",
+      "explain-gravity-to-a-child"
+    ],
+    "locales": {
+      "en": {
+        "label": "Parents",
+        "title": "Help your teenager learn without hovering",
+        "description": "Find practical ideas for parents supporting eligible teenage learners: calm conversations, focused revision and agreed next steps.",
+        "intro": "Ask your teen whether they want to discuss a difficult result. Let them choose one question and agree on a follow-up. A parent can support learning without taking over the learner’s account or work."
+      },
+      "ar": {
+        "label": "أولياء الأمور",
+        "title": "ساعد ابنك المراهق على التعلّم دون رقابة مفرطة",
+        "description": "أفكار عملية لأولياء الأمور لدعم المراهقين المؤهلين: حوار هادئ ومراجعة مركزة وخطوات متفق عليها.",
+        "intro": "اسأل ابنك المراهق إن كان يرغب في مناقشة نتيجة صعبة. دعه يختار سؤالًا واحدًا واتفقا على متابعة. يمكن لولي الأمر الدعم دون الاستيلاء على حساب المتعلم أو عمله."
+      },
+      "es": {
+        "label": "Familias",
+        "title": "Ayuda a tu adolescente a aprender sin vigilarlo constantemente",
+        "description": "Ideas prácticas para familias que apoyan a adolescentes elegibles: conversar con calma, repasar de manera específica y acordar próximos pasos.",
+        "intro": "Pregunta si tu adolescente quiere comentar un resultado difícil. Deja que elija una pregunta y acordad un seguimiento. Puedes acompañarle sin sustituir su trabajo ni tomar el control de su cuenta."
+      },
+      "fr": {
+        "label": "Parents",
+        "title": "Aidez votre adolescent à apprendre sans le surveiller constamment",
+        "description": "Des idées pratiques pour accompagner les adolescents éligibles : échange calme, révision ciblée et prochaine étape convenue ensemble.",
+        "intro": "Demandez à votre adolescent s’il souhaite parler d’un résultat difficile. Laissez-le choisir une question et convenez d’un suivi. Vous pouvez le soutenir sans prendre en charge son travail ou son compte."
+      },
+      "de": {
+        "label": "Eltern",
+        "title": "Jugendliche beim Lernen unterstützen, ohne sie zu überwachen",
+        "description": "Praktische Ideen für Eltern berechtigter Jugendlicher: ruhige Gespräche, gezielte Wiederholung und gemeinsam vereinbarte nächste Schritte.",
+        "intro": "Fragen Sie, ob Ihr Teenager über ein schwieriges Ergebnis sprechen möchte. Lassen Sie eine Frage auswählen und vereinbaren Sie einen Folgetermin. Unterstützung bedeutet nicht, das Konto oder die Aufgaben zu übernehmen."
+      }
+    }
+  },
+  "private-tutors": {
+    "featured": "plan-first-tutoring-session-quiz",
+    "related": [
+      "meet-your-step-by-step-ai-tutor",
+      "practice-quizzes-stop-guessing",
+      "study-mental-block-maya",
+      "visual-learning-with-ai-diagrams"
+    ],
+    "locales": {
+      "en": {
+        "label": "Private tutors",
+        "title": "Plan focused private tutoring sessions",
+        "description": "Practical articles about diagnostic questions, clearer explanations and individual follow-up exercises for tutors and eligible learners.",
+        "intro": "Use two contrasting questions to discover what a learner already understands. Ask them to explain their thinking and choose a focused exercise. Keep confidential learner information out of unapproved tools."
+      },
+      "ar": {
+        "label": "المعلمون الخصوصيون",
+        "title": "خطط لجلسات تعليم خصوصي مركّزة",
+        "description": "مقالات عملية عن أسئلة التشخيص والشرح الأوضح والمتابعة الفردية للمعلمين والمتعلمين المؤهلين.",
+        "intro": "استخدم سؤالين متباينين لمعرفة ما يفهمه المتعلم بالفعل. اطلب شرح طريقة تفكيره واختر تمرينًا محددًا. لا تضع معلومات المتعلمين السرية في أدوات غير معتمدة."
+      },
+      "es": {
+        "label": "Tutores particulares",
+        "title": "Planifica sesiones de tutoría personalizadas",
+        "description": "Artículos prácticos sobre preguntas diagnósticas, explicaciones claras y ejercicios de seguimiento para tutores y estudiantes elegibles.",
+        "intro": "Usa dos preguntas contrastadas para descubrir qué comprende el estudiante. Pídele explicar su razonamiento y elige un ejercicio concreto. No compartas información confidencial en herramientas no aprobadas."
+      },
+      "fr": {
+        "label": "Cours particuliers",
+        "title": "Planifiez des cours particuliers ciblés",
+        "description": "Articles pratiques sur les questions diagnostiques, les explications claires et les exercices de suivi pour tuteurs et apprenants éligibles.",
+        "intro": "Utilisez deux questions contrastées pour déterminer ce que l’apprenant comprend déjà. Demandez-lui d’expliquer son raisonnement et choisissez un exercice ciblé. Protégez ses informations confidentielles."
+      },
+      "de": {
+        "label": "Nachhilfe",
+        "title": "Gezielte Nachhilfestunden planen",
+        "description": "Praktische Artikel zu Diagnosefragen, verständlichen Erklärungen und individuellen Folgeaufgaben für Nachhilfelehrkräfte und berechtigte Lernende.",
+        "intro": "Nutzen Sie zwei unterschiedliche Fragen, um das Vorwissen zu erkennen. Lassen Sie den Lösungsweg erklären und wählen Sie eine passende Übung. Halten Sie vertrauliche Lerninformationen aus nicht genehmigten Werkzeugen heraus."
+      }
+    }
+  },
+  "workplace-ai": {
+    "featured": "verify-ai-meeting-summaries",
+    "related": [
+      "ai-literacy-at-work-myth",
+      "study-your-own-pdfs-with-ai",
+      "daily-study-habit-spreadsheets"
+    ],
+    "locales": {
+      "en": {
+        "label": "AI at work",
+        "title": "Learn practical AI skills for work",
+        "description": "Learn to evaluate AI drafts, verify claims against sources and develop responsible AI habits using fictional training exercises.",
+        "intro": "Use a made-up meeting note to check whether the AI draft faithfully reflects actions, owners and deadlines. Never upload sensitive work material without authorization; rely on your employer’s policy."
+      },
+      "ar": {
+        "label": "الذكاء الاصطناعي في العمل",
+        "title": "تعلّم مهارات الذكاء الاصطناعي العملية للعمل",
+        "description": "تعلّم تقييم المسودات التي ينشئها الذكاء الاصطناعي والتحقق من الادعاءات بالرجوع إلى المصادر وبناء عادات مسؤولة عبر تمارين خيالية.",
+        "intro": "استخدم ملاحظات اجتماع خيالي للتحقق من أن المسودة تعكس الإجراءات والمسؤولين والمواعيد. لا ترفع مواد عمل حساسة دون تصريح والتزم بسياسة جهة العمل."
+      },
+      "es": {
+        "label": "IA en el trabajo",
+        "title": "Aprende habilidades prácticas de IA para el trabajo",
+        "description": "Aprende a evaluar borradores de IA, contrastar afirmaciones con fuentes y desarrollar hábitos responsables mediante ejercicios ficticios.",
+        "intro": "Usa notas de una reunión inventada y comprueba si el borrador refleja las acciones, responsables y fechas. No subas material sensible sin autorización y respeta la política de tu organización."
+      },
+      "fr": {
+        "label": "IA au travail",
+        "title": "Apprenez des compétences pratiques d’IA au travail",
+        "description": "Apprenez à évaluer des brouillons d’IA, vérifier les affirmations à partir des sources et développer des usages responsables avec des exercices fictifs.",
+        "intro": "Utilisez le compte rendu d’une réunion fictive pour vérifier les actions, les responsables et les dates. N’envoyez jamais de données professionnelles sensibles sans autorisation et suivez la politique de votre employeur."
+      },
+      "de": {
+        "label": "KI am Arbeitsplatz",
+        "title": "Praktische KI-Kompetenzen für den Berufsalltag lernen",
+        "description": "Lernen Sie, KI-Entwürfe zu bewerten und Aussagen anhand von Quellen zu prüfen. Entwickeln Sie verantwortungsvolle Gewohnheiten mit fiktiven Übungen.",
+        "intro": "Vergleichen Sie eine erfundene Besprechungsnotiz mit dem KI-Entwurf: Stimmen Aufgaben, Verantwortliche und Termine? Laden Sie ohne Genehmigung keine sensiblen Arbeitsunterlagen hoch und beachten Sie die Arbeitgeberrichtlinien."
+      }
+    }
+  },
+  "university": {
+    "featured": "open-book-university-exam",
+    "related": [
+      "how-to-study-for-finals",
+      "how-to-study-law-course-reader",
+      "university-study-strategy-three-majors",
+      "statistics-for-psychology-students",
+      "timed-exam-practice-accounting-student"
+    ],
+    "locales": {
+      "en": {
+        "label": "University",
+        "title": "University study and exam preparation",
+        "description": "Study more deliberately at university: organise permitted notes, practise applying concepts, prepare for exams and check your understanding.",
+        "intro": "Choose a practice question, attempt it independently, then check the reasoning in your approved materials. Rehearse with your university’s permitted resources and time limits; follow its academic integrity and AI-use rules."
+      },
+      "ar": {
+        "label": "الجامعة",
+        "title": "مهارات الدراسة والاستعداد للامتحانات الجامعية",
+        "description": "ادرس في الجامعة بطريقة مدروسة: نظّم الملاحظات المسموح بها وتدرّب على تطبيق المفاهيم واستعد للامتحانات وتحقق من فهمك.",
+        "intro": "اختر سؤالًا تدريبيًا وأجب عنه مستقلًا، ثم تحقق من تفكيرك في المواد المعتمدة. تدرّب ضمن الموارد والوقت اللذين تسمح بهما الجامعة والتزم بقواعد النزاهة الأكاديمية واستخدام الذكاء الاصطناعي."
+      },
+      "es": {
+        "label": "Universidad",
+        "title": "Técnicas de estudio y preparación de exámenes universitarios",
+        "description": "Estudia con más intención: organiza los apuntes permitidos, aplica conceptos, prepara exámenes y comprueba tu comprensión.",
+        "intro": "Elige una pregunta de práctica, respóndela de forma autónoma y contrasta tu razonamiento con los materiales autorizados. Ensaya según los recursos y tiempos permitidos y respeta las normas de integridad y uso de IA."
+      },
+      "fr": {
+        "label": "Université",
+        "title": "Méthodes de travail et préparation aux examens universitaires",
+        "description": "Travaillez plus méthodiquement : organisez vos notes autorisées, appliquez les concepts, préparez les examens et vérifiez votre compréhension.",
+        "intro": "Choisissez une question d’entraînement, répondez seul puis vérifiez votre raisonnement dans les supports autorisés. Respectez les ressources, les limites de temps et les règles d’intégrité académique et d’usage de l’IA."
+      },
+      "de": {
+        "label": "Hochschule",
+        "title": "Lernstrategien und Prüfungsvorbereitung an der Hochschule",
+        "description": "Lernen Sie gezielter: Ordnen Sie erlaubte Unterlagen, wenden Sie Konzepte an, bereiten Sie Prüfungen vor und überprüfen Sie Ihr Verständnis.",
+        "intro": "Wählen Sie eine Übungsfrage, beantworten Sie sie selbstständig und prüfen Sie danach den Lösungsweg in zulässigen Unterlagen. Üben Sie mit den erlaubten Hilfsmitteln und Zeitvorgaben und beachten Sie die Regeln zur akademischen Integrität und KI-Nutzung."
+      }
+    }
+  }
+}
