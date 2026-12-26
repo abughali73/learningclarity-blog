@@ -1,0 +1,44 @@
+name: Native career draft isolated verification
+on:
+  push:
+    branches: [test/native-career-advancement-20261226]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ece7efeeedf074efbbb8c23f4aab6570c46e7956
+          persist-credentials: false
+      - name: Exact standard checker (prior planned audiences represented in test fixture)
+        run: |
+          test "$(git rev-parse HEAD)" = ece7efeeedf074efbbb8c23f4aab6570c46e7956
+          python3 -m pip install pyyaml
+          # Two prior planned audience placeholders ONLY in this isolated runner.
+          # This is not a claim that the earlier drafts are published.
+          printf '%s\n' '---' 'audience: homeschooling' '---' > _posts/en/2026-12-26-test-only-homeschool.md
+          printf '%s\n' '---' 'audience: high-school' '---' > _posts/en/2026-12-26-test-only-high-school.md
+          python3 tools/editorial.py plan
+          python3 tools/check_post.py 2026-12-26-learn-project-status-updates.md --editorial
+          rm _posts/en/2026-12-26-test-only-homeschool.md _posts/en/2026-12-26-test-only-high-school.md
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
+      - name: Build draft preview (no image generation, no deployment)
+        run: |
+          gem install github-pages --no-document
+          JEKYLL_ENV=production jekyll build --trace
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          for l in ('en','ar','es','fr','de'):
+            p=Path('_site')/l/'2026/12/learn-project-status-updates/index.html'
+            s=p.read_text()
+            assert 'application/ld+json' in s
+            assert 'https://blog.learningclarity.ai/'+l+'/2026/12/learn-project-status-updates/' in s
+            assert 'young-professionals/' in s
+            print('PREVIEW PASS',l,'source prompts only; assets intentionally absent')
+          PY
