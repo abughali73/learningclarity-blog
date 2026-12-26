@@ -2,6 +2,7 @@
 title: "Abonnement plateforme d'étude IA : les offres LearningClarity"
 description: "L'abonnement de notre plateforme d'étude IA démarre par une semaine gratuite, puis des offres dès 3,99 $ par mois, un compteur d'usage et des recharges."
 date: 2026-11-11 09:00:00 +0200
+last_modified_at: 2026-12-26 18:15:00 +0200
 lang: fr
 ref: ai-study-platform-subscription-plans
 capability: subscription
@@ -55,7 +56,7 @@ faq:
   - q: "Puis-je essayer LearningClarity gratuitement ?"
     a: "Oui. À l'inscription, vous bénéficiez d'une semaine d'utilisation gratuite avec un usage raisonnable inclus, pour essayer la plateforme avant de choisir une offre."
   - q: "Que faire si j'ai besoin de plus d'usage dans le mois ?"
-    a: "Vous pouvez passer à une offre supérieure ou acheter une recharge à 4,99 $, qui ajoute l'équivalent de l'usage d'une offre Bronze. Les recharges s'achètent par plusieurs et sont facturées une seule fois, pas chaque mois. Elles sont réservées aux abonnés Bronze, Silver ou Gold."
+    a: "Avec un abonnement actif, passez à une formule supérieure ou achetez un usage supplémentaire pour 1,99 $ en paiement unique, non mensuel. Vérifiez la quantité incluse sur l’écran d’achat. [Offres et usage](https://www.learningclarity.ai/help/credits/)."
 ---
 Nous lançons aujourd'hui l'**abonnement à la plateforme d'étude IA** LearningClarity. Beaucoup d'entre vous nous ont dit étudier un peu presque tous les jours et préférer un petit prix mensuel prévisible à la surveillance permanente d'un solde de crédits.
 
@@ -90,7 +91,7 @@ Trois semaines avant l'examen, Ingrid consulte le compteur un dimanche soir : 70
 
 ## Besoin de plus : recharge ou offre supérieure
 
-**Achetez une recharge (top-up).** Pour **4,99 $**, une recharge ajoute l'équivalent de l'usage d'une offre Bronze. Vous pouvez en acheter plusieurs à la fois, et chaque achat est facturé une seule fois, pas chaque mois. Les recharges sont réservées aux abonnés ayant une offre Bronze, Silver ou Gold active, et ne sont pas disponibles pendant la semaine gratuite. Ingrid en achète une pour sa semaine d'examen.
+**Achetez un usage supplémentaire.** L’aide actuelle indique un paiement unique de **1,99 $** avec un abonnement actif. Vérifiez la quantité incluse sur l’écran d’achat. Ingrid achète un usage supplémentaire pour sa semaine d’examen.
 
 **Passez à une offre supérieure.** Si l'étude intensive devient votre norme, Silver et Gold vous donnent beaucoup plus de marge chaque mois.
 
@@ -102,7 +103,7 @@ Trois semaines avant l'examen, Ingrid consulte le compteur un dimanche soir : 70
 | Bronze | 1× (base) | 3,99 $ | 45,99 $ |
 | Silver | 3× Bronze | 11,99 $ | 136,99 $ |
 | Gold | 8× Bronze | 31,99 $ | 363,99 $ |
-| Recharge (abonnés uniquement, paiement unique) | +1× Bronze | 4,99 $ l'unité | Sans objet |
+| Usage supplémentaire (abonnés uniquement, paiement unique) | Indiqué à l’achat | 1,99 $ | Sans objet |
 
 Pour chaque offre, le paiement annuel coûte moins cher que douze paiements mensuels.
 
