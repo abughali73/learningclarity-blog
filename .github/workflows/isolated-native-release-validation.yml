@@ -1,0 +1,130 @@
+name: Native audience release verification (isolated)
+on:
+  push:
+    branches: [test/native-audience-release-20261226]
+permissions:
+  contents: read
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: a5e76909c1e643c33f917563837dc48b409b19c9
+          persist-credentials: false
+      - name: Sequential original checker with live URL checks
+        run: |
+          test "$(git rev-parse HEAD)" = a5e76909c1e643c33f917563837dc48b409b19c9
+          python3 -m pip install pyyaml
+          names="2026-12-26-homeschool-weekly-learning-portfolio.md 2026-12-26-maths-revision-equation-error-log.md 2026-12-26-learn-project-status-updates.md 2026-12-26-help-teen-after-practice-quiz.md 2026-12-26-plan-first-tutoring-session-quiz.md 2026-12-26-verify-ai-meeting-summaries.md 2026-12-26-open-book-university-exam.md"
+          # Remove all draft source files temporarily; restore only the next
+          # complete five-language article, so rotation is tested natively.
+          for name in $names; do for l in en ar es fr de; do rm "_posts/$l/$name"; done; done
+          for name in $names; do
+            python3 tools/editorial.py plan
+            for l in en ar es fr de; do git restore --source=HEAD -- "_posts/$l/$name"; done
+            # Transport errors may be transient. Retry the exact same original
+            # checker up to two times, never suppress a nonzero final result.
+            ok=0
+            for attempt in 1 2 3; do
+              if python3 tools/check_post.py "$name" --editorial; then ok=1; break; fi
+              sleep 8
+            done
+            test "$ok" = 1
+          done
+          git diff --exit-code
+          PYTHONPATH=tools python3 - <<'PY'
+          from editorial import ROOT, read_post
+          from pathlib import Path
+          names='2026-12-26-homeschool-weekly-learning-portfolio.md 2026-12-26-maths-revision-equation-error-log.md 2026-12-26-learn-project-status-updates.md 2026-12-26-help-teen-after-practice-quiz.md 2026-12-26-plan-first-tutoring-session-quiz.md 2026-12-26-verify-ai-meeting-summaries.md 2026-12-26-open-book-university-exam.md'.split()
+          imgs=set(); colors=[]; caps=[]; dates=[]
+          for name in names:
+            fm,_=read_post(ROOT/'_posts/en'/name)
+            caps.append(fm['capability']); colors.append(fm['ad']['color']); dates.append(str(fm['date']))
+            p=[fm['hero_image']]+fm['scenes']
+            assert len(p)==5,(name,len(p))
+            for i in p:
+              assert i['src'] not in imgs and (ROOT/i['src'].lstrip('/')).exists(),i['src']
+              imgs.add(i['src'])
+          assert len(imgs)==35
+          assert dates==sorted(dates)
+          assert all(c not in caps[max(0,i-2):i] for i,c in enumerate(caps))
+          assert all(c!=colors[i-1] for i,c in enumerate(colors) if i)
+          print('PASS: 35 unique image source prompts, all staged assets present; chronology and capability/ad color rotation')
+          PY
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
+      - name: Build nonpublic release preview
+        run: |
+          gem install github-pages --no-document
+          JEKYLL_ENV=production jekyll build --trace
+          PYTHONPATH=tools python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          from editorial import ROOT, read_post
+          from verify_live_post import check_page, LANGS, BASE
+          site=Path('_site')
+          urls={x.findtext('{*}loc'):x.findtext('{*}lastmod') for x in ET.parse(site/'sitemap.xml').getroot().findall('{*}url')}
+          for name in '2026-12-26-homeschool-weekly-learning-portfolio.md 2026-12-26-maths-revision-equation-error-log.md 2026-12-26-learn-project-status-updates.md 2026-12-26-help-teen-after-practice-quiz.md 2026-12-26-plan-first-tutoring-session-quiz.md 2026-12-26-verify-ai-meeting-summaries.md 2026-12-26-open-book-university-exam.md'.split():
+            slug=name[11:-3]; expected={l:f'{BASE}/{l}/2026/12/{slug}/' for l in LANGS}
+            for l,url in expected.items():
+              fm,_=read_post(ROOT/'_posts'/l/name)
+              html=(site/l/'2026/12'/slug/'index.html').read_text()
+              failures=check_page(html,url,fm,expected)
+              assert not failures and urls.get(url,'')[:10]=='2026-12-26',(url,failures)
+              feed=ET.parse(site/'feed'/f'{l}.xml')
+              assert url in {e.attrib.get('href') for e in feed.findall('.//{*}entry/{*}link')},url
+              for item in [fm['hero_image']]+fm['scenes']:
+                src=item['src'].lstrip('/'); stem=src[:-5]
+                for ext in ('.webp','.avif','-640.webp','-640.avif','.jpg'):
+                  assert (site/(stem+ext)).is_file(),stem+ext
+              print('RELEASE PREVIEW',url,'five illustrations, canonical/hreflang/schema/sitemap/feed correct')
+          PY
+
+      - uses: actions/checkout@v6
+        with:
+          ref: 7983317f3694fa139b5d47c8dfd78990a88c9de9
+          path: baseline
+          persist-credentials: false
+      - name: Dry inventory, no generation or social writes
+        run: |
+          python3 -m pip install pillow
+          python3 - <<'PY'
+          import sys, json, hashlib
+          from pathlib import Path
+          sys.path.insert(0,str(Path('tools').resolve()))
+          import generate_images as g
+          def inventory(root):
+            m=json.loads((root/'assets/img/posts/styles.json').read_text())
+            refs={p.name for p in (root/'_social').iterdir() if p.is_dir()}
+            missing=set(); restyle=set(); backfill=set()
+            for path in sorted((root/'_posts').glob('*/*.md'),key=lambda p:p.name,reverse=True):
+              fm=g.front_matter(path); hero=fm.get('hero_image') or {}
+              for item in [hero]+list(fm.get('scenes') or []):
+                src,prompt=item.get('src'),item.get('prompt')
+                if not (src and prompt): continue
+                out=root/src.lstrip('/')
+                if not out.exists(): missing.add(src)
+                elif m.get(src)!=g.STYLE_VERSION: restyle.add(src)
+                if fm.get('lang')=='en' and fm.get('ref') in refs and src.endswith('.webp') and out.exists() and not all(p.exists() for p in g.social_paths(out,item is hero)):
+                  backfill.add(src)
+            cp=root/'assets/img/posts/fb-cards.json'
+            cm=json.loads(cp.read_text()) if cp.exists() else {}
+            cards=set()
+            for name,lang in [('facebook-cards.yml','en'),('facebook-cards-ar.yml','ar')]:
+              for path in (root/'_social').glob('*/'+name):
+                ref=path.parent.name; key=ref if lang=='en' else ref+':ar'
+                first=root/'assets/img/posts'/f"{ref}-fb-{'ar-' if lang=='ar' else ''}1.jpg"
+                if cm.get(key)!=hashlib.sha256(path.read_bytes()).hexdigest()[:16] or not first.exists(): cards.add(key)
+            return m,missing,restyle,backfill,cards
+          a=inventory(Path('baseline')); b=inventory(Path('.'))
+          assert set(b[0])-set(a[0])==set(["/assets/img/posts/homeschool-weekly-learning-portfolio-cinematic.webp","/assets/img/posts/homeschool-weekly-learning-portfolio-scene-1.webp","/assets/img/posts/homeschool-weekly-learning-portfolio-scene-2.webp","/assets/img/posts/homeschool-weekly-learning-portfolio-scene-3.webp","/assets/img/posts/homeschool-weekly-learning-portfolio-scene-4.webp","/assets/img/posts/maths-revision-equation-error-log-cinematic.webp","/assets/img/posts/maths-revision-equation-error-log-scene-1.webp","/assets/img/posts/maths-revision-equation-error-log-scene-2.webp","/assets/img/posts/maths-revision-equation-error-log-scene-3.webp","/assets/img/posts/maths-revision-equation-error-log-scene-4.webp","/assets/img/posts/learn-project-status-updates-cinematic.webp","/assets/img/posts/learn-project-status-updates-scene-1.webp","/assets/img/posts/learn-project-status-updates-scene-2.webp","/assets/img/posts/learn-project-status-updates-scene-3.webp","/assets/img/posts/learn-project-status-updates-scene-4.webp","/assets/img/posts/help-teen-after-practice-quiz-cinematic.webp","/assets/img/posts/help-teen-after-practice-quiz-scene-1.webp","/assets/img/posts/help-teen-after-practice-quiz-scene-2.webp","/assets/img/posts/help-teen-after-practice-quiz-scene-3.webp","/assets/img/posts/help-teen-after-practice-quiz-scene-4.webp","/assets/img/posts/plan-first-tutoring-session-quiz-cinematic.webp","/assets/img/posts/plan-first-tutoring-session-quiz-scene-1.webp","/assets/img/posts/plan-first-tutoring-session-quiz-scene-2.webp","/assets/img/posts/plan-first-tutoring-session-quiz-scene-3.webp","/assets/img/posts/plan-first-tutoring-session-quiz-scene-4.webp","/assets/img/posts/verify-ai-meeting-summaries-cinematic.webp","/assets/img/posts/verify-ai-meeting-summaries-scene-1.webp","/assets/img/posts/verify-ai-meeting-summaries-scene-2.webp","/assets/img/posts/verify-ai-meeting-summaries-scene-3.webp","/assets/img/posts/verify-ai-meeting-summaries-scene-4.webp","/assets/img/posts/open-book-university-exam-cinematic.webp","/assets/img/posts/open-book-university-exam-scene-1.webp","/assets/img/posts/open-book-university-exam-scene-2.webp","/assets/img/posts/open-book-university-exam-scene-3.webp","/assets/img/posts/open-book-university-exam-scene-4.webp"])
+          assert all(b[0][k]==v for k,v in a[0].items())
+          assert all(b[0][k]==g.STYLE_VERSION for k in set(b[0])-set(a[0]))
+          for label,old,new in zip(('missing','restyle','social JPEG backfill','Facebook card candidate'),a[1:],b[1:]):
+            print(label, 'baseline',len(old),'release',len(new), 'candidates',sorted(new))
+            assert old==new,(label,old,new)
+          print('PASS 35 manifest additions, no new paid generation or card/backfill candidate')
+          PY
