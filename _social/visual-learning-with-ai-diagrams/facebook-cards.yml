@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Every word makes sense. The whole picture never forms."
+    points: ["Water cycle, cell parts, supply chains", "Dense paragraphs that won't stick", "Reading it again doesn't help"]
+    alt: "A teenage girl frowning over a thick textbook at a kitchen table late at night, with the words: Every word makes sense. The whole picture never forms."
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "See the idea first. Then the text has somewhere to land."
+    points: ["Visualize draws a labelled illustration", "Labels in your topic's language", "Simplify rewrites a dense passage"]
+    alt: "A teenage girl leaning towards her laptop, eyes wide in a sudden moment of understanding, with the words: See the idea first. Then the text has somewhere to land."
+  - art: scene-3
+    kicker: "What you get"
+    headline: "A picture you can sketch from memory in exam week."
+    points: ["Spot exactly what you missed", "Knowledge Checks confirm you understood", "A free first week to try it"]
+    alt: "Hands sketching a drawing of circles, boxes and arrows from memory on a blank sheet of paper, with the words: A picture you can sketch from memory in exam week."
