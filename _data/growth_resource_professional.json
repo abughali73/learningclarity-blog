@@ -1,0 +1,141 @@
+{
+  "career-advancement": {
+    "en": {
+      "title": "Practise a decision-ready project update",
+      "intro": "Use this short exercise with Dalia's fictional training-manual project. Learn to distinguish facts, risks and decisions before writing an update yourself.",
+      "checklist": [
+        "State what is complete and what remains.",
+        "Identify the uncertain risk, not an invented cause.",
+        "Name the next action, owner and deadline.",
+        "Specify the decision required and preserve uncertainty."
+      ],
+      "example": "Seven of eight sections are complete; the last requires a technical review. Friday delivery is at risk because Wednesday reviewer availability is unconfirmed. The project lead will check by Tuesday afternoon; approve an alternative reviewer if confirmation is not received.",
+      "blank_prompt": "Practise with invented facts: Current position: __. Risk or issue: __. Next action: __. Owner and deadline: __. Decision needed: __. Write your own three-sentence update.",
+      "cta_label": "Learn to write project updates"
+    },
+    "ar": {
+      "title": "تدرّب على تقرير تقدّم يساعد في اتخاذ القرار",
+      "intro": "استخدم هذا التمرين القصير مع مشروع دليل التدريب الخيالي لداليا. تعلّم التمييز بين الحقائق والمخاطر والقرارات قبل أن تكتب التقرير بنفسك.",
+      "checklist": [
+        "حدد ما أُنجز وما تبقّى.",
+        "بيّن الخطر غير المؤكد دون اختلاق سبب.",
+        "حدّد الإجراء التالي والمسؤول عنه وموعده.",
+        "اذكر القرار المطلوب وما لم يُحسم بعد."
+      ],
+      "example": "اكتملت سبعة من ثمانية أقسام، ويحتاج القسم الأخير إلى مراجعة فنية. التسليم يوم الجمعة معرّض للتأخير لأن توافر المراجع يوم الأربعاء لم يُؤكد. سيتحقق قائد المشروع بحلول عصر الثلاثاء؛ ويُطلب اعتماد مراجع بديل إذا لم يصل التأكيد.",
+      "blank_prompt": "تدرّب بحقائق مختلقة: الوضع الحالي: __. الخطر أو المشكلة: __. الإجراء التالي: __. المسؤول والموعد: __. القرار المطلوب: __. اكتب تقريرك الخاص في ثلاث جمل.",
+      "cta_label": "تعلّم كتابة تقارير تقدّم المشاريع"
+    },
+    "es": {
+      "title": "Practica un informe de proyecto útil para decidir",
+      "intro": "Utiliza el proyecto ficticio de Dalia sobre un manual de formación. Aprende a distinguir hechos, riesgos y decisiones antes de redactar tu propio informe.",
+      "checklist": [
+        "Indica lo terminado y lo pendiente.",
+        "Identifica el riesgo incierto sin inventar causas.",
+        "Define la siguiente acción, su responsable y plazo.",
+        "Explicita la decisión necesaria sin ocultar incertidumbres."
+      ],
+      "example": "Siete de ocho secciones están listas; la última necesita revisión técnica. La entrega del viernes corre riesgo porque no se ha confirmado la disponibilidad del revisor el miércoles. El responsable del proyecto lo comprobará antes del martes por la tarde; solicita aprobar otro revisor si no hay confirmación.",
+      "blank_prompt": "Practica con datos inventados: Situación actual: __. Riesgo o incidencia: __. Próxima acción: __. Responsable y plazo: __. Decisión requerida: __. Redacta tres frases propias.",
+      "cta_label": "Aprende a informar del progreso"
+    },
+    "fr": {
+      "title": "Entraînez-vous à un point projet utile à la décision",
+      "intro": "Reprenez le projet fictif de manuel de formation de Dalia. Apprenez à distinguer faits, risques et décisions avant de rédiger votre propre point d’avancement.",
+      "checklist": [
+        "Indiquez ce qui est terminé et ce qui reste à faire.",
+        "Identifiez le risque sans inventer de cause.",
+        "Précisez la prochaine action, son responsable et son délai.",
+        "Formulez la décision attendue en conservant les incertitudes."
+      ],
+      "example": "Sept sections sur huit sont terminées ; la dernière nécessite une relecture technique. La livraison de vendredi est menacée faute de confirmation de disponibilité du relecteur mercredi. Le chef de projet vérifiera d’ici mardi après-midi ; demandez l’approbation d’un autre relecteur en l’absence de confirmation.",
+      "blank_prompt": "Exercez-vous sur des faits inventés : Situation actuelle : __. Risque ou problème : __. Prochaine action : __. Responsable et délai : __. Décision attendue : __. Rédigez trois phrases.",
+      "cta_label": "Apprenez à rédiger un point projet"
+    },
+    "de": {
+      "title": "Üben Sie einen entscheidungsreifen Projektstatus",
+      "intro": "Nutzen Sie Dalias fiktives Projekt für ein Schulungshandbuch. Lernen Sie, Fakten, Risiken und Entscheidungen zu unterscheiden, bevor Sie selbst einen Statusbericht schreiben.",
+      "checklist": [
+        "Nennen Sie erledigte und offene Arbeiten.",
+        "Benennen Sie das ungewisse Risiko ohne erfundene Ursache.",
+        "Bestimmen Sie nächste Aufgabe, Zuständigkeit und Frist.",
+        "Formulieren Sie die benötigte Entscheidung und bestehende Unsicherheit."
+      ],
+      "example": "Sieben von acht Abschnitten sind fertig; der letzte benötigt eine technische Prüfung. Die Lieferung am Freitag ist gefährdet, da die Verfügbarkeit des Prüfers am Mittwoch unbestätigt ist. Die Projektleitung klärt dies bis Dienstagnachmittag; ohne Bestätigung soll ein alternativer Prüfer genehmigt werden.",
+      "blank_prompt": "Üben Sie mit erfundenen Fakten: Aktueller Stand: __. Risiko oder Problem: __. Nächste Aufgabe: __. Zuständigkeit und Frist: __. Benötigte Entscheidung: __. Schreiben Sie drei eigene Sätze.",
+      "cta_label": "Projektstatus schreiben lernen"
+    }
+  },
+  "workplace-ai": {
+    "en": {
+      "title": "Practise checking an AI meeting summary",
+      "intro": "Use Neris’s entirely invented meeting notes. Compare a draft with its source, correct unsupported claims yourself and test your understanding without sharing workplace data.",
+      "checklist": [
+        "Separate discussions from confirmed decisions.",
+        "Check each action against its source.",
+        "Confirm the owner and deadline; mark missing information.",
+        "Keep supported statements and correct unsupported ones.",
+        "Use the usual human review process before sharing."
+      ],
+      "example": "Friday was discussed, not confirmed. Lina will compare two designs by Wednesday, not choose one. Omar will check the delivery date; no deadline was agreed. The next planning meeting is Monday.",
+      "blank_prompt": "Use invented notes only. Draft claim: __. Supporting note: __. Status (supported or unsupported): __. Correction: __. Repeat for each claim, then write the corrected summary yourself.",
+      "cta_label": "Learn to verify AI summaries"
+    },
+    "ar": {
+      "title": "تدرّب على التحقق من ملخص اجتماع بالذكاء الاصطناعي",
+      "intro": "استخدم ملاحظات الاجتماع الخيالية بالكامل لنيريس. قارن المسودة بالمصدر، وصحح بنفسك الادعاءات غير المدعومة، واختبر فهمك دون مشاركة بيانات العمل.",
+      "checklist": [
+        "ميّز بين النقاش والقرار المؤكد.",
+        "طابق كل مهمة مع مصدرها.",
+        "تحقق من المسؤول والموعد وميّز المعلومات الناقصة.",
+        "احتفظ بالادعاءات المدعومة وصحح غير المدعومة.",
+        "اتبع إجراءات المراجعة البشرية المعتادة قبل المشاركة."
+      ],
+      "example": "نوقش الجمعة ولم يُعتمد. ستقارن لينا تصميمين بحلول الأربعاء، لا تختار أحدهما. سيتحقق عمر من تاريخ التسليم دون موعد نهائي متفق عليه. الاجتماع التالي يوم الاثنين.",
+      "blank_prompt": "استخدم ملاحظات مختلقة فقط. ادعاء المسودة: __. الملاحظة الداعمة: __. الحالة (مدعوم أو غير مدعوم): __. التصحيح: __. كرر لكل ادعاء، ثم اكتب الملخص المصحح بنفسك.",
+      "cta_label": "تعلّم التحقق من ملخصات الذكاء الاصطناعي"
+    },
+    "es": {
+      "title": "Practica la verificación de resúmenes con IA",
+      "intro": "Usa las notas de reunión totalmente inventadas de Neris. Contrasta el borrador con su fuente, corrige por tu cuenta afirmaciones sin respaldo y comprueba tu comprensión sin compartir datos laborales.",
+      "checklist": [
+        "Distingue debates de decisiones confirmadas.",
+        "Contrasta cada acción con las notas originales.",
+        "Comprueba responsable y plazo; señala lo que falta.",
+        "Conserva lo respaldado y corrige lo no respaldado.",
+        "Sigue el procedimiento habitual de revisión humana antes de compartir."
+      ],
+      "example": "Se debatió el viernes, pero no se confirmó. Lina comparará dos diseños antes del miércoles, no seleccionará uno. Omar comprobará la fecha de entrega; no se acordó un plazo. La próxima reunión será el lunes.",
+      "blank_prompt": "Usa solo notas inventadas. Afirmación del borrador: __. Nota que la respalda: __. Estado (respaldada o no): __. Corrección: __. Repite con cada afirmación y escribe tú el resumen corregido.",
+      "cta_label": "Aprende a verificar resúmenes con IA"
+    },
+    "fr": {
+      "title": "Entraînez-vous à vérifier un compte rendu généré par IA",
+      "intro": "Utilisez les notes de réunion entièrement inventées de Neris. Comparez le brouillon à sa source, corrigez vous-même les affirmations non étayées et testez votre compréhension sans partager de données professionnelles.",
+      "checklist": [
+        "Distinguez discussions et décisions confirmées.",
+        "Comparez chaque action aux notes d’origine.",
+        "Vérifiez responsable et délai ; signalez les informations manquantes.",
+        "Conservez les éléments étayés et corrigez les autres.",
+        "Suivez la procédure habituelle de validation humaine avant diffusion."
+      ],
+      "example": "Vendredi a été évoqué, pas confirmé. Lina comparera deux maquettes d’ici mercredi, sans en choisir une. Omar vérifiera la date de livraison ; aucune échéance n’a été fixée. La prochaine réunion aura lieu lundi.",
+      "blank_prompt": "Utilisez uniquement des notes inventées. Affirmation du brouillon : __. Note justificative : __. Statut (étayé ou non) : __. Correction : __. Répétez puis rédigez vous-même le compte rendu corrigé.",
+      "cta_label": "Apprenez à vérifier les résumés générés par IA"
+    },
+    "de": {
+      "title": "Üben Sie die Prüfung eines KI-Besprechungsprotokolls",
+      "intro": "Nutzen Sie Neris' vollständig erfundene Besprechungsnotizen. Vergleichen Sie den Entwurf mit der Quelle, korrigieren Sie unbelegte Aussagen selbst und testen Sie Ihr Verständnis ohne Weitergabe von Arbeitsplatzdaten.",
+      "checklist": [
+        "Unterscheiden Sie Diskussionen von bestätigten Beschlüssen.",
+        "Gleichen Sie jede Aufgabe mit ihrer Quelle ab.",
+        "Prüfen Sie Zuständigkeit und Frist; markieren Sie Fehlendes.",
+        "Behalten Sie belegte Aussagen und korrigieren Sie unbelegte.",
+        "Befolgen Sie vor der Weitergabe das übliche menschliche Prüfverfahren."
+      ],
+      "example": "Freitag wurde diskutiert, nicht bestätigt. Lina vergleicht bis Mittwoch zwei Entwürfe, ohne einen auszuwählen. Omar prüft den Liefertermin; eine Frist wurde nicht vereinbart. Die nächste Besprechung findet Montag statt.",
+      "blank_prompt": "Verwenden Sie ausschließlich erfundene Notizen. Entwurfsaussage: __. Belegende Notiz: __. Status (belegt oder unbelegt): __. Korrektur: __. Wiederholen Sie dies und verfassen Sie das korrigierte Protokoll selbst.",
+      "cta_label": "KI-Zusammenfassungen überprüfen lernen"
+    }
+  }
+}
