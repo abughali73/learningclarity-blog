@@ -2,6 +2,7 @@
 title: "Estudiar en otro idioma: el cuaderno de Andre y su análisis retórico"
 description: "Andre analizaba discursos en francés sin problema, pero se bloqueaba ante un análisis retórico en inglés. Su cuaderno muestra cómo cambió eso en cuatro semanas."
 date: 2026-12-12 08:58:33 +0200
+last_modified_at: 2026-12-26 19:27:03 +0200
 lang: es
 ref: rhetorical-analysis-essay-second-language
 capability: languages
@@ -36,7 +37,7 @@ hero_image:
 scenes:
   - src: /assets/img/posts/rhetorical-analysis-essay-second-language-scene-1.webp
     alt: "Andre mira una consigna proyectada en clase, con el bolígrafo quieto sobre una hoja en blanco"
-    caption: "Lunes, 14:15: dos palabras que no lograba descifrar."
+    caption: "El lunes a las 14:15: dos palabras que no lograba descifrar."
     prompt: "Over-the-shoulder shot from behind Andre, a fictional 17-year-old Haitian-American high school student with dark brown skin, short black twists, wearing a navy hoodie with mustard-yellow stripes on the sleeves, sitting at a classroom desk on a Monday afternoon, pen frozen above a blank lined page. In soft focus at the front of the room, a projector throws a pale rectangle of light with no readable text onto a whiteboard, and a fictional teacher in her forties with auburn hair and a green cardigan stands beside it. Cool afternoon daylight from the side windows, classmates blurred. Mood: stuck, quietly anxious."
   - src: /assets/img/posts/rhetorical-analysis-essay-second-language-scene-2.webp
     alt: "Andre en la mesa de la cocina por la noche, escribiendo en su portátil junto a un cuaderno abierto"
@@ -75,6 +76,8 @@ La profesora Brennan dejó claro lo que venía después: en cuatro semanas, la c
 Andre tiene 17 años. Hace dos se mudó de Puerto Príncipe a Boston; allí había estudiado en francés. En francés sabía desmontar un discurso. En inglés, se bloqueaba. Es el problema típico de estudiar en otro idioma: entiendes las palabras, pero no la idea. (Andre, la profesora Brennan y su instituto son ficticios.)
 
 Los vídeos de gramática no lo iban a arreglar, ni releer el libro de texto. Su problema no era el vocabulario: la idea nunca le había llegado en inglés. Así que empezó un cuaderno.
+
+Antes de registrarse en LearningClarity, Andre revisó con su madre las [condiciones de servicio](https://www.learningclarity.ai/termsofservice/); ella las aceptó con él y le dio permiso para registrarse y utilizar el servicio.
 
 ## Día 1: el análisis retórico, primero en francés
 
@@ -128,4 +131,4 @@ Si tú también estudias en otro idioma, lee cómo [una estudiante de ingenierí
 - **Después practica en el idioma del examen.** Un segundo tema en inglés convierte la comprensión en soltura.
 - **Explica los efectos en voz alta.** Decir por qué funciona una decisión es justo lo que evalúa el ensayo.
 
-Crea esta semana el mismo tema en tu lengua materna y en inglés, y comprueba qué explicación te llega antes.
+Si cumples los requisitos de LearningClarity (al menos 15 años; de 15 a 17, acuerdo y permiso del padre, madre o tutor legal antes del registro), crea esta semana el mismo tema en tu lengua materna y en inglés, y comprueba qué explicación te llega antes.

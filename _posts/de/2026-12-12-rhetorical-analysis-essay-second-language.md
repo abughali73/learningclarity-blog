@@ -2,6 +2,7 @@
 title: "In einer Fremdsprache lernen: Andres Lernheft zur rhetorischen Analyse"
 description: "Auf Französisch zerlegte Andre jede Rede, doch vor einer rhetorischen Analyse auf Englisch erstarrte er. Sein Lernheft zeigt, was sich in vier Wochen änderte."
 date: 2026-12-12 08:58:33 +0200
+last_modified_at: 2026-12-26 19:27:03 +0200
 lang: de
 ref: rhetorical-analysis-essay-second-language
 capability: languages
@@ -36,7 +37,7 @@ hero_image:
 scenes:
   - src: /assets/img/posts/rhetorical-analysis-essay-second-language-scene-1.webp
     alt: "Andre starrt im Unterricht auf eine projizierte Aufgabe, der Stift über einer leeren Seite"
-    caption: "Montag, 14:15 Uhr: zwei Wörter, die er nicht knacken konnte."
+    caption: "Montag um 14:15 Uhr: zwei Wörter, die er nicht knacken konnte."
     prompt: "Over-the-shoulder shot from behind Andre, a fictional 17-year-old Haitian-American high school student with dark brown skin, short black twists, wearing a navy hoodie with mustard-yellow stripes on the sleeves, sitting at a classroom desk on a Monday afternoon, pen frozen above a blank lined page. In soft focus at the front of the room, a projector throws a pale rectangle of light with no readable text onto a whiteboard, and a fictional teacher in her forties with auburn hair and a green cardigan stands beside it. Cool afternoon daylight from the side windows, classmates blurred. Mood: stuck, quietly anxious."
   - src: /assets/img/posts/rhetorical-analysis-essay-second-language-scene-2.webp
     alt: "Andre abends am Küchentisch, tippt auf seinem Laptop neben einem offenen Notizbuch"
@@ -75,6 +76,8 @@ Ms. Brennan sagte klar, was folgen würde: In vier Wochen schreibt der Kurs eine
 Andre ist 17. Vor zwei Jahren zog er von Port-au-Prince nach Boston; dort war er auf Französisch zur Schule gegangen. Auf Französisch konnte er jede Rede zerlegen. Auf Englisch erstarrte er. Genau das ist die Falle, wenn man in einer Fremdsprache lernen muss: Man versteht die Wörter, aber nicht die Idee. (Andre, Ms. Brennan und ihre Schule sind fiktiv.)
 
 Grammatikvideos würden daran nichts ändern, ebenso wenig das Lehrbuch ein drittes Mal. Sein Problem war nicht der Wortschatz. Die Idee war auf Englisch nie bei ihm angekommen. Also begann er ein Lernheft.
+
+Vor der Anmeldung bei LearningClarity prüfte Andre die [Nutzungsbedingungen](https://www.learningclarity.ai/termsofservice/) gemeinsam mit seiner Mutter. Sie stimmte ihnen mit ihm zu und erlaubte ihm, sich anzumelden und den Dienst zu nutzen.
 
 ## Tag 1: rhetorische Analyse, zuerst auf Französisch
 
@@ -128,4 +131,4 @@ Wenn Sie ebenfalls in einer Fremdsprache lernen, lesen Sie, wie [eine Bauingenie
 - **Üben Sie dann in der Sprache der Prüfung.** Ein zweites Thema auf Englisch macht aus Verständnis Sicherheit.
 - **Erklären Sie Wirkungen laut.** Zu sagen, warum eine Entscheidung funktioniert, ist genau das, was der Aufsatz prüft.
 
-Erstellen Sie diese Woche dasselbe Thema in Ihrer Muttersprache und auf Englisch, und vergleichen Sie, welche Erklärung zuerst ankommt.
+Wenn Sie die Voraussetzungen für LearningClarity erfüllen (mindestens 15 Jahre; bei 15- bis 17-Jährigen Zustimmung und Erlaubnis eines Elternteils oder gesetzlichen Vormunds vor der Anmeldung), erstellen Sie diese Woche dasselbe Thema in Ihrer Muttersprache und auf Englisch und vergleichen Sie, welche Erklärung zuerst ankommt.
