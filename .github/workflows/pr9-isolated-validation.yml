@@ -74,11 +74,15 @@ jobs:
               assert parsed.canonical==url,(path,parsed.canonical)
               assert all(parsed.alt.get(l)=='https://blog.learningclarity.ai'+path.replace('/'+lang+'/', '/'+l+'/',1) for l in langs),(path,parsed.alt)
               assert entries.get(url) and day in entries[url],(path,'sitemap',entries.get(url))
-              if 'faq' in slug:
-                assert 'YouTube' in html and '1.99' in html.replace(',','.'),path
-                assert '4.99' not in html.replace(',','.'),path
-              if 'subscription' in slug:
-                assert '1.99' in html.replace(',','.') and '4.99' not in html.replace(',','.'),path
+              if 'faq' in slug or 'subscription' in slug:
+                # Article content and its FAQ/Article schema only, not SVG coordinates or site-wide links.
+                article_html=html.split('<article class="post">',1)[1].split('</article>',1)[0]
+                article_parser=Parser(); article_parser.feed(article_html)
+                schema=[x for b in parsed.blocks for x in recursive(b) if x.get('@id') in (url+'#article',url+'#faq')]
+                article_text=(' '.join(article_parser.data)+' '+json.dumps(schema,ensure_ascii=False)).replace(',','.')
+                assert '1.99' in article_text or '١٫٩٩' in article_text,(path,'new topup absent')
+                assert not re.search(r'(?<![\d])4\.99(?!\d)', article_text),(path,'old topup present',re.findall(r'.{0,45}4\.99.{0,45}',article_text))
+                if 'faq' in slug: assert 'YouTube' in article_text,path
               if 'fractions' in slug:
                 assert 'help-child-with-fractions-homework-scene-2' in html,path
                 # Verify only the adult depiction is used for this article;
