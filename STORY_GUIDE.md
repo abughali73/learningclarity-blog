@@ -8,6 +8,10 @@ Story ideas live in `_data/story_library.yml`.
 
 A practical answer to a reader question comes first. Not every post is a story: use a guide, checklist, worked example or FAQ when that is more useful. If writing a story, label it fictional, do not make it look like a customer case study, and follow current age and consent rules in AGENT.md. Make the context age-appropriate for eligible learners; never show an under-15 learner using an account. Use an accurate caveat rather than invented performance, grades, guarantees, curriculum alignment or accreditation.
 
+## Professional learning in practice
+
+Early-career advancement and workplace AI literacy are separate editorial audiences. Choose a specific skill or task and give a concrete example the learner can practice safely. For career advancement, show preparation and transferable know-how rather than a guaranteed promotion; for workplace AI, teach prompting, review, verification and responsible use with invented/publicly reusable examples, never imply LearningClarity is a workflow automation service or has integrations not verified in current Help. Protect workplace confidentiality: no client records, internal emails, employee details, proprietary files or undisclosed prompts; respect employer policy and authorization. Use fictional outcomes as illustration only, never as evidence of productivity, earnings, credentials or business results.
+
 ## What makes these stories work
 
 **1. The hook is a moment, not a premise.** Each one opens on a time, a place and a jolt:
