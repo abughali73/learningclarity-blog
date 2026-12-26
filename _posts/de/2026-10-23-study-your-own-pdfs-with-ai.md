@@ -2,7 +2,7 @@
 title: "Eigene PDFs mit KI lernen: Aus Kursunterlagen werden Lektionen"
 description: "Eigene PDFs mit KI lernen: Laden Sie Vorlesungsfolien, Skripte oder ein Schulungshandbuch hoch – LearningClarity macht daraus ein Thema zum Lernen und Üben."
 date: 2026-10-23 12:15:17 +0300
-last_modified_at: 2026-10-27 11:00:00 +0300
+last_modified_at: 2026-12-26 18:54:17 +0200
 lang: de
 ref: study-your-own-pdfs-with-ai
 capability: upload-material
@@ -18,7 +18,7 @@ ad:
   items:
     - icon: upload
       title: "Hochladen, was Sie haben"
-      bullets: ["PDF, Bilder oder reine Textdateien", "Word und Folien vorher als PDF exportieren"]
+      bullets: ["PDF, Bilder und reine Textdateien", "Web: Word, PowerPoint, Markdown und Links"]
     - icon: target
       title: "Lernen, was gefordert ist"
       bullets: ["Genau das, was Ihr Kurs abdeckt", "Oder was Ihr Arbeitgeber verlangt"]
@@ -27,7 +27,7 @@ ad:
       bullets: ["Erklär-, Quiz- und Prüfungsmodus", "Fortschritt für jedes Unterthema"]
     - icon: bulb
       title: "Gut zu wissen"
-      bullets: ["Keine Videos und keine YouTube-Links", "Gescannte oder gesperrte PDFs gehen nicht"]
+      bullets: ["Öffentliches YouTube-Lehrvideo: 2–60 Min.", "Web: Scans ja, geschützte PDFs nein"]
   footnote: ""
 hero_image:
   src: /assets/img/posts/study-your-own-pdfs-with-ai-cinematic.webp
@@ -63,17 +63,17 @@ Es ist Prüfungswoche, und Ihr Kurs steckt in einem Ordner: ein Stapel Vorlesung
 
 Allgemeine Lern-Apps vermitteln ein Fach im Allgemeinen. Ihre Prüfung fragt aber *Ihren* Kurs ab: die Definitionen Ihrer Dozentin oder Ihres Dozenten, die Fälle in Ihrem Reader, die Abläufe im Handbuch Ihres Unternehmens. Wenn Sie mit Ihrem eigenen Material lernen, lernen Sie genau das, was Ihr Kurs oder Ihr Arbeitgeber verlangt – und nichts, wonach Sie nie gefragt werden.
 
-Das betrifft nicht nur Studierende. Neue Mitarbeiterinnen und Mitarbeiter können einen Onboarding-Leitfaden hochladen. Ein Schulungsteam kann mit dem Handbuch beginnen, das es bereits geschrieben hat. Eltern können ein Arbeitsblatt oder Unterrichtsnotizen hochladen, die ihr Kind mit nach Hause gebracht hat.
+Das betrifft nicht nur Studierende. Neue Mitarbeitende können mit einem freigegebenen, nicht vertraulichen Onboarding-Leitfaden lernen; Schulungsteams können öffentliche oder freigegebene Unterlagen verwenden. Eltern können ein Arbeitsblatt auf ihrem eigenen Konto studieren, um Lernende außerhalb der Plattform zu unterstützen. Laden Sie keine vertraulichen Arbeits-, Kunden- oder Schülerdaten ohne Genehmigung hoch; nutzen Sie fiktive Beispiele oder öffentlich wiederverwendbare Ressourcen.
 
 ## So werden aus Vorlesungsfolien Lektionen
 
 {% include scene.html n=2 %}
 
-1. **Laden Sie eine Datei hoch.** LearningClarity akzeptiert PDF-Dateien, Bilder (PNG, JPG oder JPEG) und reine Textdateien. Word-Dokumente und PowerPoint-Präsentationen lassen sich nicht direkt hochladen, exportieren Sie sie also zuerst als PDF; jedes Textverarbeitungs- und Präsentationsprogramm kann das über das Menü „Datei“.
+1. **Laden Sie Ihre Unterlagen hoch.** Im Web werden PDF und Word (.docx) bis 40 MB, PowerPoint (.pptx) bis 100 MB, Bilder (PNG, JPG, JPEG) bis 10 MB (50 Bilder pro Upload), Markdown und reine Textdateien bis 5 MB sowie öffentliche HTTPS-Webseiten unterstützt. Handy-Apps und Organisationskonten akzeptieren derzeit PDF, Bilder und reine Textdateien; konvertieren Sie Word und Folien für diese Konten in PDF. Lesen Sie den [aktuellen Upload-Leitfaden](https://www.learningclarity.ai/help/own-notes/).
 2. **Lassen Sie das Thema erstellen.** LearningClarity liest den Inhalt und erstellt daraus ein Thema mit eigenen Unterthemen.
 3. **Wählen Sie Ihren Schwerpunkt.** Wählen Sie die Unterthemen, die Sie gerade brauchen. Der Abschluss wird für jedes einzeln erfasst, sodass Sie sehen, was vor der Prüfung noch offen ist.
 
-Zwei Dinge sollten Sie vorher wissen. Videodateien, Audioaufnahmen und YouTube-Links werden als Quellen nicht unterstützt, bleiben Sie also bei Dokumenten. Und eine PDF-Datei muss echten Text enthalten: Eine gescannte Seite ohne Textebene oder eine passwortgeschützte Datei kann nicht gelesen werden. Wenn Sie nur einen schnellen Überblick über ein Fach brauchen, ist eine kurze Beschreibung des Themas der schnellste Weg.
+Im Web werden gescannte PDFs durch Texterkennung gelesen; blasse oder handschriftliche Seiten benötigen eventuell eine klarere Kopie. Passwortgeschützte PDFs werden nicht gelesen. Audio- und Videodateien können nicht hochgeladen werden; Sie können aber [ein Thema aus einem YouTube-Video erstellen](https://www.learningclarity.ai/help/create-topic/), wenn es öffentlich und gesprochen ist und 2 bis 60 Minuten dauert. Private, Live-, altersbeschränkte oder reine Musikvideos werden nicht unterstützt. Für einen Überblick beschreiben Sie das Thema mit eigenen Worten.
 
 ## Von Ihren Notizen zum echten Verständnis
 
@@ -93,4 +93,4 @@ Wenn Sie glauben, es verstanden zu haben, wechseln Sie in den **Quiz Mode (Quizm
 - **Tag 2 bis 4:** Arbeiten Sie sie im Explain Mode durch, jeden Tag ein paar.
 - **Tag 5:** Machen Sie ein Quiz zu den schwächsten Unterthemen und dann eine Prüfung über das ganze Thema.
 
-Bereit, es mit Ihren eigenen Dateien auszuprobieren? [Erstellen Sie Ihr kostenloses LearningClarity-Konto](https://www.learningclarity.ai). Jedes neue Konto startet mit einer kostenlosen ersten Woche mit fairer Nutzung.
+Bereit, es mit Ihren eigenen freigegebenen Unterlagen auszuprobieren? [Starten Sie mit LearningClarity](https://www.learningclarity.ai). Berechtigte neue Konten erhalten eine erste kostenlose Woche mit fairer Nutzung. Lernende müssen mindestens 15 Jahre alt sein; bei 15- bis 17-Jährigen muss ein Elternteil oder gesetzlicher Vormund die [Nutzungsbedingungen](https://www.learningclarity.ai/termsofservice/) mit ihnen prüfen, zustimmen und die Nutzung vor der Anmeldung erlauben.
