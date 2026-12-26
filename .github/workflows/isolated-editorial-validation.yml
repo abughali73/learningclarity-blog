@@ -11,17 +11,17 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: 67c5692ec31b04c2f3474919631ee8609bdd0318
+          ref: 3ef594f88075fd5554a73d8204ca66c417293a6e
           persist-credentials: false
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.1'
       - name: Unit tests and actual repository plan
         run: |
-          test "$(git rev-parse HEAD)" = 67c5692ec31b04c2f3474919631ee8609bdd0318
+          test "$(git rev-parse HEAD)" = 3ef594f88075fd5554a73d8204ca66c417293a6e
           python3 -m pip install pyyaml
           python3 -m unittest discover -s tools -p test_editorial.py -v
-          python3 -m unittest discover -s tools -p test_age_eligibility.py -v
+          python3 tools/test_age_eligibility.py
           python3 tools/editorial.py plan
       - name: Production build
         run: |
