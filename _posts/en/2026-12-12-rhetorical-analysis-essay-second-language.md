@@ -2,6 +2,7 @@
 title: "Rhetorical analysis essay in a second language: Andre's notebook"
 description: "Andre could analyse a speech in French but froze at an English rhetorical analysis essay prompt. His study notebook shows how four weeks changed that."
 date: 2026-12-12 08:58:33 +0200
+last_modified_at: 2026-12-26 19:27:03 +0200
 lang: en
 ref: rhetorical-analysis-essay-second-language
 capability: languages
@@ -76,6 +77,8 @@ Andre is 17. Two years ago he moved to Boston from Port-au-Prince, where he went
 
 Grammar videos would not fix this, and neither would rereading the textbook. His problem was not vocabulary. It was that the idea had never landed in English. So he started a notebook.
 
+Before enrolling in LearningClarity, Andre reviewed the [Terms of Service](https://www.learningclarity.ai/termsofservice/) with his parent, who agreed to them with him and gave him permission to register and use the service.
+
 ## Day 1: rhetorical analysis, first in French
 
 *"Tonight I typed my situation exactly: 'I'm 17, in AP English Language. Teach me rhetorical analysis: how to find the author's purpose and audience, the choices they make, and how to write about them in a timed essay.' Before creating the topic, I changed the learning language to French."*
@@ -128,4 +131,4 @@ If you study in a second language too, read how [another student learned enginee
 - **Then practise in the language of the exam.** A second topic in English turns understanding into fluency.
 - **Explain effects out loud.** Saying why a choice works is the skill the essay tests.
 
-Create the same topic in your home language and in English this week, and see which explanation clicks first.
+If you are eligible to use LearningClarity (15 or older, with parent or legal guardian agreement and permission before registration for ages 15–17), create the same topic in your home language and in English this week, and see which explanation clicks first.

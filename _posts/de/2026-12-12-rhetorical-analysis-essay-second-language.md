@@ -2,6 +2,7 @@
 title: "In einer Fremdsprache lernen: Andres Lernheft zur rhetorischen Analyse"
 description: "Auf Französisch zerlegte Andre jede Rede, doch vor einer rhetorischen Analyse auf Englisch erstarrte er. Sein Lernheft zeigt, was sich in vier Wochen änderte."
 date: 2026-12-12 08:58:33 +0200
+last_modified_at: 2026-12-26 19:27:03 +0200
 lang: de
 ref: rhetorical-analysis-essay-second-language
 capability: languages
@@ -76,6 +77,8 @@ Andre ist 17. Vor zwei Jahren zog er von Port-au-Prince nach Boston; dort war er
 
 Grammatikvideos würden daran nichts ändern, ebenso wenig das Lehrbuch ein drittes Mal. Sein Problem war nicht der Wortschatz. Die Idee war auf Englisch nie bei ihm angekommen. Also begann er ein Lernheft.
 
+Vor der Anmeldung bei LearningClarity prüfte Andre die [Nutzungsbedingungen](https://www.learningclarity.ai/termsofservice/) gemeinsam mit seiner Mutter. Sie stimmte ihnen mit ihm zu und erlaubte ihm, sich anzumelden und den Dienst zu nutzen.
+
 ## Tag 1: rhetorische Analyse, zuerst auf Französisch
 
 *„Heute Abend habe ich meine Lage genau beschrieben: ‚Ich bin 17 und im Englisch-Leistungskurs. Bring mir rhetorische Analyse bei: wie ich Absicht und Publikum des Autors und seine Entscheidungen erkenne und wie ich darüber in einem Aufsatz unter Zeitdruck schreibe.‘ Vor dem Erstellen habe ich die Lernsprache auf Französisch gestellt.“*
@@ -128,4 +131,4 @@ Wenn Sie ebenfalls in einer Fremdsprache lernen, lesen Sie, wie [eine Bauingenie
 - **Üben Sie dann in der Sprache der Prüfung.** Ein zweites Thema auf Englisch macht aus Verständnis Sicherheit.
 - **Erklären Sie Wirkungen laut.** Zu sagen, warum eine Entscheidung funktioniert, ist genau das, was der Aufsatz prüft.
 
-Erstellen Sie diese Woche dasselbe Thema in Ihrer Muttersprache und auf Englisch, und vergleichen Sie, welche Erklärung zuerst ankommt.
+Wenn Sie die Voraussetzungen für LearningClarity erfüllen (mindestens 15 Jahre; bei 15- bis 17-Jährigen Zustimmung und Erlaubnis eines Elternteils oder gesetzlichen Vormunds vor der Anmeldung), erstellen Sie diese Woche dasselbe Thema in Ihrer Muttersprache und auf Englisch und vergleichen Sie, welche Erklärung zuerst ankommt.

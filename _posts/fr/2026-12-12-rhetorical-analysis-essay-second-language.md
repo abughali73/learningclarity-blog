@@ -2,6 +2,7 @@
 title: "Étudier dans une autre langue : le carnet d'analyse rhétorique d'Andre"
 description: "Andre analysait un discours en français sans peine, mais bloquait sur une analyse rhétorique en anglais. Son carnet raconte ses quatre semaines de progrès."
 date: 2026-12-12 08:58:33 +0200
+last_modified_at: 2026-12-26 19:27:03 +0200
 lang: fr
 ref: rhetorical-analysis-essay-second-language
 capability: languages
@@ -76,6 +77,8 @@ Andre a 17 ans. Il y a deux ans, il a quitté Port-au-Prince pour Boston ; là-b
 
 Des vidéos de grammaire n'y changeraient rien, pas plus que relire le manuel. Son problème n'était pas le vocabulaire : l'idée ne lui était jamais parvenue en anglais. Alors il a ouvert un carnet.
 
+Avant de s'inscrire à LearningClarity, Andre a lu les [conditions d'utilisation](https://www.learningclarity.ai/termsofservice/) avec sa mère, qui les a acceptées avec lui et lui a donné l'autorisation de s'inscrire et d'utiliser le service.
+
 ## Jour 1 : l'analyse rhétorique, d'abord en français
 
 *« Ce soir, j'ai décrit ma situation telle quelle : "J'ai 17 ans et je suis en cours d'anglais avancé. Apprends-moi l'analyse rhétorique : comment repérer le but et le public de l'auteur, ses choix, et comment les analyser dans un essai chronométré." Avant de créer le sujet, j'ai mis la langue d'apprentissage sur le français. »*
@@ -128,4 +131,4 @@ Si vous aussi étudiez dans une autre langue, découvrez comment [une étudiante
 - **Puis entraînez-vous dans la langue de l'examen.** Un second sujet en anglais transforme la compréhension en aisance.
 - **Expliquez les effets à voix haute.** Dire pourquoi un choix fonctionne, c'est exactement ce que l'essai évalue.
 
-Cette semaine, créez le même sujet dans votre langue maternelle et en anglais, et voyez quelle explication vous parle en premier.
+Si vous remplissez les conditions d’accès à LearningClarity (15 ans au minimum ; de 15 à 17 ans, accord et autorisation du parent ou tuteur légal avant l’inscription), créez cette semaine le même sujet dans votre langue maternelle et en anglais, et voyez quelle explication vous parle en premier.

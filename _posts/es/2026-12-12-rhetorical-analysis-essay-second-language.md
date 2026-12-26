@@ -2,6 +2,7 @@
 title: "Estudiar en otro idioma: el cuaderno de Andre y su análisis retórico"
 description: "Andre analizaba discursos en francés sin problema, pero se bloqueaba ante un análisis retórico en inglés. Su cuaderno muestra cómo cambió eso en cuatro semanas."
 date: 2026-12-12 08:58:33 +0200
+last_modified_at: 2026-12-26 19:27:03 +0200
 lang: es
 ref: rhetorical-analysis-essay-second-language
 capability: languages
@@ -76,6 +77,8 @@ Andre tiene 17 años. Hace dos se mudó de Puerto Príncipe a Boston; allí hab�
 
 Los vídeos de gramática no lo iban a arreglar, ni releer el libro de texto. Su problema no era el vocabulario: la idea nunca le había llegado en inglés. Así que empezó un cuaderno.
 
+Antes de registrarse en LearningClarity, Andre revisó con su madre las [condiciones de servicio](https://www.learningclarity.ai/termsofservice/); ella las aceptó con él y le dio permiso para registrarse y utilizar el servicio.
+
 ## Día 1: el análisis retórico, primero en francés
 
 *«Esta noche escribí mi situación tal cual: "Tengo 17 años y estudio inglés avanzado. Enséñame análisis retórico: cómo identificar el propósito y el público del autor, las decisiones que toma y cómo escribir sobre ellas en un ensayo cronometrado". Antes de crear el tema, cambié el idioma de aprendizaje a francés.»*
@@ -128,4 +131,4 @@ Si tú también estudias en otro idioma, lee cómo [una estudiante de ingenierí
 - **Después practica en el idioma del examen.** Un segundo tema en inglés convierte la comprensión en soltura.
 - **Explica los efectos en voz alta.** Decir por qué funciona una decisión es justo lo que evalúa el ensayo.
 
-Crea esta semana el mismo tema en tu lengua materna y en inglés, y comprueba qué explicación te llega antes.
+Si cumples los requisitos de LearningClarity (al menos 15 años; de 15 a 17, acuerdo y permiso del padre, madre o tutor legal antes del registro), crea esta semana el mismo tema en tu lengua materna y en inglés, y comprueba qué explicación te llega antes.
