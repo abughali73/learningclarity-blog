@@ -74,3 +74,5 @@ She also compares the practice draft with each individual fact in the fictional 
 If you are preparing for a new role, read our [graduate interview practice story](/en/2026/12/graduate-interview-practice-out-loud/) for another way to rehearse an explanation. The [learning for work guide](https://www.learningclarity.ai/help/learning-for-work/) explains how to divide an adult learning goal into short sessions.
 
 Try one specific skill today. Use fictional or permitted public material, respect employer confidentiality, and read the [Terms](https://www.learningclarity.ai/termsofservice/) before creating an account. LearningClarity helps you learn; you remain responsible for the work you do.
+
+Explore [LearningClarity for young professionals](https://www.learningclarity.ai/for/young-professionals/) for other career learning ideas.
