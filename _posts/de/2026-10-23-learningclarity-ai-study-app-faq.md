@@ -2,7 +2,7 @@
 title: "FAQ zur Lernplattform Learning Clarity: Ihre Fragen beantwortet"
 description: "FAQ zur Lernplattform Learning Clarity: Kosten und Tarife, Datei-Uploads, Sprachen, Datenschutz, Podcasts, Zertifikate und über 60 weitere Antworten."
 date: 2026-10-23 18:06:25 +0300
-last_modified_at: 2026-12-26 18:15:00 +0200
+last_modified_at: 2026-12-26 18:54:17 +0200
 lang: de
 ref: learningclarity-ai-study-app-faq
 capability: faq
@@ -84,7 +84,7 @@ faq:
     a: "Audio- und Videodateien können nicht hochgeladen werden. Wählen Sie Aus einem YouTube-Video für öffentliche Lernvideos mit gesprochenen Erklärungen von 2 bis 60 Minuten. Private, Live-, altersbeschränkte und reine Musikvideos sind nicht möglich. Verwenden Sie sonst Folien, Notizen oder ein Transkript. [Erstes Thema erstellen](https://www.learningclarity.ai/help/create-topic/)."
   - group: "Themen erstellen und Material hochladen"
     q: "Warum ist der Upload meiner PDF-Datei fehlgeschlagen?"
-    a: "Die häufigsten Ursachen sind eine eingescannte PDF ohne Textebene (wenn Sie den Text nicht markieren können, kann die App ihn nicht lesen), eine passwortgeschützte PDF oder eine Datei über der Größenbegrenzung. Heben Sie den Schutz auf, verwenden Sie eine textbasierte Version oder teilen Sie umfangreiches Material auf kleinere Themen auf."
+    a: "Im Web wird Text in gescannten PDFs erkannt; blasse, handschriftliche oder niedrig aufgelöste Seiten benötigen eventuell eine klarere oder die ursprüngliche Kopie. Handy-Apps und Organisationskonten haben die neue Scanverarbeitung noch nicht. Passwortgeschützte oder zu große Dateien können ebenfalls scheitern: Heben Sie den Schutz auf, wenn Sie dazu berechtigt sind, oder teilen Sie das Material. [Aktueller Upload-Leitfaden](https://www.learningclarity.ai/help/own-notes/)."
   - group: "Themen erstellen und Material hochladen"
     q: "Kann ich mit Code, Mathematik oder technischer Dokumentation lernen?"
     a: "Ja. Technische Themen erhalten durchgerechnete Beispiele, Diagramme und Hinweiskästen, und mathematische Aufgabenblätter können Sie als PDF oder Bild hochladen, damit die Fragen Ihrem Aufgabentyp folgen. Exportieren Sie Dokumentationsseiten als PDF; Repositorys und Website-Links können nicht direkt gelesen werden. [Code und technisches Material](https://www.learningclarity.ai/help/technical-material/)."
