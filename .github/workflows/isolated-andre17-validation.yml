@@ -1,0 +1,57 @@
+name: Isolated Andre17 age correction verification
+on:
+  push:
+    branches: [test/andre17-consent-20261226]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: 4221fc2c2c6d6d93a8d7e019646420a3caeadb60
+          persist-credentials: false
+      - name: Native legacy correction age and structural check
+        run: |
+          test "$(git rev-parse HEAD)" = 4221fc2c2c6d6d93a8d7e019646420a3caeadb60
+          python3 -m pip install pyyaml
+          python3 tools/test_age_eligibility.py
+          PYTHONPATH=tools python3 - <<'PY'
+          from check_post import ROOT, load, LANGS, check_age_eligibility, main
+          name='2026-12-12-rhetorical-analysis-essay-second-language.md'
+          for l in LANGS:
+            fm,body=load(ROOT/'_posts'/l/name)
+            assert not check_age_eligibility(fm,body,l),(l,check_age_eligibility(fm,body,l))
+            assert 'https://www.learningclarity.ai/termsofservice/' in body
+            assert str(fm['last_modified_at']).startswith('2026-12-26')
+          # Legacy corrections are not a new audience/intent; structural and age
+          # checks remain applicable, current new-post rotation doesn't.
+          assert main(name, editorial=False)==0
+          PY
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
+      - name: Production Jekyll preview and all five locale renders
+        run: |
+          gem install github-pages --no-document
+          JEKYLL_ENV=production jekyll build --trace
+          PYTHONPATH=tools python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          from editorial import ROOT, read_post
+          from verify_live_post import BASE, LANGS, check_page
+          s=Path('_site'); slug='rhetorical-analysis-essay-second-language'
+          urls={l:f'{BASE}/{l}/2026/12/{slug}/' for l in LANGS}
+          entries={n.findtext('{*}loc'):n.findtext('{*}lastmod') for n in ET.parse(s/'sitemap.xml').getroot().findall('{*}url')}
+          for l,url in urls.items():
+            fm,body=read_post(ROOT/'_posts'/l/f'2026-12-12-{slug}.md')
+            html=(s/l/'2026/12'/slug/'index.html').read_text()
+            assert not check_page(html,url,fm,urls),(url,check_page(html,url,fm,urls))
+            assert entries[url].startswith('2026-12-26')
+            assert 'https://www.learningclarity.ai/termsofservice/' in html
+            for i in [fm['hero_image']]+fm['scenes']:
+              assert (s/i['src'].lstrip('/')).is_file()
+            print('PASS',l,url,entries[url])
+          PY
