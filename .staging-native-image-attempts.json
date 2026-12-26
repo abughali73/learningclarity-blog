@@ -104,6 +104,10 @@
     {
       "src": "/assets/img/posts/plan-first-tutoring-session-quiz-scene-4.webp",
       "status": "validated"
+    },
+    {
+      "src": "/assets/img/posts/verify-ai-meeting-summaries-cinematic.webp",
+      "status": "attempt_reserved"
     }
   ]
 }
