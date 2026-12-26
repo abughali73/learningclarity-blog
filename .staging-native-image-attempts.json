@@ -52,6 +52,10 @@
     {
       "src": "/assets/img/posts/learn-project-status-updates-scene-1.webp",
       "status": "validated"
+    },
+    {
+      "src": "/assets/img/posts/learn-project-status-updates-scene-2.webp",
+      "status": "attempt_reserved"
     }
   ]
 }
