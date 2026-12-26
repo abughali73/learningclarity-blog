@@ -96,7 +96,7 @@ def check_age_eligibility(fm, body, lang):
     return problems
 
 
-def main(name):
+def main(name, editorial=False):
     problems = []
     posts = {}
     for lang in LANGS:
@@ -143,8 +143,6 @@ def main(name):
                 p(f"ad item {item.get('title')!r}: needs 2 bullets under 60 characters")
         if not ad.get("eyebrow") or len(ad.get("eyebrow", "")) > 36:
             p("ad.eyebrow is needed and must be 36 characters or fewer (it is the card label on the home and search pages)")
-        if re.search(r"(?i)\bAI study app\b", (fm.get("title", "") + " " + fm.get("description", "") + " " + body)):
-            p('say "study platform", not "AI study app"')
         if re.search(r"adsbygoogle|googlesyndication", body):
             p("remove the ad code from the body; the layouts place ads")
         if ad.get("color") not in ("blue", "purple", "pink", "orange"):
@@ -176,6 +174,9 @@ def main(name):
                 p(f"{src} must be under /assets/img/posts/")
             if src and not src.endswith(".webp"):
                 p(f"{src} must end in .webp")
+    if editorial:
+        from editorial import validate
+        problems += validate(name, posts)
     # story library: the idea must exist, be writable, and not be used by another post
     lib_path = ROOT / "_data" / "story_library.yml"
     en = posts.get("en", ({}, ""))[0]
@@ -293,6 +294,6 @@ def check_feature_update(posts):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
+    if len(sys.argv) not in (2, 3) or (len(sys.argv) == 3 and sys.argv[2] != "--editorial"):
         sys.exit(__doc__)
-    sys.exit(main(Path(sys.argv[1]).name))
+    sys.exit(main(Path(sys.argv[1]).name, editorial=len(sys.argv) == 3))
