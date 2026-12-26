@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Open-book exam. So why does it still feel hard?"
+    points: ["Notes are allowed, time is not", "Searching eats the clock", "Questions ask you to apply, not find"]
+    alt: "A young woman sorting lecture pages and coloured tabs at a library desk, with the words: Open-book exam. So why does it still feel hard?"
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Practise applying ideas before you open the book."
+    points: ["Create a topic from your own notes", "Quiz Mode: open-ended practice questions", "Exam Mode: a timed mock session"]
+    alt: "A young woman comparing two course folders while drafting a short answer on paper, with the words: Practise applying ideas before you open the book."
+  - art: scene-4
+    kicker: "What you get"
+    headline: "Know where to look, and why the idea applies."
+    points: ["Practice results show what to revisit", "A tighter index after every mock", "A free first week to try it"]
+    alt: "A young woman marking a page with a coloured tab beside a stack of course folders, with the words: Know where to look, and why the idea applies."
