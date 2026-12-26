@@ -1,0 +1,92 @@
+name: Native growth integrated draft validation
+on:
+  push:
+    branches: [test/native-growth-integrated-20261226]
+    paths: ['.github/workflows/test-native-growth-integrated.yml']
+permissions:
+  contents: read
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: 8aabdae4d0ee1f328f270047f89ccbe9552893ad
+          fetch-depth: 1
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: python3 -m pip install pyyaml beautifulsoup4 playwright
+      - name: Native source contracts and local mocked scripts
+        run: |
+          python3 tools/check_growth.py
+          python3 tools/test_age_eligibility.py
+          python3 tools/test_editorial.py
+          node tools/test_blog_measurement.cjs
+          node --test tools/marketing/newsletter.test.ts
+          python3 tools/marketing/draft_distribution.py > /tmp/lc-distribution-review.md
+          python3 - <<'PY'
+          import json,yaml
+          from pathlib import Path
+          assert yaml.safe_load(Path('_config.yml').read_text())['measurement_collection'] is False
+          assert json.loads(Path('_data/growth_cta.json').read_text())['enabled'] is False
+          s=Path('supabase/functions/blog-measure-session/index.ts').read_text()
+          assert s.index('body.action==="forget"') < s.index('BLOG_MEASUREMENT_COLLECTION_DISABLED') < s.index('rpc("blog_measure_session"')
+          assert 'BLOG_MEASUREMENT_COLLECTION_DISABLED")!=="false"' in s
+          print('PASS staged default denial and independent erase branch')
+          PY
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - run: deno check supabase/functions/blog-subscribe/index.ts supabase/functions/blog-notify/index.ts supabase/functions/blog-preferences/index.ts supabase/functions/blog-institutional-inquiry/index.ts supabase/functions/blog-measure-session/index.ts
+      - run: PGPASSWORD=postgres psql -h 127.0.0.1 -U postgres -d postgres -f tools/marketing/newsletter-db.test.sql
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
+      - run: gem install github-pages --no-document
+      - name: Production Jekyll build with both rollout gates disabled
+        run: JEKYLL_ENV=production jekyll build --trace
+      - run: python3 -m playwright install chromium
+      - name: Actual disabled site HTML, newsletter, measurement erase and visual tests
+        run: |
+          python3 -m http.server 8766 --bind 127.0.0.1 --directory _site > /tmp/lc-default-server.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true' EXIT
+          for i in $(seq 1 30); do if curl --fail -s http://127.0.0.1:8766/ >/dev/null; then break; fi; sleep 1; done
+          python3 tools/marketing/test_integrated_blog.py --site _site --base http://127.0.0.1:8766 --screenshots /tmp/lc-integrated-screens
+          python3 tools/marketing/test_newsletter_browser.py
+      - name: Separate temporary enabled fixture (mocked API only)
+        run: |
+          cp _data/growth_cta.json /tmp/lc-original-cta.json
+          trap 'cp /tmp/lc-original-cta.json _data/growth_cta.json' EXIT
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path('_data/growth_cta.json')
+          data=json.loads(p.read_text());data['enabled']=True;p.write_text(json.dumps(data)+'\n')
+          PY
+          printf 'measurement_collection: true\n' > /tmp/lc-enabled-overrides.yml
+          JEKYLL_ENV=production jekyll build --trace --config _config.yml,/tmp/lc-enabled-overrides.yml --destination /tmp/lc-enabled-site
+          cp /tmp/lc-original-cta.json _data/growth_cta.json
+          python3 -m http.server 8767 --bind 127.0.0.1 --directory /tmp/lc-enabled-site > /tmp/lc-enabled-server.log 2>&1 &
+          server=$!
+          trap 'kill "$server" 2>/dev/null || true; cp /tmp/lc-original-cta.json _data/growth_cta.json' EXIT
+          for i in $(seq 1 30); do if curl --fail -s http://127.0.0.1:8767/ >/dev/null; then break; fi; sleep 1; done
+          python3 tools/marketing/test_integrated_blog.py --site /tmp/lc-enabled-site --base http://127.0.0.1:8767 --enabled
+          git diff --exit-code -- _data/growth_cta.json _config.yml
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-integrated-visual-preview
+          path: /tmp/lc-integrated-screens
+          if-no-files-found: ignore
