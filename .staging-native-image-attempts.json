@@ -140,6 +140,10 @@
     {
       "src": "/assets/img/posts/open-book-university-exam-scene-3.webp",
       "status": "validated"
+    },
+    {
+      "src": "/assets/img/posts/open-book-university-exam-scene-4.webp",
+      "status": "attempt_reserved"
     }
   ]
 }
