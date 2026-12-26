@@ -57,7 +57,7 @@
 {% assign measurement_8 = 'Mesure indisponible.' %}
 {% endcase %}
 <section id="lc-blog-measurement" hidden aria-labelledby="lc-blog-measurement-title"
-  data-article="{{ page.ref | escape }}" data-locale="{{ mlang | escape }}"
+  data-enabled="{{ site.measurement_collection | default: false }}" data-article="{{ page.ref | escape }}" data-locale="{{ mlang | escape }}"
   data-endpoint="{{ site.subscribe.endpoint }}/blog-measure-session"
   data-on="{{ measurement_5 | escape }}" data-off="{{ measurement_6 | escape }}"
   data-erasing="{{ measurement_7 | escape }}" data-unavailable="{{ measurement_8 | escape }}">

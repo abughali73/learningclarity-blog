@@ -166,3 +166,6 @@ exclude:
   - package.json
   - package-lock.json
   - node_modules
+
+# Optional first-party analytics; disable collection without removing the withdrawal control.
+measurement_collection: true

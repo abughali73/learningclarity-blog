@@ -5,12 +5,12 @@
   if (!el) return;
   var KEY="lc.blog.measurement.v1", AGE=24*60*60*1000;
   var article=el.dataset.article, locale=el.dataset.locale, endpoint=el.dataset.endpoint;
-  var eligible=new Set(["homeschool-weekly-learning-portfolio","maths-revision-equation-error-log",
+  var eligible=el.dataset.enabled==='true' && new Set(["homeschool-weekly-learning-portfolio","maths-revision-equation-error-log",
     "learn-project-status-updates","help-teen-after-practice-quiz","plan-first-tutoring-session-quiz",
     "verify-ai-meeting-summaries","open-book-university-exam"]).has(article);
   var allow=el.querySelector("[data-allow]"), decline=el.querySelector("[data-decline]"), revoke=el.querySelector("[data-revoke]");
   var prompt=el.querySelector("[data-prompt]"), status=el.querySelector("[data-status]"), change=el.querySelector("[data-change]");
-  var gpc=navigator.globalPrivacyControl===true || navigator.globalPrivacyControl==="1";
+  var gpc=navigator.globalPrivacyControl===true || navigator.globalPrivacyControl==="1" || navigator.globalPrivacyControl===1;
   var current=null, inFlight=Promise.resolve();
   function save(v) { try { sessionStorage.setItem(KEY,JSON.stringify(v)); return true; } catch(_) {return false;} }
   function read() {
