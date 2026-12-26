@@ -37,7 +37,7 @@ hero_image:
 scenes:
   - src: /assets/img/posts/rhetorical-analysis-essay-second-language-scene-1.webp
     alt: "Andre mira una consigna proyectada en clase, con el bolígrafo quieto sobre una hoja en blanco"
-    caption: "Lunes, 14:15: dos palabras que no lograba descifrar."
+    caption: "El lunes a las 14:15: dos palabras que no lograba descifrar."
     prompt: "Over-the-shoulder shot from behind Andre, a fictional 17-year-old Haitian-American high school student with dark brown skin, short black twists, wearing a navy hoodie with mustard-yellow stripes on the sleeves, sitting at a classroom desk on a Monday afternoon, pen frozen above a blank lined page. In soft focus at the front of the room, a projector throws a pale rectangle of light with no readable text onto a whiteboard, and a fictional teacher in her forties with auburn hair and a green cardigan stands beside it. Cool afternoon daylight from the side windows, classmates blurred. Mood: stuck, quietly anxious."
   - src: /assets/img/posts/rhetorical-analysis-essay-second-language-scene-2.webp
     alt: "Andre en la mesa de la cocina por la noche, escribiendo en su portátil junto a un cuaderno abierto"

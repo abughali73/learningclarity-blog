@@ -37,7 +37,7 @@ hero_image:
 scenes:
   - src: /assets/img/posts/rhetorical-analysis-essay-second-language-scene-1.webp
     alt: "Andre staring at a projected prompt in his English class, pen frozen above a blank page"
-    caption: "Monday, 2:15 p.m.: two words he couldn't unlock."
+    caption: "Monday at 2:15 p.m.: two words he couldn't unlock."
     prompt: "Over-the-shoulder shot from behind Andre, a fictional 17-year-old Haitian-American high school student with dark brown skin, short black twists, wearing a navy hoodie with mustard-yellow stripes on the sleeves, sitting at a classroom desk on a Monday afternoon, pen frozen above a blank lined page. In soft focus at the front of the room, a projector throws a pale rectangle of light with no readable text onto a whiteboard, and a fictional teacher in her forties with auburn hair and a green cardigan stands beside it. Cool afternoon daylight from the side windows, classmates blurred. Mood: stuck, quietly anxious."
   - src: /assets/img/posts/rhetorical-analysis-essay-second-language-scene-2.webp
     alt: "Andre at his kitchen table at night, typing on a laptop beside an open notebook"
