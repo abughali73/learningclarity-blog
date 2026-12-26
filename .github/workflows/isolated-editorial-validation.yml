@@ -1,0 +1,45 @@
+name: Isolated Claude-blog editorial validation
+on:
+  push:
+    branches: [test/claude-blog-discovery-20261226]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: 67c5692ec31b04c2f3474919631ee8609bdd0318
+          persist-credentials: false
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
+      - name: Unit tests and actual repository plan
+        run: |
+          test "$(git rev-parse HEAD)" = 67c5692ec31b04c2f3474919631ee8609bdd0318
+          python3 -m pip install pyyaml
+          python3 -m unittest discover -s tools -p test_editorial.py -v
+          python3 -m unittest discover -s tools -p test_age_eligibility.py -v
+          python3 tools/editorial.py plan
+      - name: Production build
+        run: |
+          gem install github-pages --no-document
+          JEKYLL_ENV=production jekyll build --trace
+      - name: Check actual generated output through publication verifier
+        run: |
+          PYTHONPATH=tools python3 - <<'PY'
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          from verify_live_post import check
+          root=Path('_site')
+          def fetch(url,image=False):
+            path=root/urlsplit(url).path.lstrip('/')
+            if path.is_dir(): path=path/'index.html'
+            if image: return path.is_file() and path.stat().st_size>32
+            return path.read_text(encoding='utf8')
+          failures=check('2026-12-24-affordable-tutoring-alternative-two-kids.md',fetch=fetch)
+          assert not failures,failures
+          print('PASS: generated five locales, sitemap, recent feeds, expected image references and files')
+          PY
