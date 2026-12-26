@@ -2,6 +2,7 @@
 title: "Suscripción a plataforma de estudio con IA: planes nuevos"
 description: "La suscripción de nuestra plataforma de estudio con IA empieza con una semana gratis, planes desde 3,99 $ al mes, medidor de uso y recargas. Elige tu plan."
 date: 2026-11-11 09:00:00 +0200
+last_modified_at: 2026-12-26 18:15:00 +0200
 lang: es
 ref: ai-study-platform-subscription-plans
 capability: subscription
@@ -55,7 +56,7 @@ faq:
   - q: "¿Puedo probar LearningClarity gratis?"
     a: "Sí. Al registrarte tienes una semana de uso gratuito con un uso razonable incluido, para probar la plataforma antes de elegir un plan."
   - q: "¿Qué pasa si necesito más uso en un mes?"
-    a: "Puedes pasarte a un plan mayor o comprar una recarga de 4,99 $ que añade el equivalente al uso de un plan Bronze. Puedes comprar varias a la vez y se cobran una sola vez, no cada mes. Las recargas están disponibles solo para suscriptores de Bronze, Silver o Gold."
+    a: "Con un plan activo, puedes subir de plan o comprar uso adicional por 1,99 $ en un pago único, no mensual. Consulta la pantalla de compra para saber la cantidad incluida. [Planes y uso](https://www.learningclarity.ai/help/credits/)."
 ---
 Hoy presentamos la **suscripción a la plataforma de estudio con IA** de LearningClarity. Muchos usuarios nos contaron que estudian un poco casi todos los días y que prefieren un precio mensual pequeño y previsible a estar pendientes del saldo de créditos.
 
@@ -90,7 +91,7 @@ Tres semanas antes del examen, Ingrid mira el medidor un domingo por la noche: 7
 
 ## Si necesitas más: recarga o mejora de plan
 
-**Compra una recarga (top-up).** Por **4,99 $**, una recarga añade el equivalente al uso de un plan Bronze. Puedes comprar varias a la vez y cada compra se cobra una sola vez, no cada mes. Las recargas solo están disponibles con una suscripción activa a Bronze, Silver o Gold, no durante la semana gratis. Ingrid compra una para su semana de examen.
+**Compra uso adicional.** La ayuda actual indica un pago único de **1,99 $** para añadir uso con un plan activo. Consulta la pantalla de compra para saber la cantidad incluida. Ingrid compra uso adicional para su semana de examen.
 
 **Pasa a un plan mayor.** Si estudiar a fondo se convierte en tu rutina, Silver y Gold te dan mucho más margen cada mes.
 
@@ -102,7 +103,7 @@ Tres semanas antes del examen, Ingrid mira el medidor un domingo por la noche: 7
 | Bronze | 1× (base) | 3,99 $ | 45,99 $ |
 | Silver | 3× Bronze | 11,99 $ | 136,99 $ |
 | Gold | 8× Bronze | 31,99 $ | 363,99 $ |
-| Recarga (solo suscriptores, pago único) | +1× Bronze | 4,99 $ cada una | No aplica |
+| Uso adicional (solo suscriptores, pago único) | Se indica al comprar | 1,99 $ | No aplica |
 
 En todos los planes, pagar al año cuesta menos que doce pagos mensuales.
 
