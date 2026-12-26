@@ -1,0 +1,74 @@
+{
+  "university": {
+    "en": {
+      "title": "Open-book exam: one-question rehearsal sheet",
+      "intro": "Use this sheet with a practice question before your exam. Check your university’s permitted materials, time limit and AI rules first. The goal is to practise reasoning and locating evidence, not to predict your grade.",
+      "checklist": [
+        "Write the question’s command verb (compare, explain or evaluate) and what your answer must demonstrate.",
+        "Create an index entry: concept | why it matters | limitation | page or file reference.",
+        "Attempt the question without notes; then verify the concept and supporting evidence in permitted materials.",
+        "Rehearse under the actual time and resource limits. Use AI only during preparation unless explicitly permitted in the exam.",
+        "Classify the error: wrong concept, slow lookup, misread question or weak justification. Change one thing and retry."
+      ],
+      "example": "Fictional example: Mireya, 22, has one practice question about two student clubs competing for one timetable slot. She chooses opportunity cost, finds the relevant definition in week 3, page 12, and explains what benefit she would forgo by selecting one club. If she wrote only that the club had already spent money, she would correct the distinction between opportunity cost and sunk cost before trying a new case.",
+      "blank_prompt": "Question: __ | Command verb: __ | Concept: __ | Why it applies: __ | Evidence location: __ | Limitation: __ | My unaided answer: __ | What I corrected: __ | Next practice task: __",
+      "cta_label": "Practise one open-book question"
+    },
+    "ar": {
+      "title": "ورقة تدريب على سؤال واحد في امتحان الكتاب المفتوح",
+      "intro": "استخدم هذه الورقة مع سؤال تدريبي قبل الامتحان. تحقق أولًا من المراجع المسموح بها والمدة وقواعد استخدام الذكاء الاصطناعي في جامعتك. الهدف هو التدرب على التحليل والوصول إلى الدليل، وليس توقع الدرجة.",
+      "checklist": [
+        "حدد فعل السؤال (قارن أو فسّر أو قيّم) وما الذي يجب أن تثبته إجابتك.",
+        "أعد مدخلًا في الفهرس: المفهوم | أهميته | حدوده | الصفحة أو الملف.",
+        "حاول الإجابة دون ملاحظات، ثم تحقق من المفهوم والدليل في المصادر المسموح بها.",
+        "تدرب ضمن الوقت والموارد المحددة في الامتحان. استخدم الذكاء الاصطناعي أثناء التحضير فقط، إلا إذا سُمح به صراحة في الامتحان.",
+        "صنّف الخطأ: مفهوم غير مناسب، بحث بطيء، سوء فهم السؤال أو تبرير ناقص. عدّل شيئًا واحدًا وأعد المحاولة."
+      ],
+      "example": "مثال خيالي: تتدرب ميرِيا، وهي طالبة تبلغ 22 عامًا، على سؤال عن ناديين طلابيين يتنافسان على موعد نشاط واحد. تختار مفهوم تكلفة الفرصة البديلة، وتجد تعريفه في الأسبوع الثالث، الصفحة 12، وتشرح المنفعة التي ستفقدها إن اختارت أحد الناديين. إذا خلطت بين ذلك ونفقة سابقة لا يمكن استردادها، فإنها توضح الفرق ثم تحاول تطبيق المفهوم على حالة جديدة.",
+      "blank_prompt": "السؤال: __ | فعل السؤال: __ | المفهوم: __ | سبب انطباقه: __ | موضع الدليل: __ | حدوده: __ | إجابتي دون مساعدة: __ | ما صححته: __ | مهمة التدريب التالية: __",
+      "cta_label": "تدرّب على سؤال واحد بالكتاب المفتوح"
+    },
+    "de": {
+      "title": "Open-Book-Prüfung: Übungsblatt für eine Frage",
+      "intro": "Nutzen Sie dieses Blatt vor der Prüfung mit einer Übungsaufgabe. Prüfen Sie zunächst die erlaubten Hilfsmittel, das Zeitlimit und die KI-Regeln Ihrer Hochschule. Ziel ist, Belege schnell zu finden und nachvollziehbar zu argumentieren, nicht eine Note vorherzusagen.",
+      "checklist": [
+        "Notieren Sie das Aufgabenverb (vergleichen, erklären oder beurteilen) und was Ihre Antwort zeigen muss.",
+        "Erstellen Sie einen Verzeichniseintrag: Begriff | Bedeutung | Grenze | Seite oder Dateiname.",
+        "Beantworten Sie die Frage zunächst ohne Notizen und überprüfen Sie anschließend Begriff und Beleg in erlaubten Unterlagen.",
+        "Üben Sie mit der tatsächlichen Zeit und den zugelassenen Hilfsmitteln. Verwenden Sie KI nur zur Vorbereitung, sofern sie nicht ausdrücklich auch in der Prüfung erlaubt ist.",
+        "Ordnen Sie den Fehler zu: falscher Begriff, langes Suchen, missverstandene Aufgabe oder schwache Begründung. Ändern Sie einen Punkt und versuchen Sie es noch einmal."
+      ],
+      "example": "Fiktives Beispiel: Mireya, 22 Jahre alt, übt eine Frage über zwei Hochschulvereine, die denselben Termin möchten. Sie wählt Opportunitätskosten, findet die Definition in Vorlesung 3 auf Seite 12 und erläutert, auf welchen Nutzen sie bei der Wahl eines Vereins verzichten würde. Falls sie stattdessen nur bereits entstandene Ausgaben nennt, klärt sie den Unterschied zu versunkenen Kosten und versucht danach einen anderen Fall.",
+      "blank_prompt": "Aufgabe: __ | Aufgabenverb: __ | Begriff: __ | Warum er passt: __ | Fundstelle: __ | Einschränkung: __ | Meine eigene Antwort: __ | Korrektur: __ | Nächste Übungsaufgabe: __",
+      "cta_label": "Eine Open-Book-Aufgabe üben"
+    },
+    "es": {
+      "title": "Examen con libro abierto: hoja para ensayar una pregunta",
+      "intro": "Usa esta hoja con una pregunta de práctica antes del examen. Comprueba primero los materiales permitidos, el tiempo y las reglas sobre IA de tu universidad. El objetivo es practicar cómo razonar y encontrar pruebas, no predecir tu nota.",
+      "checklist": [
+        "Anota el verbo de la consigna (compara, explica o evalúa) y qué debe demostrar tu respuesta.",
+        "Crea una entrada del índice: concepto | utilidad | límite | página o archivo.",
+        "Responde primero sin apuntes y después comprueba el concepto y las pruebas en los materiales autorizados.",
+        "Ensaya con el tiempo y los recursos reales. Usa IA solo para prepararte, salvo autorización expresa durante el examen.",
+        "Clasifica el error: concepto incorrecto, búsqueda lenta, consigna mal entendida o justificación débil. Cambia algo y vuelve a intentarlo."
+      ],
+      "example": "Ejemplo ficticio: Mireya, de 22 años, practica una pregunta sobre dos asociaciones universitarias que quieren la misma franja horaria. Elige el coste de oportunidad, encuentra la definición en el tema 3, página 12, y explica a qué beneficio renunciaría si escogiera una asociación. Si se limita a mencionar un gasto anterior que no puede recuperar, corrige la diferencia con el coste hundido y prueba otro caso.",
+      "blank_prompt": "Pregunta: __ | Verbo de la consigna: __ | Concepto: __ | Por qué se aplica: __ | Ubicación de la prueba: __ | Limitación: __ | Mi respuesta sin ayuda: __ | Qué corregí: __ | Próxima tarea: __",
+      "cta_label": "Practica una pregunta con libro abierto"
+    },
+    "fr": {
+      "title": "Examen à livre ouvert : fiche pour s’entraîner sur une question",
+      "intro": "Utilisez cette fiche avec une question d’entraînement avant l’épreuve. Vérifiez d’abord les documents autorisés, la durée et les règles relatives à l’IA de votre université. Le but est de vous exercer à raisonner et à trouver les éléments pertinents, non de prédire une note.",
+      "checklist": [
+        "Notez le verbe de consigne (comparer, expliquer ou évaluer) et ce que votre réponse doit démontrer.",
+        "Créez une entrée d’index : notion | utilité | limite | page ou fichier.",
+        "Répondez d’abord sans notes, puis vérifiez la notion et les éléments justificatifs dans les documents autorisés.",
+        "Simulez les conditions réelles de durée et de ressources. Utilisez l’IA uniquement pour la préparation, sauf autorisation expresse à l’examen.",
+        "Identifiez l’erreur : notion inadéquate, recherche lente, consigne mal comprise ou justification insuffisante. Corrigez un point et recommencez."
+      ],
+      "example": "Exemple fictif : Mireya, 22 ans, s’exerce sur un cas où deux associations universitaires souhaitent le même créneau. Elle choisit le coût d’opportunité, retrouve sa définition au cours 3, page 12, et explique à quel bénéfice elle renoncerait en sélectionnant une association. Si elle ne cite qu’une dépense passée impossible à récupérer, elle clarifie la distinction avec un coût irrécupérable avant d’essayer un autre cas.",
+      "blank_prompt": "Question : __ | Verbe de consigne : __ | Notion : __ | Pourquoi elle s’applique : __ | Référence : __ | Limite : __ | Ma réponse sans aide : __ | Correction : __ | Prochain exercice : __",
+      "cta_label": "S’entraîner sur une question à livre ouvert"
+    }
+  }
+}
