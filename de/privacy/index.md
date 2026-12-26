@@ -14,7 +14,7 @@ Diese Datenschutzerklärung gilt nur für den Learning Clarity Blog unter blog.l
 
 ## Kurz gesagt
 
-- Die einzige personenbezogene Angabe, die der Blog erhebt, ist **Ihre E-Mail-Adresse**, und zwar nur, wenn Sie sich für ein Abonnement entscheiden.
+- Wenn Sie den Blog abonnieren, erheben wir Ihre E-Mail-Adresse. Die optionale Messung ist eine separate Wahl und nutzt eine zufällige Sitzungs-ID, nicht Ihren Namen oder Ihre E-Mail-Adresse.
 - Wir speichern sie **sicher** und behandeln sie **streng vertraulich**.
 - Wir **verkaufen, vermieten oder teilen** Ihre E-Mail-Adresse **niemals** mit Dritten.
 - Sie können sich **jederzeit** mit einem Klick **abmelden**.
@@ -45,6 +45,10 @@ Wir behandeln Ihre E-Mail-Adresse streng vertraulich und geben sie an keine Drit
 ## Abmeldung und Löschung Ihrer Daten
 
 Jede E-Mail, die wir senden, enthält eine Schaltfläche **Abmelden**. Sobald Sie sich abmelden, schreiben wir Ihnen nicht mehr. Wir bewahren einen kurzen Vermerk über Ihre Abmeldung und etwaiges Feedback, das Sie uns freiwillig gegeben haben, auf, damit wir Sie nicht versehentlich erneut anschreiben. Wenn Sie möchten, dass wir Ihre E-Mail-Adresse vollständig löschen, schreiben Sie uns an die unten genannte Adresse, und wir löschen sie.
+
+## Optionale Blog-Messung
+
+Bei ausgewählten Ratgebern können Sie der Zählung Ihres Besuchs zustimmen. Erst nach Ihrer ausdrücklichen Einwilligung erzeugen wir eine zufällige Kennung im Sitzungsspeicher dieses Tabs (bis zu 24 Stunden) und senden Artikelreferenz, Sprache, grobe Quelle (Newsletter, Suche, direkt/unbekannt oder sonstige) und Kennung an unseren eigenen, bei Supabase betriebenen Messdienst. E-Mail-Adresse, vollständige Verweis-URL, Suchbegriffe, rohe Netzwerkadresse, Werbe-IDs oder Lerndaten werden hierfür nicht gesendet. Sitzungsdaten werden spätestens nach 120 Tagen gelöscht; nur befugte Beschäftigte sehen zusammengefasste Berichte. Die Messung dient nicht der Werbeprofilbildung und wird nicht mit Ihrem LearningClarity-Konto oder Newsletter-Abonnement verknüpft. Die App hat getrennte Analyse-Einstellungen. Eine Ablehnung schränkt Artikel, Links und Abonnement nicht ein. Über die Mess-Einstellungen können Sie die Zustimmung widerrufen und die Löschung beantragen, solange die Sitzungs-ID im Browser vorhanden ist; fehlgeschlagene Anfragen können erneut versucht werden. Global Privacy Control deaktiviert die optionale Messung.
 
 ## Werbung und Cookies
 

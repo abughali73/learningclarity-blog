@@ -14,7 +14,7 @@ This policy applies only to the Learning Clarity Blog at blog.learningclarity.ai
 
 ## In short
 
-- The only personal information the blog collects is **your email address**, and only if you choose to subscribe.
+- If you subscribe, we collect your email address. Optional measurement is a separate choice; it uses a random session identifier, not your name or email.
 - We store it **securely** and keep it **strictly confidential**.
 - We **never sell, rent or share** your email address with any third party.
 - You can **unsubscribe at any time** with one click.
@@ -45,6 +45,10 @@ We keep your email address strictly confidential and do not share it with any th
 ## Unsubscribing and deleting your data
 
 Every email we send has an **Unsubscribe** button. When you unsubscribe, we stop emailing you straight away. We keep a short record that you unsubscribed, and any feedback you chose to give us, so that we never contact you again by mistake. If you would like your email address deleted completely, write to us at the address below and we will delete it.
+
+## Optional blog measurement
+
+On selected guide articles, you may choose to let us count your visit. Only after you explicitly agree, we create a random identifier in this tab’s session storage (for up to 24 hours) and send one article reference, language, broad source (newsletter, search, direct/unknown or other) and the identifier to our first-party measurement service hosted by Supabase. We do not send your email, full referring URL, search terms, raw network address, advertising IDs or learning records for this measurement. The service keeps session-level observations for up to 120 days, then deletes them. Only authorized staff see aggregate reports. This is not advertising profiling and it is not linked to your LearningClarity account or newsletter subscription. The app has its own separate analytics choices. Refusing leaves all articles, links and subscription features available. Use the measurement control to withdraw and request deletion while the session identifier remains in your browser; if the request fails, you can retry. Global Privacy Control disables this optional measurement.
 
 ## Advertising and cookies
 

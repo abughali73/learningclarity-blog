@@ -14,7 +14,7 @@ Cette politique s'applique uniquement au blog Learning Clarity, à l'adresse blo
 
 ## En bref
 
-- La seule donnée personnelle que le blog collecte est **votre adresse e-mail**, et uniquement si vous choisissez de vous abonner.
+- Si vous vous abonnez, nous collectons votre adresse e-mail. La mesure facultative est un choix distinct et utilise un identifiant de session aléatoire, pas votre nom ni votre e-mail.
 - Nous la conservons **en toute sécurité** et la traitons de manière **strictement confidentielle**.
 - Nous ne **vendons, louons ni partageons jamais** votre adresse e-mail avec un tiers.
 - Vous pouvez **vous désabonner à tout moment** en un clic.
@@ -45,6 +45,10 @@ Nous traitons votre adresse e-mail de manière strictement confidentielle et ne 
 ## Vous désabonner et supprimer vos données
 
 Chaque e-mail que nous envoyons contient un bouton **Se désabonner**. Dès que vous vous désabonnez, nous cessons de vous écrire. Nous conservons une brève trace de votre désabonnement, ainsi que les commentaires que vous avez choisi de nous laisser, afin de ne jamais vous recontacter par erreur. Si vous souhaitez que votre adresse soit entièrement supprimée, écrivez-nous à l'adresse ci-dessous et nous la supprimerons.
+
+## Mesure facultative du blog
+
+Sur certains guides, vous pouvez autoriser le comptage de votre visite. Uniquement après votre accord explicite, nous créons un identifiant aléatoire dans le stockage de session de cet onglet (jusqu’à 24 heures) et transmettons la référence de l’article, la langue, la source générale (newsletter, recherche, direct/inconnu ou autre) et l’identifiant à notre propre service de mesure hébergé par Supabase. Nous ne transmettons ni e-mail, ni URL de provenance complète, ni termes de recherche, ni adresse réseau brute, ni identifiants publicitaires, ni données d’apprentissage pour cette mesure. Les observations de session sont supprimées au plus tard après 120 jours ; seul le personnel autorisé voit les rapports agrégés. Cette mesure ne crée pas de profil publicitaire et n’est pas associée à votre compte LearningClarity ni à votre abonnement à la newsletter. L’application propose ses propres choix d’analyse. Refuser ne limite pas l’accès aux articles, liens ni abonnements. Le contrôle de mesure permet de retirer votre accord et demander l’effacement tant que l’identifiant de session est présent dans votre navigateur ; vous pouvez réessayer en cas d’échec. Global Privacy Control désactive cette mesure facultative.
 
 ## Publicité et cookies
 

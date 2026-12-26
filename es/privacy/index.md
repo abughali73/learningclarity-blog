@@ -14,7 +14,7 @@ Esta política se aplica solo al blog de Learning Clarity, en blog.learningclari
 
 ## En resumen
 
-- El único dato personal que recoge el blog es **tu dirección de correo electrónico**, y solo si decides suscribirte.
+- Si te suscribes, recogemos tu correo electrónico. La medición opcional es una elección independiente y usa un identificador de sesión aleatorio, no tu nombre ni tu correo.
 - La guardamos **de forma segura** y la tratamos con **estricta confidencialidad**.
 - **Nunca vendemos, alquilamos ni compartimos** tu correo con terceros.
 - Puedes **darte de baja cuando quieras** con un solo clic.
@@ -45,6 +45,10 @@ Tratamos tu dirección de correo con estricta confidencialidad y no la compartim
 ## Darte de baja y borrar tus datos
 
 Cada correo que enviamos incluye un botón **Darse de baja**. Cuando te das de baja, dejamos de escribirte de inmediato. Conservamos un breve registro de tu baja, y de los comentarios que hayas querido dejarnos, para no volver a contactarte por error. Si quieres que borremos tu dirección por completo, escríbenos a la dirección de abajo y la eliminaremos.
+
+## Medición opcional del blog
+
+En determinadas guías puedes permitir que contemos tu visita. Solo después de tu consentimiento explícito creamos un identificador aleatorio en el almacenamiento de sesión de esta pestaña (hasta 24 horas) y enviamos la referencia del artículo, el idioma, el origen general (boletín, búsqueda, directo/desconocido u otro) y el identificador a nuestro servicio propio de medición alojado en Supabase. No enviamos tu correo, URL de referencia completa, búsquedas, dirección de red sin procesar, identificadores publicitarios ni datos de aprendizaje para esta medición. Las observaciones por sesión se eliminan en un máximo de 120 días; solo el personal autorizado ve informes agregados. No se crean perfiles publicitarios ni se vincula esta medición a tu cuenta de LearningClarity o suscripción al boletín. La aplicación tiene opciones de análisis independientes. Rechazarla no limita artículos, enlaces ni suscripciones. Puedes retirar el consentimiento y pedir el borrado desde el control de medición mientras el identificador siga en tu navegador; si falla, puedes volver a intentarlo. Global Privacy Control desactiva la medición opcional.
 
 ## Publicidad y cookies
 
