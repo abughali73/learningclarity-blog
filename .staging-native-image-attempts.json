@@ -1,0 +1,13 @@
+{
+  "approved_source": "4270d5f0c8844ded6e246ceac76610c389f9dd8d",
+  "max_calls": 35,
+  "model": "gpt-image-2.5-flare",
+  "size": "1536x1024",
+  "quality": "high",
+  "attempts": [
+    {
+      "src": "/assets/img/posts/homeschool-weekly-learning-portfolio-cinematic.webp",
+      "status": "attempt_reserved"
+    }
+  ]
+}
