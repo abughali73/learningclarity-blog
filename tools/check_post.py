@@ -96,7 +96,7 @@ def check_age_eligibility(fm, body, lang):
     return problems
 
 
-def main(name, editorial=False):
+def main(name, editorial=True):
     problems = []
     posts = {}
     for lang in LANGS:
@@ -174,7 +174,10 @@ def main(name, editorial=False):
                 p(f"{src} must be under /assets/img/posts/")
             if src and not src.endswith(".webp"):
                 p(f"{src} must end in .webp")
-    if editorial:
+    # Standard scheduled posts always use the current editorial gate, even if
+    # a legacy scheduler still calls the old one-argument command. Feature
+    # announcements have a separate existing workflow and validator.
+    if editorial and not (posts.get('en') and posts['en'][0].get('layout') == 'feature-update'):
         from editorial import validate
         problems += validate(name, posts)
     # story library: the idea must exist, be writable, and not be used by another post
@@ -296,4 +299,4 @@ def check_feature_update(posts):
 if __name__ == "__main__":
     if len(sys.argv) not in (2, 3) or (len(sys.argv) == 3 and sys.argv[2] != "--editorial"):
         sys.exit(__doc__)
-    sys.exit(main(Path(sys.argv[1]).name, editorial=len(sys.argv) == 3))
+    sys.exit(main(Path(sys.argv[1]).name))
