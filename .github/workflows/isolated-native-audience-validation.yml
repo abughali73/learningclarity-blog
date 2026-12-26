@@ -1,0 +1,79 @@
+name: Native audience batch source verification (isolated)
+on:
+  push:
+    branches: [test/native-audience-articles-20261226]
+permissions:
+  contents: read
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: 4270d5f0c8844ded6e246ceac76610c389f9dd8d
+          persist-credentials: false
+      - name: Sequential original checker with live URL checks
+        run: |
+          test "$(git rev-parse HEAD)" = 4270d5f0c8844ded6e246ceac76610c389f9dd8d
+          python3 -m pip install pyyaml
+          names="2026-12-26-homeschool-weekly-learning-portfolio.md 2026-12-26-maths-revision-equation-error-log.md 2026-12-26-learn-project-status-updates.md 2026-12-26-help-teen-after-practice-quiz.md 2026-12-26-plan-first-tutoring-session-quiz.md 2026-12-26-verify-ai-meeting-summaries.md 2026-12-26-open-book-university-exam.md"
+          # Remove all draft source files temporarily; restore only the next
+          # complete five-language article, so rotation is tested natively.
+          for name in $names; do for l in en ar es fr de; do rm "_posts/$l/$name"; done; done
+          for name in $names; do
+            python3 tools/editorial.py plan
+            for l in en ar es fr de; do git restore --source=HEAD -- "_posts/$l/$name"; done
+            # Transport errors may be transient. Retry the exact same original
+            # checker up to two times, never suppress a nonzero final result.
+            ok=0
+            for attempt in 1 2 3; do
+              if python3 tools/check_post.py "$name" --editorial; then ok=1; break; fi
+              sleep 8
+            done
+            test "$ok" = 1
+          done
+          git diff --exit-code
+          PYTHONPATH=tools python3 - <<'PY'
+          from editorial import ROOT, read_post
+          from pathlib import Path
+          names='2026-12-26-homeschool-weekly-learning-portfolio.md 2026-12-26-maths-revision-equation-error-log.md 2026-12-26-learn-project-status-updates.md 2026-12-26-help-teen-after-practice-quiz.md 2026-12-26-plan-first-tutoring-session-quiz.md 2026-12-26-verify-ai-meeting-summaries.md 2026-12-26-open-book-university-exam.md'.split()
+          imgs=set(); colors=[]; caps=[]; dates=[]
+          for name in names:
+            fm,_=read_post(ROOT/'_posts/en'/name)
+            caps.append(fm['capability']); colors.append(fm['ad']['color']); dates.append(str(fm['date']))
+            p=[fm['hero_image']]+fm['scenes']
+            assert len(p)==5,(name,len(p))
+            for i in p:
+              assert i['src'] not in imgs and not (ROOT/i['src'].lstrip('/')).exists(),i['src']
+              imgs.add(i['src'])
+          assert len(imgs)==35
+          assert dates==sorted(dates)
+          assert all(c not in caps[max(0,i-2):i] for i,c in enumerate(caps))
+          assert all(c!=colors[i-1] for i,c in enumerate(colors) if i)
+          print('PASS: 35 unique image source prompts, no assets yet; chronology and capability/ad color rotation')
+          PY
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
+      - name: Build nonpublic draft preview
+        run: |
+          gem install github-pages --no-document
+          JEKYLL_ENV=production jekyll build --trace
+          PYTHONPATH=tools python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          from editorial import ROOT, read_post
+          from verify_live_post import check_page, LANGS, BASE
+          site=Path('_site')
+          urls={x.findtext('{*}loc') for x in ET.parse(site/'sitemap.xml').getroot().findall('{*}url')}
+          for name in '2026-12-26-homeschool-weekly-learning-portfolio.md 2026-12-26-maths-revision-equation-error-log.md 2026-12-26-learn-project-status-updates.md 2026-12-26-help-teen-after-practice-quiz.md 2026-12-26-plan-first-tutoring-session-quiz.md 2026-12-26-verify-ai-meeting-summaries.md 2026-12-26-open-book-university-exam.md'.split():
+            slug=name[11:-3]; expected={l:f'{BASE}/{l}/2026/12/{slug}/' for l in LANGS}
+            for l,url in expected.items():
+              fm,_=read_post(ROOT/'_posts'/l/name)
+              html=(site/l/'2026/12'/slug/'index.html').read_text()
+              failures=check_page(html,url,fm,expected)
+              assert all(f.startswith('not rendered: ') for f in failures), (url,failures)
+              assert len(failures)==5 and url in urls,(url,failures)
+              print('DRAFT PREVIEW',url,'five prompts awaiting staged assets, metadata correct')
+          PY
