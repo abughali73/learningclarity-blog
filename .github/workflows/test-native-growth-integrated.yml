@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: 25b2c3632961f7ba43bd8e7152083c88a87d5669
+          ref: f611abf86044e706899693a30e29ab27658bdfcf
           fetch-depth: 1
           persist-credentials: false
       - uses: actions/setup-node@v4
@@ -42,8 +42,8 @@ jobs:
           assert json.loads(Path('_data/growth_cta.json').read_text())['enabled'] is False
           s=Path('supabase/functions/blog-measure-session/index.ts').read_text()
           assert s.index('body.action==="forget"') < s.index('BLOG_MEASUREMENT_COLLECTION_DISABLED') < s.index('rpc("blog_measure_session"')
-          assert 'BLOG_MEASUREMENT_COLLECTION_DISABLED")!=="false"' in s
-          print('PASS staged default denial and independent erase branch')
+          assert 'BLOG_MEASUREMENT_COLLECTION_DISABLED")==="true"' in s
+          print('PASS site default false, optional Edge emergency stop and independent erase branch')
           PY
       - uses: denoland/setup-deno@v2
         with:
