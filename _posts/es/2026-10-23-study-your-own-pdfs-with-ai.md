@@ -2,7 +2,7 @@
 title: "Estudiar tus PDF con IA: convierte tus apuntes en lecciones"
 description: "Estudia tus PDF con IA: sube diapositivas, apuntes o un manual de formación y LearningClarity crea un tema para aprender, practicar y dominarlo."
 date: 2026-10-23 12:15:17 +0300
-last_modified_at: 2026-10-27 11:00:00 +0300
+last_modified_at: 2026-12-26 18:54:17 +0200
 lang: es
 ref: study-your-own-pdfs-with-ai
 capability: upload-material
@@ -18,7 +18,7 @@ ad:
   items:
     - icon: upload
       title: "Sube lo que tienes"
-      bullets: ["PDF, imágenes o archivos de texto plano", "Exporta Word y presentaciones a PDF"]
+      bullets: ["PDF, imágenes y texto plano", "Web: Word, PowerPoint, Markdown y enlaces"]
     - icon: target
       title: "Estudia lo que te exigen"
       bullets: ["Justo lo que cubre tu curso", "O lo que exige tu empresa"]
@@ -27,7 +27,7 @@ ad:
       bullets: ["Modos explicación, cuestionario y examen", "Progreso registrado en cada subtema"]
     - icon: bulb
       title: "Conviene saber"
-      bullets: ["No admite video ni enlaces de YouTube", "No lee PDF escaneados ni protegidos"]
+      bullets: ["YouTube público hablado: 2–60 minutos", "Web: escaneos sí; PDF protegidos no"]
   footnote: ""
 hero_image:
   src: /assets/img/posts/study-your-own-pdfs-with-ai-cinematic.webp
@@ -63,17 +63,17 @@ Es semana de exámenes y tu curso vive en una carpeta: un montón de diapositiva
 
 Las apps de estudio generales enseñan una materia en general. Tu examen, en cambio, evalúa *tu* curso: las definiciones que usó tu profesor, los casos de tu dosier, los procedimientos del manual de tu empresa. Cuando aprendes con tu propio material, estudias justo lo que exige tu curso o tu empresa, y nada sobre lo que nunca te van a preguntar.
 
-Esto no importa solo a los estudiantes. Una persona recién contratada puede subir una guía de incorporación. Un equipo de formación puede partir del manual que ya escribió. Una madre o un padre puede subir una ficha de ejercicios o los apuntes de clase que su hijo trajo a casa.
+Esto va más allá de los estudiantes. Una persona recién contratada puede aprender con una guía de incorporación autorizada y no confidencial; un equipo de formación puede usar material público o autorizado. Una madre o un padre puede estudiar una ficha en su propia cuenta para ayudar al estudiante fuera de la plataforma. No subas datos confidenciales del trabajo, clientes o alumnos sin autorización; utiliza ejemplos ficticios o material público reutilizable.
 
 ## Cómo estudiar tus PDF con IA: de diapositivas a lecciones
 
 {% include scene.html n=2 %}
 
-1. **Sube un archivo.** LearningClarity acepta PDF, imágenes (PNG, JPG o JPEG) y archivos de texto plano. Los documentos de Word y las presentaciones de PowerPoint no se pueden subir directamente, así que expórtalos antes a PDF; cualquier procesador de textos o programa de presentaciones puede hacerlo desde su menú Archivo.
+1. **Sube tu material.** En la web se admiten PDF o Word (.docx) de hasta 40 MB, PowerPoint (.pptx) de hasta 100 MB, imágenes PNG/JPG/JPEG de hasta 10 MB (50 imágenes por carga), Markdown o texto plano de hasta 5 MB y páginas HTTPS públicas. Las aplicaciones móviles y las cuentas de organizaciones admiten por ahora PDF, imágenes y texto plano; para esas cuentas convierte Word y presentaciones a PDF. Consulta la [guía actual de carga](https://www.learningclarity.ai/help/own-notes/).
 2. **Deja que cree el tema.** LearningClarity lee el contenido y crea un tema a partir de él, con sus propios subtemas.
 3. **Elige en qué centrarte.** Selecciona los subtemas que necesitas ahora. Se registra lo que completas en cada uno, así que ves lo que te queda antes del examen.
 
-Dos cosas que conviene saber antes de empezar. Los archivos de video, las grabaciones de audio y los enlaces de YouTube no se admiten como fuente, así que quédate con los documentos. Y un PDF tiene que contener texto real: una página escaneada sin capa de texto, o un archivo protegido con contraseña, no se puede leer. Si solo necesitas una visión general rápida de una materia, escribir una breve descripción del tema es el camino más rápido.
+En la web se leen PDF escaneados mediante reconocimiento de texto; si la imagen es tenue o manuscrita, quizá necesites una copia más clara. No se leen PDF protegidos con contraseña. No se pueden subir archivos de audio o video; puedes [crear un tema desde YouTube](https://www.learningclarity.ai/help/create-topic/) si el video es público, hablado y dura entre 2 y 60 minutos. No se admiten videos privados, en directo, restringidos por edad o solo musicales. Para una visión general, describe el tema con tus palabras.
 
 ## De tus apuntes a una comprensión real
 
@@ -93,4 +93,4 @@ Cuando creas que ya lo dominas, pasa a **Quiz Mode (modo cuestionario)** para pr
 - **Días 2 a 4:** trabájalos en el modo explicación, unos cuantos cada día.
 - **Día 5:** haz un cuestionario sobre los subtemas más flojos y después un examen sobre el tema completo.
 
-¿Listo para probarlo con tus propios archivos? [Crea gratis tu cuenta de LearningClarity](https://www.learningclarity.ai). Cada cuenta nueva empieza con una primera semana gratis de uso razonable.
+¿Quieres probarlo con tu propio material autorizado? [Empieza con LearningClarity](https://www.learningclarity.ai). Las cuentas nuevas que cumplen los requisitos tienen una primera semana gratis de uso razonable. Los estudiantes deben tener al menos 15 años; entre 15 y 17, su padre, madre o tutor legal debe revisar y aceptar las [condiciones](https://www.learningclarity.ai/termsofservice/) con ellos y darles permiso antes de registrarse.
