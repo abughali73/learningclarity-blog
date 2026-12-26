@@ -88,7 +88,7 @@ jobs:
                 # Verify only the adult depiction is used for this article;
                 # old assets may exist elsewhere in the archive but are not embedded.
                 assert not any(re.search(r'help-child-with-fractions-homework-(?:scene-[1345]|cinematic)\b', s) for s in parsed.sources),path
-                assert (root/'assets/img/posts/help-child-with-fractions-homework-scene-2.jpg').is_file()
+                assert (root/'assets/img/posts/help-child-with-fractions-homework-scene-2.webp').is_file()
                 assert not re.search(r'fictional 11-year-old',html,re.I),path
               print('PASS',path,articles[0]['dateModified'],entries[url])
           print('PASS: 20 localized rendered articles, canonical/hreflang/schema/sitemap and targeted fixes')
