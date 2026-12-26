@@ -74,3 +74,5 @@ A continuación contrasta cada frase de su informe con el caso ficticio. Una res
 Si te preparas para una nueva responsabilidad, lee también nuestra [historia de práctica oral de una entrevista](/es/2026/12/graduate-interview-practice-out-loud/). La [guía de aprendizaje para el trabajo](https://www.learningclarity.ai/help/learning-for-work/) propone abordar objetivos profesionales en sesiones breves.
 
 Elige hoy una habilidad concreta. Utiliza material inventado o público autorizado, respeta las normas de confidencialidad de tu empresa y consulta las [condiciones de uso](https://www.learningclarity.ai/termsofservice/) antes de registrarte. LearningClarity te ayuda a aprender; tú eres responsable de aplicar lo aprendido en tu trabajo.
+
+Explora [LearningClarity para jóvenes profesionales](https://www.learningclarity.ai/for/es/young-professionals/) para descubrir más ideas de aprendizaje profesional.
