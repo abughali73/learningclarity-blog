@@ -1,0 +1,136 @@
+{
+  "parents": {
+    "en": {
+      "title": "A calmer post-quiz conversation",
+      "intro": "Use this worksheet together after a disappointing practice quiz. Ask permission before discussing results; the learner chooses what to share. Samara, 16, and her mother Tamsin are fictional. LC is for learners aged 15+. For ages 15–17, guardian review, agreement to Terms and permission are required before registration.",
+      "checklist": [
+        "Offer a pause before discussing the result.",
+        "Ask the learner to explain one missed question in their own words.",
+        "Identify the gap: recall, applying a method, or reading the question.",
+        "Choose one new practice example and agree when to check back."
+      ],
+      "example": "Samara knows that a hot drink cools, but cannot explain why a colder room changes the cooling rate. She draws arrows showing energy flowing from warmer to cooler surroundings, then explains a different example aloud. Tamsin asks what has become clearer the next evening, rather than demanding a higher score.",
+      "blank_prompt": "Would you like to talk now or later? The question I chose: ___. What I already know: ___. My uncertainty: ___. One new example I will try: ___. Our next check-in: ___.",
+      "cta_label": "Plan one calm learning conversation"
+    },
+    "ar": {
+      "title": "ورقة حوار هادئ بعد اختبار تدريبي",
+      "intro": "استخدما هذه الورقة معًا بعد نتيجة تدريبية غير مرضية. استأذن المراهق قبل الحديث، ودعه يختار ما يشاركه. سمارة البالغة 16 عامًا ووالدتها تامسين شخصيتان خياليتان. منصة LearningClarity متاحة للمتعلمين من سن 15 عامًا؛ ومن 15 إلى 17 عامًا، يلزم أن يراجع ولي الأمر شروط الاستخدام مع المتعلم ويوافق عليها ويمنحه الإذن قبل التسجيل.",
+      "checklist": [
+        "امنح المتعلم فرصة للراحة قبل مناقشة النتيجة.",
+        "اطلب منه شرح سؤال واحد أخطأ فيه بكلماته.",
+        "حددا موضع الصعوبة: تذكر المعلومة أو تطبيق الطريقة أو قراءة السؤال.",
+        "اختارا مثالًا جديدًا واحدًا واتفقا على موعد المتابعة."
+      ],
+      "example": "تعرف سمارة أن المشروب الساخن يبرد لكنها لا تستطيع شرح تأثير برودة الغرفة. ترسم اتجاه انتقال الطاقة من الجسم الأكثر دفئًا إلى الوسط الأبرد، ثم تشرح مثالًا جديدًا. تسأل تامسين في المساء التالي عما اتضح بدلًا من المطالبة بدرجة أعلى.",
+      "blank_prompt": "هل تفضل الحديث الآن أم لاحقًا؟ السؤال الذي اخترته: ___. ما أعرفه: ___. ما لم أفهمه بعد: ___. المثال الجديد الذي سأجربه: ___. موعد المتابعة: ___.",
+      "cta_label": "خطط لحوار تعليمي هادئ"
+    },
+    "de": {
+      "title": "Ruhiges Nachgespräch nach einem Quiz",
+      "intro": "Nutzen Sie dieses Blatt nach einem enttäuschenden Übungsquiz. Fragen Sie zuerst, ob Ihr Teenager darüber sprechen möchte. Samara, 16, und ihre Mutter Tamsin sind fiktiv. LC ist für Lernende ab 15 Jahren bestimmt. Bei 15- bis 17-Jährigen müssen die Erziehungsberechtigten die Nutzungsbedingungen gemeinsam prüfen, ihnen zustimmen und die Nutzung vor der Anmeldung erlauben.",
+      "checklist": [
+        "Bieten Sie vor dem Gespräch eine Pause an.",
+        "Lassen Sie eine schwierige Frage in eigenen Worten erklären.",
+        "Unterscheiden Sie Erinnern, Anwenden und Lesen der Frage.",
+        "Vereinbaren Sie ein neues Beispiel und einen späteren Gesprächstermin."
+      ],
+      "example": "Samara weiß, dass ein warmes Getränk abkühlt, versteht aber den Einfluss der Raumtemperatur nicht. Sie zeichnet den Energiefluss vom wärmeren Körper zur kälteren Umgebung und erklärt ein neues Beispiel. Tamsin fragt am nächsten Abend, was klarer geworden ist, statt eine höhere Punktzahl zu verlangen.",
+      "blank_prompt": "Jetzt sprechen oder später? Meine ausgewählte Frage: ___. Das weiß ich: ___. Hier bin ich unsicher: ___. Mein neues Übungsbeispiel: ___. Unser nächstes Gespräch: ___.",
+      "cta_label": "Ein ruhiges Lerngespräch planen"
+    },
+    "es": {
+      "title": "Una conversación tranquila después del cuestionario",
+      "intro": "Usad esta hoja tras un cuestionario de práctica difícil. Pregunta primero si quiere hablar y deja que el adolescente decida qué compartir. Samara, de 16 años, y su madre Tamsin son ficticias. LC está disponible a partir de los 15 años. Entre los 15 y los 17 años, el representante legal debe revisar y aceptar las condiciones con el menor y dar permiso antes del registro.",
+      "checklist": [
+        "Ofrece una pausa antes de hablar del resultado.",
+        "Pide que explique una pregunta difícil con sus propias palabras.",
+        "Distingue entre recordar, aplicar un método y leer la pregunta.",
+        "Elegid otro ejemplo y acordad cuándo volver a hablar."
+      ],
+      "example": "Samara sabe que una bebida caliente se enfría, pero no explica por qué una habitación más fría influye. Dibuja el flujo de energía hacia el entorno más frío y después explica otro ejemplo. Tamsin pregunta al día siguiente qué entiende mejor, sin exigir una puntuación superior.",
+      "blank_prompt": "¿Hablar ahora o más tarde? Mi pregunta elegida: ___. Lo que ya sé: ___. Lo que me cuesta: ___. Otro ejemplo que practicaré: ___. Próximo seguimiento: ___.",
+      "cta_label": "Planificar una conversación tranquila"
+    },
+    "fr": {
+      "title": "Une conversation calme après un quiz difficile",
+      "intro": "Utilisez cette fiche après un quiz d’entraînement décevant. Demandez d’abord si votre ado souhaite en parler et ce qu’il veut partager. Samara, 16 ans, et sa mère Tamsin sont fictives. LC est accessible à partir de 15 ans. Entre 15 et 17 ans, le représentant légal doit examiner et accepter les conditions avec l’élève et donner son autorisation avant l’inscription.",
+      "checklist": [
+        "Proposez une pause avant d’évoquer le résultat.",
+        "Demandez-lui d’expliquer une question difficile avec ses mots.",
+        "Distinguez mémorisation, application et lecture de la question.",
+        "Choisissez un nouvel exemple et convenez d’un prochain échange."
+      ],
+      "example": "Samara sait qu’une boisson chaude refroidit mais ne comprend pas l’influence de la température ambiante. Elle dessine le transfert d’énergie vers un environnement plus froid, puis explique un autre exemple. Tamsin demande le lendemain ce qui est plus clair sans réclamer un meilleur score.",
+      "blank_prompt": "En parler maintenant ou plus tard ? Ma question choisie : ___. Ce que je sais : ___. Ce qui reste flou : ___. Un nouvel exemple à essayer : ___. Notre prochain échange : ___.",
+      "cta_label": "Préparer une conversation calme"
+    }
+  },
+  "private-tutors": {
+    "en": {
+      "title": "First-session diagnostic worksheet",
+      "intro": "Use this sheet to plan an individual tutoring session, even without an app. Leandro and Elina, 16, are fictional. LC is for learners aged 15+. Eligible learners aged 15–17 need guardian review, agreement to Terms and permission before registration. Keep records confidential and use only authorised learning material.",
+      "checklist": [
+        "Agree a narrow, observable learning objective.",
+        "Prepare two or three contrasting questions and ask the learner to explain why.",
+        "Record the reasoning, not just the score; select one misconception to address.",
+        "Agree an individual practice task and a date to review it."
+      ],
+      "example": "Recipe: three cups of flour serve two people; four people need six cups. Taxi: a fixed charge of $4 plus $2 per kilometre costs $8 for two kilometres but $12, not $16, for four. Elina explains why the fixed charge does not double. Follow-up: invent one proportional and one non-proportional example, with reasons.",
+      "blank_prompt": "Learning objective: ___. Diagnostic question A: ___. Question B (contrasting case): ___. Learner’s explanation: ___. Misconception: ___. Explanatory activity: ___. Individual practice: ___. Review date: ___.",
+      "cta_label": "Plan an individual learning session"
+    },
+    "ar": {
+      "title": "ورقة تشخيص للجلسة التعليمية الأولى",
+      "intro": "استخدم هذه الورقة لتخطيط جلسة تعليم فردي حتى من دون تطبيق. لياندرو وإلينا البالغة 16 عامًا شخصيتان خياليتان. منصة LearningClarity للمتعلمين من سن 15 عامًا؛ ومن 15 إلى 17 عامًا يلزم أن يراجع ولي الأمر الشروط ويوافق عليها مع المتعلم ويمنحه الإذن قبل التسجيل. احفظ السجلات بسرية واستعمل مواد مصرحًا بها.",
+      "checklist": [
+        "اتفق مع المتعلم على هدف واضح يمكن ملاحظته.",
+        "أعد سؤالين أو ثلاثة متباينة واطلب تفسير الإجابات.",
+        "سجل طريقة التفكير وحدد موضع التباس واحد لمعالجته.",
+        "اتفقا على تمرين فردي وموعد لمراجعته."
+      ],
+      "example": "وصفة تحتاج ثلاثة أكواب لشخصين، وستة لأربعة أشخاص. أجرة سيارة افتراضية تبدأ بأربع وحدات نقدية ويضاف وحدتان لكل كيلومتر: ثماني وحدات لمسافة كيلومترين واثنتا عشرة لأربعة كيلومترات، لا ست عشرة. تشرح إلينا لماذا لا يتضاعف الرسم الثابت. المتابعة: ابتكار مثال متناسب وآخر غير متناسب وتبريرهما.",
+      "blank_prompt": "هدف التعلم: ___. السؤال التشخيصي الأول: ___. السؤال الثاني (حالة مختلفة): ___. شرح المتعلم: ___. موضع الالتباس: ___. نشاط الشرح: ___. تمرين فردي: ___. موعد المراجعة: ___.",
+      "cta_label": "خطط لجلسة تعليم فردية"
+    },
+    "de": {
+      "title": "Diagnose-Arbeitsblatt für die erste Nachhilfestunde",
+      "intro": "Planen Sie mit diesem Blatt eine individuelle Stunde, auch ohne App. Leandro und Elina, 16, sind fiktiv. LC ist für Lernende ab 15 Jahren bestimmt. Bei 15- bis 17-Jährigen müssen die Erziehungsberechtigten die Bedingungen gemeinsam prüfen, ihnen zustimmen und die Nutzung vor der Anmeldung erlauben. Behandeln Sie Unterlagen vertraulich und verwenden Sie nur freigegebenes Lernmaterial.",
+      "checklist": [
+        "Vereinbaren Sie ein eng umrissenes, beobachtbares Lernziel.",
+        "Wählen Sie zwei oder drei unterschiedliche Fragen und lassen Sie die Gründe erklären.",
+        "Notieren Sie den Denkweg und ein konkretes Missverständnis, nicht nur die Punktzahl.",
+        "Vereinbaren Sie eine individuelle Folgeaufgabe und den nächsten Termin."
+      ],
+      "example": "Rezept: drei Tassen Mehl für zwei Personen, sechs für vier. Taxi: 4 Euro Grundgebühr plus 2 Euro pro Kilometer; zwei Kilometer kosten 8 Euro, vier kosten 12 Euro statt 16. Elina erklärt, warum sich die Grundgebühr nicht verdoppelt. Folgeaufgabe: ein proportionales und ein nicht proportionales Beispiel erfinden und begründen.",
+      "blank_prompt": "Lernziel: ___. Diagnosefrage A: ___. Frage B (Gegenbeispiel): ___. Erklärung der Lernenden: ___. Missverständnis: ___. Erkläraktivität: ___. Individuelle Übung: ___. Nachbesprechung: ___.",
+      "cta_label": "Individuelle Lernstunde planen"
+    },
+    "es": {
+      "title": "Hoja diagnóstica para la primera tutoría",
+      "intro": "Usa esta ficha para organizar una clase individual, incluso sin una aplicación. Leandro y Elina, de 16 años, son ficticios. LC está disponible a partir de los 15 años. Entre los 15 y los 17 años, el representante legal debe revisar y aceptar las condiciones con el menor y autorizarlo antes del registro. Protege los registros y utiliza material autorizado.",
+      "checklist": [
+        "Acordad un objetivo concreto y observable.",
+        "Prepara dos o tres preguntas contrastadas y pide que explique por qué.",
+        "Anota el razonamiento y una dificultad específica, no solo la puntuación.",
+        "Acordad una tarea individual y la fecha para revisarla."
+      ],
+      "example": "Receta: tres tazas para dos personas y seis para cuatro. Taxi: 4 euros de tarifa inicial más 2 por kilómetro; dos kilómetros cuestan 8 euros y cuatro cuestan 12, no 16. Elina explica por qué no se duplica la tarifa inicial. Seguimiento: inventar un ejemplo proporcional y otro no proporcional y justificar ambos.",
+      "blank_prompt": "Objetivo: ___. Pregunta diagnóstica A: ___. Pregunta B (caso de contraste): ___. Explicación del estudiante: ___. Dificultad: ___. Actividad explicativa: ___. Tarea individual: ___. Fecha de revisión: ___.",
+      "cta_label": "Planificar una sesión individual"
+    },
+    "fr": {
+      "title": "Fiche diagnostique pour le premier cours particulier",
+      "intro": "Planifiez un cours individuel à l’aide de cette fiche, même sans application. Leandro et Elina, 16 ans, sont fictifs. LC est accessible à partir de 15 ans. Entre 15 et 17 ans, le représentant légal doit examiner et accepter les conditions avec l’élève et autoriser l’utilisation avant l’inscription. Protégez les données et utilisez uniquement des supports autorisés.",
+      "checklist": [
+        "Convenez d’un objectif précis et observable.",
+        "Préparez deux ou trois questions contrastées et demandez pourquoi.",
+        "Notez le raisonnement et une difficulté précise, pas seulement le score.",
+        "Convenez d’un exercice individuel et du prochain échange."
+      ],
+      "example": "Recette : trois tasses pour deux personnes, six pour quatre. Taxi : 4 euros de prise en charge, puis 2 par kilomètre ; deux kilomètres coûtent 8 euros et quatre 12 euros, pas 16. Elina explique pourquoi la prise en charge ne double pas. Suivi : inventer une situation proportionnelle et une non proportionnelle, puis justifier chacune.",
+      "blank_prompt": "Objectif : ___. Question diagnostique A : ___. Question B (cas contrasté) : ___. Explication de l’élève : ___. Difficulté : ___. Activité d’explication : ___. Exercice individuel : ___. Prochain échange : ___.",
+      "cta_label": "Planifier une séance individuelle"
+    }
+  }
+}
