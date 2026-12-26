@@ -1,0 +1,137 @@
+name: Approved native audience image staging (35 calls maximum)
+on:
+  push:
+    branches: [stage/native-audience-images-20261226]
+    paths: [.github/workflows/stage-native-audience-images.yml]
+permissions:
+  contents: write
+concurrency:
+  group: stage-native-audience-images-20261226
+  cancel-in-progress: false
+jobs:
+  stage:
+    if: github.ref == 'refs/heads/stage/native-audience-images-20261226' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - run: pip install pyyaml "pillow>=11.3"
+      - name: Generate only authorized new illustrations with durable attempt ledger
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_IMAGE_MODEL: ${{ vars.OPENAI_IMAGE_MODEL }}
+          OPENAI_IMAGE_SIZE: ${{ vars.OPENAI_IMAGE_SIZE }}
+          OPENAI_IMAGE_QUALITY: ${{ vars.OPENAI_IMAGE_QUALITY }}
+        run: |
+          python - <<'PY'
+          import json, os, subprocess, sys
+          from pathlib import Path
+          from PIL import Image
+          import yaml
+          APPROVED='4270d5f0c8844ded6e246ceac76610c389f9dd8d'
+          STAGE='refs/heads/stage/native-audience-images-20261226'
+          WORKFLOW='.github/workflows/stage-native-audience-images.yml'
+          SLUGS=["homeschool-weekly-learning-portfolio","maths-revision-equation-error-log","learn-project-status-updates","help-teen-after-practice-quiz","plan-first-tutoring-session-quiz","verify-ai-meeting-summaries","open-book-university-exam"]
+          ALLOWED=["/assets/img/posts/homeschool-weekly-learning-portfolio-cinematic.webp","/assets/img/posts/homeschool-weekly-learning-portfolio-scene-1.webp","/assets/img/posts/homeschool-weekly-learning-portfolio-scene-2.webp","/assets/img/posts/homeschool-weekly-learning-portfolio-scene-3.webp","/assets/img/posts/homeschool-weekly-learning-portfolio-scene-4.webp","/assets/img/posts/maths-revision-equation-error-log-cinematic.webp","/assets/img/posts/maths-revision-equation-error-log-scene-1.webp","/assets/img/posts/maths-revision-equation-error-log-scene-2.webp","/assets/img/posts/maths-revision-equation-error-log-scene-3.webp","/assets/img/posts/maths-revision-equation-error-log-scene-4.webp","/assets/img/posts/learn-project-status-updates-cinematic.webp","/assets/img/posts/learn-project-status-updates-scene-1.webp","/assets/img/posts/learn-project-status-updates-scene-2.webp","/assets/img/posts/learn-project-status-updates-scene-3.webp","/assets/img/posts/learn-project-status-updates-scene-4.webp","/assets/img/posts/help-teen-after-practice-quiz-cinematic.webp","/assets/img/posts/help-teen-after-practice-quiz-scene-1.webp","/assets/img/posts/help-teen-after-practice-quiz-scene-2.webp","/assets/img/posts/help-teen-after-practice-quiz-scene-3.webp","/assets/img/posts/help-teen-after-practice-quiz-scene-4.webp","/assets/img/posts/plan-first-tutoring-session-quiz-cinematic.webp","/assets/img/posts/plan-first-tutoring-session-quiz-scene-1.webp","/assets/img/posts/plan-first-tutoring-session-quiz-scene-2.webp","/assets/img/posts/plan-first-tutoring-session-quiz-scene-3.webp","/assets/img/posts/plan-first-tutoring-session-quiz-scene-4.webp","/assets/img/posts/verify-ai-meeting-summaries-cinematic.webp","/assets/img/posts/verify-ai-meeting-summaries-scene-1.webp","/assets/img/posts/verify-ai-meeting-summaries-scene-2.webp","/assets/img/posts/verify-ai-meeting-summaries-scene-3.webp","/assets/img/posts/verify-ai-meeting-summaries-scene-4.webp","/assets/img/posts/open-book-university-exam-cinematic.webp","/assets/img/posts/open-book-university-exam-scene-1.webp","/assets/img/posts/open-book-university-exam-scene-2.webp","/assets/img/posts/open-book-university-exam-scene-3.webp","/assets/img/posts/open-book-university-exam-scene-4.webp"]
+          MANIFEST=Path('assets/img/posts/styles.json')
+          LEDGER=Path('.staging-native-image-attempts.json')
+          def git(*args):
+              return subprocess.check_output(['git', *args],text=True).strip()
+          def commit_push(message, files):
+              subprocess.run(['git','add','--',*[str(p) for p in files]],check=True)
+              subprocess.run(['git','commit','-m',message],check=True)
+              subprocess.run(['git','push','origin','HEAD:'+STAGE],check=True)
+          def dirty():
+              return set(line[3:] for line in subprocess.check_output(['git','status','--porcelain','--untracked-files=all'],text=True).splitlines())
+          def outputs(src):
+              base=Path(src.lstrip('/')).with_suffix('')
+              f=lambda suffix: Path(str(base)+suffix)
+              out={f('.webp'):('WEBP',(1280,853)),f('-640.webp'):('WEBP',(640,427)),f('.avif'):('AVIF',(1280,853)),f('-640.avif'):('AVIF',(640,427)),f('.jpg'):('JPEG',(1200,800) if src.endswith('-cinematic.webp') else (1280,853))}
+              if src.endswith('-cinematic.webp'):
+                  out.update({f('-feed.jpg'):('JPEG',(1200,627)),f('-linkedin.jpg'):('JPEG',(1920,1080))})
+              return out
+          assert os.environ.get('GITHUB_REF')==STAGE
+          assert os.environ.get('GITHUB_RUN_ATTEMPT')=='1'
+          assert git('rev-parse','HEAD')==os.environ.get('GITHUB_SHA')
+          assert git('diff','--name-only',APPROVED,'HEAD').splitlines()==[WORKFLOW]
+          assert not dirty(), 'stage checkout not clean'
+          assert os.environ.get('OPENAI_API_KEY','').strip(), 'repository image secret unavailable'
+          model=os.environ.get('OPENAI_IMAGE_MODEL','').strip() or 'gpt-image-2.5-flare'
+          size=os.environ.get('OPENAI_IMAGE_SIZE','').strip() or '1536x1024'
+          quality=os.environ.get('OPENAI_IMAGE_QUALITY','').strip() or 'high'
+          assert (model,size,quality)==('gpt-image-2.5-flare','1536x1024','high'), 'configured nonsecret model settings changed; stop for review'
+          assert len(ALLOWED)==len(set(ALLOWED))==35 and not LEDGER.exists()
+          prompts={}
+          for slug in SLUGS:
+              canonical=None
+              for lang in ('en','ar','es','fr','de'):
+                  p=Path('_posts')/lang/f'2026-12-26-{slug}.md'
+                  fm=yaml.safe_load(p.read_text().split('---',2)[1])
+                  rows=[fm['hero_image']]+fm['scenes']
+                  signature=[(x['src'],x['prompt']) for x in rows]
+                  assert len(signature)==5
+                  if canonical is None:canonical=signature
+                  assert signature==canonical
+              for src,prompt in canonical:
+                  assert src not in prompts and prompt
+                  prompts[src]=prompt
+          assert set(prompts)==set(ALLOWED)
+          assert len(set(prompts.values()))==35
+          old_manifest=json.loads(MANIFEST.read_text())
+          assert not set(ALLOWED)&set(old_manifest)
+          assert not any(p.exists() for src in ALLOWED for p in outputs(src)), 'some approved output already exists; do not regenerate'
+          assert sum(len(outputs(src)) for src in ALLOWED)==189
+          subprocess.run(['git','config','user.name','LearningClarity Staging Image Bot'],check=True)
+          subprocess.run(['git','config','user.email','actions@users.noreply.github.com'],check=True)
+          ledger=[]
+          def save_ledger():
+              LEDGER.write_text(json.dumps({'approved_source':APPROVED,'max_calls':35,'model':model,'size':size,'quality':quality,'attempts':ledger},indent=2)+'\n')
+          for src in ALLOWED:
+              expected=outputs(src)
+              assert len(ledger)<35 and src not in [x['src'] for x in ledger]
+              assert not dirty()
+              assert not any(p.exists() for p in expected)
+              previous=json.loads(MANIFEST.read_text())
+              # Durable reservation on staging BEFORE the single provider invocation.
+              # No automatic retry; an uncertain outcome consumes one approved slot.
+              ledger.append({'src':src,'status':'attempt_reserved'})
+              save_ledger()
+              commit_push('Reserve approved staged image '+str(len(ledger)),[LEDGER])
+              try:
+                  env=dict(os.environ,IMAGE_ONLY=src,IMAGE_RESTYLE_LIMIT='0')
+                  print(f'ATTEMPT {len(ledger)}/35 {src}',flush=True)
+                  subprocess.run(['python','tools/generate_images.py'],env=env,check=True)
+                  for p,(fmt,size_expected) in expected.items():
+                      assert p.is_file(), f'missing derivative: {p}'
+                      with Image.open(p) as im:
+                          assert im.format==fmt and im.size==size_expected,(str(p),im.format,im.size)
+                          im.verify()
+                  after=json.loads(MANIFEST.read_text())
+                  assert after==dict(previous,**{src:2}), 'unexpected image manifest changes'
+                  assert dirty()=={str(MANIFEST),*(str(x) for x in expected)},'unexpected changed files'
+                  ledger[-1]['status']='validated'
+                  save_ledger()
+                  commit_push('Stage validated illustration '+str(len(ledger)),[MANIFEST,LEDGER,*expected])
+                  print(f'STAGED {len(ledger)}/35 {src}',flush=True)
+              except BaseException:
+                  # Preserve only the attempt outcome in the isolated branch;
+                  # never stage partial assets or make another paid attempt.
+                  # If an earlier push failed, the durable reservation stays enough
+                  # to prevent any rerun from being authorized automatically.
+                  ledger[-1]['status']='uncertain_or_incomplete_stop'
+                  save_ledger()
+                  subprocess.run(['git','add','--',str(LEDGER)],check=True)
+                  subprocess.run(['git','commit','-m','Stop staged image generation; inspect reserved attempt'],check=True)
+                  subprocess.run(['git','push','origin','HEAD:'+STAGE],check=True)
+                  raise
+          assert len(ledger)==35 and all(x['status']=='validated' for x in ledger)
+          assert json.loads(MANIFEST.read_text())==dict(old_manifest,**{s:2 for s in ALLOWED})
+          assert not dirty()
+          print('COMPLETE: 35 validated illustrations, 189 derivatives, staging only. Visual review and release approval still required.')
+          PY
