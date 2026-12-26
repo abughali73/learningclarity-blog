@@ -4,6 +4,10 @@ Lessons from the owner's five stories (Clara the teacher, Joseph the new sales m
 Nevine the recruiter, Tarek the plant accountant), for every story post. The publishing agent reads this with AGENT.md.
 Story ideas live in `_data/story_library.yml`.
 
+## When to use a story
+
+A practical answer to a reader question comes first. Not every post is a story: use a guide, checklist, worked example or FAQ when that is more useful. If writing a story, label it fictional, do not make it look like a customer case study, and follow current age and consent rules in AGENT.md. Make the context age-appropriate for eligible learners; never show an under-15 learner using an account. Use an accurate caveat rather than invented performance, grades, guarantees, curriculum alignment or accreditation.
+
 ## What makes these stories work
 
 **1. The hook is a moment, not a premise.** Each one opens on a time, a place and a jolt:
@@ -46,7 +50,7 @@ competent, never hopeless. Emotional arc: pressure and self-doubt, then focus, a
 
 ## Our focus: the learning loop (Maher, 7 Dec 2026)
 
-Every story shows how the character builds real, lasting knowledge, in this order:
+A story can show how a character builds knowledge through relevant parts of this sequence. Do not force every step into every post, or guarantee retention:
 
 1. **Create the topic.** Either from their own material (Upload: a manual, slides, a PDF, phone photos of notes or a
    web link, so the lessons follow that material) or by describing the skill they want to master in their own words.
@@ -70,7 +74,7 @@ time. The setback usually comes at step 3 or 5.
   new language, a passed school exam) and different storytelling approaches (see below). Never reuse the same
   structure in two consecutive posts.
 - **Not every story ends with a certificate.** Use certificates only when proof matters to someone in the story.
-- **Product claims come only from `_data/capabilities.yml`.** Use the exact feature names (Simplify, Explain
+- **Product claims must be confirmed by current public Help/Terms, with `_data/capabilities.yml` as a catalogue.** Use the exact feature names (Simplify, Explain
   Further, Listen, Visualize, Quiz Mode, Exam Mode, Talk to This). The product never "designs a plan for your
   deadline", never builds the character's spreadsheet, funnel or strategy, never role-plays a customer, and never
   scores a voice. The character does the real-world work; LearningClarity helps them learn.
