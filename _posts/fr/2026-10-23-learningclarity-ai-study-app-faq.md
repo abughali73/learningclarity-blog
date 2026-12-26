@@ -2,7 +2,7 @@
 title: "FAQ de la plateforme d'étude Learning Clarity : vos réponses"
 description: "FAQ de la plateforme d'étude Learning Clarity : prix et formules, fichiers acceptés, langues, sécurité, podcasts, certificats et plus de 60 réponses."
 date: 2026-10-23 18:06:25 +0300
-last_modified_at: 2026-10-28 01:40:00 +0300
+last_modified_at: 2026-12-26 18:15:00 +0200
 lang: fr
 ref: learningclarity-ai-study-app-faq
 capability: faq
@@ -48,7 +48,10 @@ faq:
     a: "LearningClarity est une plateforme d'étude avec IA pour le web, l'iPhone et Android. Elle transforme n'importe quel sujet que vous décrivez, ou vos propres notes et PDF, en leçons pas à pas, quiz, examens chronométrés, podcasts et tutorat vocal, et peut se conclure par un certificat que tout le monde peut vérifier."
   - group: "Bien démarrer"
     q: "À qui s'adresse LearningClarity ?"
-    a: "Aux apprenants individuels, aux étudiants qui préparent un examen, aux parents qui aident leur enfant, aux enseignants et aux équipes qui forment leur personnel. Les explications et les questions sont adaptées à l'âge de l'apprenant, déterminé à partir de la date de naissance indiquée à l'inscription."
+    a: "Il peut aider les lycéens, les familles pratiquant l’instruction en famille, les parents qui accompagnent leurs enfants, les professeurs particuliers, les apprenants autonomes et les équipes de formation. Les adultes peuvent utiliser leur propre compte pour préparer des explications à transmettre hors plateforme aux plus jeunes. Learning Clarity est accessible à partir de 15 ans. De 15 à 17 ans, un parent ou tuteur légal doit examiner et accepter les conditions avec l’apprenant et lui donner son autorisation avant l’inscription. Les moins de 15 ans ne peuvent pas utiliser le service."
+  - group: "Bien démarrer"
+    q: "Comment utiliser Learning Clarity pour l’instruction en famille, le lycée ou le soutien scolaire ?"
+    a: "Organisez la semaine avec votre programme, des notes autorisées ou un sujet précis. Les élèves admissibles peuvent suivre Explain Mode, faire un quiz sans notes, revoir les points faibles et essayer un examen chronométré. Parents et professeurs particuliers peuvent préparer des explications et des questions, puis suivre les progrès via Supervision uniquement après acceptation de l’élève. Pour les plus jeunes, seul l’adulte utilise la plateforme et enseigne hors ligne ; ce n’est ni une école, ni un programme agréé, ni un substitut à un enseignant qualifié."
   - group: "Bien démarrer"
     q: "Comment créer un compte ?"
     a: "Inscrivez-vous sur le web, dans l'application iPhone ou dans l'application Android avec votre compte Google, Microsoft ou Apple, ou avec une adresse e-mail et un mot de passe. Pendant la prise en main, vous indiquez votre date de naissance et choisissez votre langue. [Guide de démarrage rapide](https://www.learningclarity.ai/help/quick-start/)."
@@ -72,13 +75,13 @@ faq:
     a: "Soyez précis et indiquez votre objectif ou votre niveau. « Algorithmes d'apprentissage supervisé pour la classification, pour un examen d'analyste de données » donne une feuille de route plus nette que « Machine learning ». [Créer votre premier sujet](https://www.learningclarity.ai/help/create-topic/)."
   - group: "Créer des sujets et importer des supports"
     q: "Quels fichiers puis-je importer ?"
-    a: "Des PDF jusqu'à 40 Mo chacun, des images PNG, JPG ou JPEG jusqu'à 10 Mo chacune (7 au maximum par import) et des fichiers texte brut .txt jusqu'à 5 Mo, avec jusqu'à 50 Mo par import. Plusieurs fichiers importés ensemble sont lus comme un seul ensemble de supports. [Étudier à partir de vos propres notes](https://www.learningclarity.ai/help/own-notes/)."
+    a: "Sur le web : Word (.docx) et PDF jusqu’à 40 Mo chacun, PowerPoint (.pptx) jusqu’à 100 Mo, images PNG/JPG/JPEG jusqu’à 10 Mo par image (50 au maximum), .md/.txt jusqu’à 5 Mo et liens https:// publics. Les applis mobiles et comptes d’organisation acceptent actuellement PDF, images et texte brut. [Guide d’importation](https://www.learningclarity.ai/help/own-notes/)."
   - group: "Créer des sujets et importer des supports"
     q: "Puis-je importer des documents Word ou des présentations PowerPoint ?"
-    a: "Pas directement. Exportez-les d'abord en PDF, et ils s'importeront normalement."
+    a: "Oui, sur le web. Sur mobile et dans les comptes d’organisation, enregistrez d’abord Word ou PowerPoint en PDF."
   - group: "Créer des sujets et importer des supports"
     q: "Puis-je importer des vidéos, des enregistrements audio ou des liens YouTube ?"
-    a: "Non. Les fichiers audio et vidéo, y compris les enregistrements de cours, ainsi que les liens YouTube ne sont pas acceptés comme sources. Utilisez plutôt les diapositives, les notes ou une transcription au format PDF ou texte."
+    a: "Les fichiers audio et vidéo ne peuvent pas être importés. Choisissez À partir d’une vidéo YouTube pour les vidéos publiques contenant un enseignement oral de 2 à 60 minutes. Les vidéos privées, en direct, avec restriction d’âge ou uniquement musicales ne sont pas acceptées. Sinon utilisez les diapositives, notes ou une transcription. [Créer un sujet](https://www.learningclarity.ai/help/create-topic/)."
   - group: "Créer des sujets et importer des supports"
     q: "Pourquoi l'import de mon PDF a-t-il échoué ?"
     a: "Les causes les plus fréquentes sont un PDF scanné sans couche de texte (si vous ne pouvez pas sélectionner le texte, l'application ne peut pas le lire), un PDF protégé par mot de passe ou un fichier qui dépasse la taille maximale. Déverrouillez le fichier, utilisez une version textuelle ou répartissez les supports volumineux sur plusieurs sujets plus petits."
@@ -189,7 +192,7 @@ faq:
     a: "La plateforme affiche en permanence le pourcentage de votre allocation utilisé, et chaque fonctionnalité est clairement signalée lorsqu'elle utilise votre allocation : vous le savez avant d'appuyer."
   - group: "Formules et paiements"
     q: "Et si j'ai besoin de plus dans le mois ?"
-    a: "Passez à une formule supérieure, ou achetez une recharge ponctuelle à 4,99 $ qui ajoute une allocation équivalente à Bronze. Vous pouvez en acheter plusieurs, et chaque recharge est facturée une seule fois, pas chaque mois."
+    a: "Avec un abonnement actif, passez à une formule supérieure ou achetez un usage supplémentaire pour 1,99 $ en paiement unique, non mensuel. Vérifiez la quantité incluse sur l’écran d’achat. [Offres et usage](https://www.learningclarity.ai/help/credits/)."
   - group: "Formules et paiements"
     q: "J'ai déjà acheté des crédits. Fonctionnent-ils encore ?"
     a: "Oui. Les crédits déjà achetés continuent de fonctionner comme avant, jusqu'à épuisement."
@@ -216,7 +219,7 @@ faq:
     a: "Oui. Il existe des applications pour iPhone et Android, et la version web fonctionne dans n'importe quel navigateur à jour. Votre bibliothèque, votre progression et votre formule sont partagées entre tous vos appareils. [Appareils, navigateurs et application](https://www.learningclarity.ai/help/devices/)."
   - group: "Langues, appareils et accessibilité"
     q: "LearningClarity convient-il aux enfants ?"
-    a: "Oui. Les explications, les exemples et les questions sont adaptés à l'âge de l'apprenant, et les parents, enseignants ou mentors peuvent suivre sa progression grâce à Supervision (suivi), qui ne démarre qu'avec l'accord des deux parties."
+    a: "Learning Clarity est accessible à partir de 15 ans. De 15 à 17 ans, un parent ou tuteur légal doit examiner et accepter les conditions avec l’apprenant et lui donner son autorisation avant l’inscription. Les moins de 15 ans ne peuvent pas utiliser le service. La supervision est distincte de l’autorisation d’inscription et ne démarre qu’après acceptation de l’autre partie."
   - group: "Langues, appareils et accessibilité"
     q: "LearningClarity est-il accessible ?"
     a: "Il est conçu selon les bonnes pratiques d'accessibilité web. Vous pouvez naviguer dans l'application au clavier, les éléments interactifs sont étiquetés et le design utilise un contraste élevé. **Listen** (écouter) peut aussi lire les explications à voix haute quand vous préférez ne pas lire à l'écran."
@@ -252,6 +255,8 @@ faq:
 Vous découvrez LearningClarity, ou vous vous demandez s'il correspond à votre façon d'étudier ? Cette **FAQ de la plateforme d'étude Learning Clarity** rassemble les questions les plus fréquentes, du prix aux fichiers que vous pouvez importer, en passant par le fonctionnement des certificats. Les réponses proviennent de la page d'accueil de LearningClarity et du [centre d'aide LearningClarity](https://www.learningclarity.ai/help/), où chaque thème dispose d'un guide complet.
 
 Cette FAQ répond à plus de 60 questions fréquentes sur LearningClarity, regroupées par thème. Chaque réponse renvoie, lorsqu'il en existe un, au guide complet du centre d'aide.
+
+Learning Clarity est accessible à partir de 15 ans. De 15 à 17 ans, un parent ou tuteur légal doit examiner et accepter les conditions avec l’apprenant et lui donner son autorisation avant l’inscription. Les moins de 15 ans ne peuvent pas utiliser le service.
 
 {% include scene.html n=1 %}
 
