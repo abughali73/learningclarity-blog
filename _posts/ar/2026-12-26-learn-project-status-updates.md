@@ -74,3 +74,5 @@ faq: [{"q":"ما العناصر المهمة في تقرير حالة المشر
 إذا كنت تستعد لمسؤولية جديدة، اقرأ أيضًا [قصة التدرّب على مقابلة عمل بصوت مسموع](/ar/2026/12/graduate-interview-practice-out-loud/). يشرح [دليل التعلّم للعمل](https://www.learningclarity.ai/help/learning-for-work/) كيفية تقسيم هدفك المهني إلى جلسات قصيرة.
 
 حدّد اليوم مهارة واحدة لتتعلّمها. استخدم مواد افتراضية أو عامة ومصرّحًا بها، واحترم سرية عملك، واقرأ [شروط الاستخدام](https://www.learningclarity.ai/termsofservice/) قبل التسجيل. تساعدك LearningClarity على اكتساب المهارة، لكنك تظل مسؤولًا عن تطبيقها في عملك.
+
+استكشف [LearningClarity للمهنيين الشباب](https://www.learningclarity.ai/for/ar/young-professionals/) لأفكار أخرى للتعلّم المهني.
