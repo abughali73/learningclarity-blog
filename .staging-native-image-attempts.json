@@ -92,6 +92,10 @@
     {
       "src": "/assets/img/posts/plan-first-tutoring-session-quiz-scene-1.webp",
       "status": "validated"
+    },
+    {
+      "src": "/assets/img/posts/plan-first-tutoring-session-quiz-scene-2.webp",
+      "status": "attempt_reserved"
     }
   ]
 }
