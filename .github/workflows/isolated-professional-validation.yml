@@ -1,0 +1,59 @@
+name: Isolated professional editorial and upload correction check
+on:
+  push:
+    branches: [test/blog-professional-audiences-20261226]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: 882fc618ecc44102baf655772c3c011b6c904a04
+          persist-credentials: false
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
+      - name: Unit tests and audience plan
+        run: |
+          test "$(git rev-parse HEAD)" = 882fc618ecc44102baf655772c3c011b6c904a04
+          python3 -m pip install pyyaml
+          python3 -m unittest discover -s tools -p test_editorial.py -v
+          python3 tools/test_age_eligibility.py
+          python3 tools/editorial.py plan
+      - name: Production build
+        run: |
+          gem install github-pages --no-document
+          JEKYLL_ENV=production jekyll build --trace
+      - name: Verify corrected rendered archive in all locales
+        run: |
+          PYTHONPATH=tools python3 - <<'PY'
+          from pathlib import Path
+          import xml.etree.ElementTree as ET
+          from editorial import read_post, ROOT
+          from verify_live_post import LANGS, BASE, check_page, check
+          from urllib.parse import urlsplit
+          site=Path('_site')
+          def fetch(url,image=False):
+            path=site/urlsplit(url).path.lstrip('/')
+            if path.is_dir(): path=path/'index.html'
+            if image: return path.is_file() and path.stat().st_size>32
+            return path.read_text(encoding='utf8')
+          assert not check('2026-12-24-affordable-tutoring-alternative-two-kids.md',fetch=fetch)
+          entries={node.findtext('{*}loc'):node.findtext('{*}lastmod') for node in ET.parse(site/'sitemap.xml').getroot().findall('{*}url')}
+          for slug in ('study-your-own-pdfs-with-ai','learningclarity-ai-study-app-faq'):
+            urls={lang:f'{BASE}/{lang}/2026/10/{slug}/' for lang in LANGS}
+            for lang,url in urls.items():
+              fm,body=read_post(ROOT/'_posts'/lang/f'2026-10-23-{slug}.md')
+              html=fetch(url)
+              failures=check_page(html,url,fm,urls)
+              assert not failures,(url,failures)
+              assert entries.get(url,'').startswith('2026-12-26'),(url,entries.get(url))
+              assert 'https://www.learningclarity.ai/help/own-notes/' in html,url
+              if 'pdfs' in slug:
+                assert '.docx' in html and '.pptx' in html and 'https://www.learningclarity.ai/help/create-topic/' in html,url
+              print('PASS',url,entries[url])
+          print('PASS: 10 corrected archive pages, canonical/hreflang/schema/sitemap and links, current recent family pages/feed/images')
+          PY
