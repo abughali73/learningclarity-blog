@@ -74,3 +74,5 @@ Elle compare ensuite son texte à chaque fait du dossier fictif. Une réponse co
 Pour une autre façon de répéter une explication en début de carrière, lisez notre [histoire de préparation orale à un entretien](/fr/2026/12/graduate-interview-practice-out-loud/). Le [guide d’apprentissage professionnel](https://www.learningclarity.ai/help/learning-for-work/) présente une approche en sessions courtes.
 
 Choisissez aujourd’hui une compétence précise. Travaillez avec des exemples fictifs ou des ressources publiques autorisées, respectez les règles de confidentialité de votre employeur et consultez les [conditions d’utilisation](https://www.learningclarity.ai/termsofservice/) avant de vous inscrire. LearningClarity vous aide à apprendre, mais la responsabilité de votre travail reste la vôtre.
+
+Explorez [LearningClarity pour les jeunes professionnels](https://www.learningclarity.ai/for/fr/young-professionals/) pour d’autres idées d’apprentissage au travail.
