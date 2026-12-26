@@ -28,7 +28,7 @@
 {% include subscribe.html lang=include.lang compact=true %}
 {%- endif %}
 </div>
-<ul class="search-results" id="search-results">
+<ul class="search-results home-post-grid" id="search-results">
   {%- for post in posts -%}
   {% include post-card.html post=post i=forloop.index0 %}
   {%- endfor -%}
