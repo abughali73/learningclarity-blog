@@ -2,7 +2,7 @@
 title: "Study your own PDFs with AI: turn course files into lessons"
 description: "Study your own PDFs with AI: upload lecture slides, notes or a training handbook and LearningClarity builds a topic you can learn, quiz and master."
 date: 2026-10-23 12:15:17 +0300
-last_modified_at: 2026-10-27 11:00:00 +0300
+last_modified_at: 2026-12-26 18:54:17 +0200
 lang: en
 ref: study-your-own-pdfs-with-ai
 capability: upload-material
@@ -18,7 +18,7 @@ ad:
   items:
     - icon: upload
       title: "Upload what you have"
-      bullets: ["PDF, images or plain text files", "Export Word and slides to PDF first"]
+      bullets: ["PDF, images and plain text", "Web: Word, PowerPoint, Markdown and links"]
     - icon: target
       title: "Study what's required"
       bullets: ["Exactly what your course covers", "Or what your employer requires"]
@@ -27,7 +27,7 @@ ad:
       bullets: ["Explain, Quiz and Exam modes", "Progress tracked for each subtopic"]
     - icon: bulb
       title: "Good to know"
-      bullets: ["Video and YouTube links aren't supported", "Scanned or locked PDFs can't be read"]
+      bullets: ["Public spoken YouTube: 2–60 minutes", "Web scans supported; locked PDFs not read"]
   footnote: ""
 hero_image:
   src: /assets/img/posts/study-your-own-pdfs-with-ai-cinematic.webp
@@ -63,17 +63,17 @@ It's exam week, and your course lives in a folder: a stack of lecture slides sav
 
 General study platforms teach a subject in general. Your exam, though, tests *your* course: the definitions your lecturer used, the cases in your reader, the procedures in your company's handbook. When you learn from your own material, you study exactly what your course or employer requires, and nothing you'll never be asked about.
 
-That matters for more than students. A new employee can upload an onboarding guide. A training team can start from the manual they already wrote. A parent can upload a worksheet or a set of class notes a child brought home.
+That matters beyond students. A new employee can learn from an approved, non-confidential onboarding guide. A training team can use public or authorized training material. Parents can study a worksheet on their own account to help a learner offline. Never upload confidential workplace, customer or pupil records without authorization; use invented or publicly reusable examples instead.
 
 ## How to turn lecture slides into lessons
 
 {% include scene.html n=2 %}
 
-1. **Upload a file.** LearningClarity accepts PDFs, images (PNG, JPG or JPEG) and plain text files. Word documents and PowerPoint decks can't be uploaded directly, so export them to PDF first; every word processor and presentation tool can do this from its File menu.
+1. **Upload your material.** On the website, use PDF or Word (.docx) files up to 40 MB, PowerPoint (.pptx) up to 100 MB, images (PNG, JPG or JPEG) up to 10 MB each (50 per upload), Markdown or plain text up to 5 MB, or a public HTTPS web page. Phone apps and organization accounts currently accept PDF, images and plain text; convert Word or slides for those accounts. See the [current upload guide](https://www.learningclarity.ai/help/own-notes/).
 2. **Let it build the topic.** LearningClarity reads the content and builds a topic from it, with its own subtopics.
 3. **Choose what to focus on.** Pick the subtopics you need right now. Completion is tracked for each one, so you can see what's left before the exam.
 
-Two things to know before you start. Video files, audio recordings and YouTube links aren't supported as sources, so stick to documents. And a PDF has to contain real text: a scanned page with no text layer, or a password-protected file, can't be read. If you only need a quick overview of a subject, typing a short description of the topic is the fastest route.
+Scanned PDFs work on the website through text recognition; faint or handwritten scans may need a clearer copy. Password-protected PDFs cannot be read. Audio and video files cannot be uploaded; instead, [create a topic from a YouTube video](https://www.learningclarity.ai/help/create-topic/) when the public spoken lesson lasts 2 to 60 minutes. Private, live, age-restricted or music-only videos are not supported. For a general overview, describe the topic in your own words.
 
 ## From your notes to real understanding
 
@@ -93,4 +93,4 @@ When you think you've got it, switch to **Quiz Mode** for low-pressure practice.
 - **Days 2 to 4:** work through them in Explain Mode, a few each day.
 - **Day 5:** take a quiz on the weakest subtopics, then an exam on the full topic.
 
-Ready to try it with your own files? [Create your free LearningClarity account](https://www.learningclarity.ai). Every new account starts with a free first week of fair use.
+Ready to try with your own authorized files? [Start with LearningClarity](https://www.learningclarity.ai). Eligible new accounts receive one free week of fair use. Learners must be 15 or older; those aged 15–17 need their parent or legal guardian to review and agree to the [Terms](https://www.learningclarity.ai/termsofservice/) with them and give permission before registration.
