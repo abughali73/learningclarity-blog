@@ -11,11 +11,11 @@ jobs:
     steps:
       - uses: actions/checkout@v6
         with:
-          ref: 4221fc2c2c6d6d93a8d7e019646420a3caeadb60
+          ref: dc442202b06d709d6e53e02b3f31e0c59fae4716
           persist-credentials: false
       - name: Native legacy correction age and structural check
         run: |
-          test "$(git rev-parse HEAD)" = 4221fc2c2c6d6d93a8d7e019646420a3caeadb60
+          test "$(git rev-parse HEAD)" = dc442202b06d709d6e53e02b3f31e0c59fae4716
           python3 -m pip install pyyaml
           python3 tools/test_age_eligibility.py
           PYTHONPATH=tools python3 - <<'PY'
