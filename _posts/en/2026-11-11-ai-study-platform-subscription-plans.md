@@ -2,6 +2,7 @@
 title: "AI Study Platform Subscription: LearningClarity's New Plans"
 description: "Our AI study platform subscription starts with a free week, then plans from $3.99 a month, a live usage meter and top-ups. See which plan fits you."
 date: 2026-11-11 09:00:00 +0200
+last_modified_at: 2026-12-26 18:15:00 +0200
 lang: en
 ref: ai-study-platform-subscription-plans
 capability: subscription
@@ -55,7 +56,7 @@ faq:
   - q: "Can I try LearningClarity for free?"
     a: "Yes. When you sign up, you get one week of free use with a fair usage allowance, so you can try the platform before choosing a plan."
   - q: "What happens if I need more usage in a month?"
-    a: "You can upgrade to a larger plan, or buy a top-up for $4.99 that adds one Bronze-sized allowance. Top-ups are available to subscribers on Bronze, Silver or Gold, can be bought in multiples and are charged once, not every month."
+    a: "With an active plan, upgrade or buy extra usage for $1.99 as a one-time purchase, not a monthly charge. Check the purchase screen for the amount included. [Plans and usage](https://www.learningclarity.ai/help/credits/)."
 ---
 Today we are introducing an **AI study platform subscription** for LearningClarity. Many of you told us you study a little almost every day, and you would rather have one small, predictable monthly price than keep an eye on credit balances.
 
@@ -90,7 +91,7 @@ Three weeks before her exam, Ingrid checks the meter on a Sunday night: 70% used
 
 ## When you need more: top up or upgrade
 
-**Buy a top-up.** For **$4.99**, a top-up adds one Bronze-sized allowance. You can buy several at once, and each purchase is charged once, not every month. Top-ups are available only with an active Bronze, Silver or Gold subscription, not during the free week. Ingrid buys one for her exam week.
+**Buy extra usage.** The current Help lists a one-time extra-usage purchase for **$1.99** with an active plan. Check the purchase screen for the amount included. Ingrid buys extra usage for her exam week.
 
 **Move to a larger plan.** If more intensive study becomes your normal, Silver and Gold give you far more room each month.
 
@@ -102,7 +103,7 @@ Three weeks before her exam, Ingrid checks the meter on a Sunday night: 70% used
 | Bronze | 1× (base) | $3.99 | $45.99 |
 | Silver | 3× Bronze | $11.99 | $136.99 |
 | Gold | 8× Bronze | $31.99 | $363.99 |
-| Top-up (subscribers only, one-off) | +1× Bronze | $4.99 each | n/a |
+| Extra usage (subscribers only, one-off) | Shown at purchase | $1.99 | n/a |
 
 For every plan, paying yearly costs less than twelve monthly payments.
 

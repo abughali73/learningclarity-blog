@@ -12,7 +12,7 @@
     - LearningClarity follows the material's own structure (its table of contents, headings or slide titles), so the subtopics match your material and the lessons use its own examples.
     - You can add notes for the AI and choose the learning language before creating the content.
     - Lets learners study exactly what their course or employer requires.
-    - Audio and video files (including lecture recordings) and YouTube links can't be used as sources for an upload.
+    - Audio and video files (including lecture recordings) cannot be uploaded. Public YouTube videos with spoken teaching, 2 to 60 minutes long, can be used via From a YouTube video. Private, live, age-restricted and music-only videos are not supported.
     - For now the new upload features (Word, PowerPoint and Markdown files, photos and scans, web page links, topic/course/plan sizing) are in the web app only; they are coming to the iPhone and Android apps later.
 - key: describe-topic
   name: Create a topic by describing it
@@ -169,7 +169,7 @@
     - "After the free week, individuals choose a monthly or yearly plan: Bronze $3.99 a month or $45.99 a year; Silver (3x the Bronze allowance) $11.99 a month or $136.99 a year; Gold (8x the Bronze allowance) $31.99 a month or $363.99 a year. Prices are in US dollars."
     - For every plan, paying yearly costs less than twelve monthly payments.
     - The platform always shows the percentage of your allowance used, and every feature is clearly labelled when it uses your allowance.
-    - "Need more in a month? Upgrade to a larger plan, or buy a one-off top-up for $4.99 that adds one Bronze-sized allowance; top-ups can be bought in multiples and are charged once, not every month."
+    - "Need more in a month? With an active personal plan, upgrade or buy extra usage for $1.99 as a one-off purchase. The purchase screen shows the amount included. Do not describe it as a Bronze-sized allowance."
     - Credits that existing users already bought keep working as before until they are used up.
     - Do not mention free credits, credit packs, "no subscription" or "credits never expire"; that pricing model was retired on 5 November 2026.
 - key: referral
@@ -192,4 +192,5 @@
 - key: age-adapted
   name: Age-adapted learning
   facts:
+    - Learning Clarity is for eligible learners aged 15 or older. Ages 15–17 require parent/legal guardian review and agreement to the Terms with the learner and permission before registration. Under-15s must not use the service. Supervision acceptance is separate.
     - Onboarding collects date of birth; explanations, examples and questions are pitched at the learner's age.

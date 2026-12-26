@@ -2,6 +2,7 @@
 title: "Why doesn't the Moon fall? Learn gravity with your teen"
 description: "A dad and his 16-year-old daughter explore gravity at their own levels over ten days, then use a tennis ball to explain why the Moon stays in orbit."
 date: 2026-12-21 09:02:05 +0200
+last_modified_at: 2026-12-25 14:12:24 +0200
 lang: en
 ref: explain-gravity-to-a-child
 capability: age-adapted

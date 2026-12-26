@@ -2,6 +2,7 @@
 title: "Pourquoi la Lune ne tombe pas : comprendre la gravité avec son ado"
 description: "Un père et sa fille de 16 ans étudient la gravité chacun à son niveau pendant dix jours et découvrent avec une balle de tennis pourquoi la Lune reste en orbite."
 date: 2026-12-21 09:02:05 +0200
+last_modified_at: 2026-12-25 14:12:24 +0200
 lang: fr
 ref: explain-gravity-to-a-child
 capability: age-adapted

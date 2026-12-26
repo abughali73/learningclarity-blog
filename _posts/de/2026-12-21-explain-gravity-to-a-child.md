@@ -2,6 +2,7 @@
 title: "Warum fällt der Mond nicht? Schwerkraft mit Teenagern lernen"
 description: "Ein Vater und seine 16-jährige Tochter lernen Schwerkraft auf ihrem eigenen Niveau und verstehen, warum der Mond in seiner Umlaufbahn bleibt."
 date: 2026-12-21 09:02:05 +0200
+last_modified_at: 2026-12-25 14:12:24 +0200
 lang: de
 ref: explain-gravity-to-a-child
 capability: age-adapted

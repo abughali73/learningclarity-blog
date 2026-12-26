@@ -2,6 +2,7 @@
 title: "¿Por qué no se cae la Luna? Aprende gravedad con tu adolescente"
 description: "Un padre y su hija de 16 años aprenden sobre la gravedad a su nivel durante diez días y descubren con una pelota de tenis por qué la Luna sigue en órbita."
 date: 2026-12-21 09:02:05 +0200
+last_modified_at: 2026-12-25 14:12:24 +0200
 lang: es
 ref: explain-gravity-to-a-child
 capability: age-adapted

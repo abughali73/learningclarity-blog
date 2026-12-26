@@ -2,6 +2,7 @@
 title: "KI-Lernplattform im Abo: die neuen LearningClarity-Tarife"
 description: "Das Abo unserer KI-Lernplattform beginnt mit einer Gratiswoche, dann Tarife ab 3,99 $ im Monat, eine stets sichtbare Nutzungsanzeige und Aufladungen."
 date: 2026-11-11 09:00:00 +0200
+last_modified_at: 2026-12-26 18:15:00 +0200
 lang: de
 ref: ai-study-platform-subscription-plans
 capability: subscription
@@ -55,7 +56,7 @@ faq:
   - q: "Kann ich LearningClarity kostenlos testen?"
     a: "Ja. Nach der Registrierung nutzen Sie die Plattform eine Woche lang kostenlos mit einem fairen Nutzungskontingent, bevor Sie einen Tarif wählen."
   - q: "Was, wenn ich in einem Monat mehr Nutzung brauche?"
-    a: "Sie können auf einen größeren Tarif wechseln oder für 4,99 $ eine Aufladung kaufen, die ein Kontingent in Höhe von Bronze hinzufügt. Aufladungen lassen sich mehrfach kaufen und werden einmalig berechnet, nicht monatlich. Aufladungen stehen nur Abonnentinnen und Abonnenten von Bronze, Silver oder Gold zur Verfügung."
+    a: "Bei aktivem Tarif können Sie den Tarif erhöhen oder Zusatznutzung für 1,99 $ einmalig kaufen, nicht monatlich. Die Kaufansicht zeigt die enthaltene Menge. [Tarife und Nutzung](https://www.learningclarity.ai/help/credits/)."
 ---
 Heute führen wir das **Abo für die KI-Lernplattform** LearningClarity ein. Viele von Ihnen haben uns gesagt, dass sie fast jeden Tag ein wenig lernen und lieber einen kleinen, planbaren Monatspreis zahlen, als ständig ein Credit-Guthaben im Auge zu behalten.
 
@@ -90,7 +91,7 @@ Drei Wochen vor der Prüfung schaut Ingrid an einem Sonntagabend auf die Anzeige
 
 ## Wenn Sie mehr brauchen: aufladen oder upgraden
 
-**Kaufen Sie eine Aufladung (Top-up).** Für **4,99 $** fügt eine Aufladung ein Kontingent in Höhe von Bronze hinzu. Sie können mehrere auf einmal kaufen, und jeder Kauf wird einmalig berechnet, nicht monatlich. Aufladungen sind nur mit einem aktiven Bronze-, Silver- oder Gold-Abonnement erhältlich, nicht während der Gratiswoche. Ingrid kauft eine für ihre Prüfungswoche.
+**Kaufen Sie Zusatznutzung.** Die aktuelle Hilfe nennt **1,99 $** als einmalige Zahlung bei einem aktiven Tarif. Die Kaufansicht zeigt die enthaltene Menge. Ingrid kauft Zusatznutzung für ihre Prüfungswoche.
 
 **Wechseln Sie auf einen größeren Tarif.** Wenn intensives Lernen zu Ihrem Normalfall wird, geben Ihnen Silver und Gold jeden Monat deutlich mehr Spielraum.
 
@@ -102,7 +103,7 @@ Drei Wochen vor der Prüfung schaut Ingrid an einem Sonntagabend auf die Anzeige
 | Bronze | 1× (Basis) | 3,99 $ | 45,99 $ |
 | Silver | 3× Bronze | 11,99 $ | 136,99 $ |
 | Gold | 8× Bronze | 31,99 $ | 363,99 $ |
-| Aufladung (nur für Abonnenten, einmalig) | +1× Bronze | je 4,99 $ | Entfällt |
+| Zusatznutzung (nur für Abonnenten, einmalig) | Beim Kauf angezeigt | 1,99 $ | Entfällt |
 
 Bei jedem Tarif ist die jährliche Zahlung günstiger als zwölf Monatszahlungen.
 
