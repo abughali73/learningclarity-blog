@@ -127,3 +127,5 @@ Neris uses [Quiz Mode](https://www.learningclarity.ai/help/quiz-mode/) to practi
 The distinction matters: a practice quiz can help you assess understanding, but it cannot certify the accuracy of a real meeting summary. A human still needs to verify the source and decide whether the document is suitable to share.
 
 If you're building your AI skills, read our [guide to AI literacy at work](/en/2026/12/ai-literacy-at-work-myth/) and review the [Terms of Service](https://www.learningclarity.ai/termsofservice/) before using the platform. Start with one invented meeting, one unsupported claim and one careful correction. The ability to explain why a sentence is wrong is more important than the ability to make it sound polished.
+
+For another structured way to practise, explore [AI skills for work](https://www.learningclarity.ai/for/ai-skills-at-work/).
