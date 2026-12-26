@@ -57,6 +57,7 @@
     {%- if site.subscribe.enabled %}{%- unless page.no_subscribe %}
     {% include subscribe.html lang=lang %}
     {%- endunless %}{%- endif %}
+    {% include blog-measurement.html lang=lang %}
   </main>
   <footer class="site-footer">
     <div class="wrap">

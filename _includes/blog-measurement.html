@@ -1,0 +1,74 @@
+{% assign mlang = include.lang | default: 'en' %}
+{% case mlang %}
+{% when 'en' %}
+{% assign measurement_9 = 'Measurement preferences' %}
+{% assign measurement_0 = 'Optional blog measurement' %}
+{% assign measurement_1 = 'Allow a first-party count of this visit to improve the guides? We record the article, language and broad source with a random session ID. No cookies, contact details or advertising profile.' %}
+{% assign measurement_2 = 'Allow measurement' %}
+{% assign measurement_3 = 'No thanks' %}
+{% assign measurement_4 = 'Withdraw / erase this session' %}
+{% assign measurement_5 = 'Measurement on for this session.' %}
+{% assign measurement_6 = 'Measurement off.' %}
+{% assign measurement_7 = 'Erasing measurement…' %}
+{% assign measurement_8 = 'Measurement unavailable.' %}
+{% when 'ar' %}
+{% assign measurement_9 = 'تفضيلات القياس' %}
+{% assign measurement_0 = 'قياس اختياري للمدونة' %}
+{% assign measurement_1 = 'هل تسمح بقياس هذه الزيارة لتحسين الأدلة؟ نسجل المقال واللغة والمصدر العام مع معرّف جلسة عشوائي. لا نستخدم ملفات تعريف الارتباط أو بيانات الاتصال أو ملفات إعلانية.' %}
+{% assign measurement_2 = 'السماح بالقياس' %}
+{% assign measurement_3 = 'لا، شكرًا' %}
+{% assign measurement_4 = 'سحب الموافقة ومحو هذه الجلسة' %}
+{% assign measurement_5 = 'القياس مفعّل لهذه الجلسة.' %}
+{% assign measurement_6 = 'القياس متوقف.' %}
+{% assign measurement_7 = 'جارٍ محو القياس…' %}
+{% assign measurement_8 = 'القياس غير متاح.' %}
+{% when 'de' %}
+{% assign measurement_9 = 'Messeinstellungen' %}
+{% assign measurement_0 = 'Optionale Blog-Messung' %}
+{% assign measurement_1 = 'Dürfen wir diesen Besuch zählen, um die Ratgeber zu verbessern? Wir speichern Artikel, Sprache und grobe Quelle mit einer zufälligen Sitzungs-ID. Keine Cookies, Kontaktdaten oder Werbeprofile.' %}
+{% assign measurement_2 = 'Messung erlauben' %}
+{% assign measurement_3 = 'Nein danke' %}
+{% assign measurement_4 = 'Einwilligung widerrufen / Sitzung löschen' %}
+{% assign measurement_5 = 'Messung für diese Sitzung aktiv.' %}
+{% assign measurement_6 = 'Messung aus.' %}
+{% assign measurement_7 = 'Messdaten werden gelöscht…' %}
+{% assign measurement_8 = 'Messung nicht verfügbar.' %}
+{% when 'es' %}
+{% assign measurement_9 = 'Preferencias de medición' %}
+{% assign measurement_0 = 'Medición opcional del blog' %}
+{% assign measurement_1 = '¿Permites contar esta visita para mejorar las guías? Guardamos el artículo, el idioma y el origen general con un identificador aleatorio de sesión. Sin cookies, datos de contacto ni perfiles publicitarios.' %}
+{% assign measurement_2 = 'Permitir medición' %}
+{% assign measurement_3 = 'No, gracias' %}
+{% assign measurement_4 = 'Retirar permiso / borrar esta sesión' %}
+{% assign measurement_5 = 'Medición activa para esta sesión.' %}
+{% assign measurement_6 = 'Medición desactivada.' %}
+{% assign measurement_7 = 'Borrando la medición…' %}
+{% assign measurement_8 = 'Medición no disponible.' %}
+{% when 'fr' %}
+{% assign measurement_9 = 'Préférences de mesure' %}
+{% assign measurement_0 = 'Mesure facultative du blog' %}
+{% assign measurement_1 = 'Autorisez-vous le comptage de cette visite pour améliorer les guides ? Nous enregistrons l’article, la langue et la source générale avec un identifiant de session aléatoire. Aucun cookie, aucune coordonnée ni aucun profil publicitaire.' %}
+{% assign measurement_2 = 'Autoriser la mesure' %}
+{% assign measurement_3 = 'Non merci' %}
+{% assign measurement_4 = 'Retirer mon accord / effacer cette session' %}
+{% assign measurement_5 = 'Mesure active pour cette session.' %}
+{% assign measurement_6 = 'Mesure désactivée.' %}
+{% assign measurement_7 = 'Effacement des données…' %}
+{% assign measurement_8 = 'Mesure indisponible.' %}
+{% endcase %}
+<section id="lc-blog-measurement" hidden aria-labelledby="lc-blog-measurement-title"
+  data-article="{{ page.ref | escape }}" data-locale="{{ mlang | escape }}"
+  data-endpoint="{{ site.subscribe.endpoint }}/blog-measure-session"
+  data-on="{{ measurement_5 | escape }}" data-off="{{ measurement_6 | escape }}"
+  data-erasing="{{ measurement_7 | escape }}" data-unavailable="{{ measurement_8 | escape }}">
+  <div data-prompt hidden>
+    <h2 id="lc-blog-measurement-title">{{ measurement_0 }}</h2>
+    <p>{{ measurement_1 }}</p>
+    <button class="btn" type="button" data-allow>{{ measurement_2 }}</button>
+    <button class="btn" type="button" data-decline>{{ measurement_3 }}</button>
+  </div>
+  <button type="button" data-change hidden>{{ measurement_9 }}</button>
+  <button type="button" data-revoke hidden>{{ measurement_4 }}</button>
+  <p role="status" aria-live="polite" data-status></p>
+</section>
+<script src="/assets/js/blog-measurement.js" defer></script>
