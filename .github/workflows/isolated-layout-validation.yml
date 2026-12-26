@@ -1,0 +1,109 @@
+name: Native blog layout browser verification (isolated)
+on:
+  push:
+    branches: [test/wide-native-blog-listing]
+permissions:
+  contents: read
+jobs:
+  layout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: 7013e8a7937b0a08fe279f26a34ecd30a04f11c5
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.1'
+      - name: Build exact candidate and baseline
+        run: |
+          test "$(git rev-parse HEAD)" = 7013e8a7937b0a08fe279f26a34ecd30a04f11c5
+          gem install github-pages --no-document
+          JEKYLL_ENV=production jekyll build --trace --destination /tmp/layout-candidate
+          git restore --source=5da1c1be54bc6180d71528c1b796975cf73cc606 -- assets/css/style.css _includes/post-list.html
+          JEKYLL_ENV=production jekyll build --trace --destination /tmp/layout-baseline
+          git restore --source=HEAD -- assets/css/style.css _includes/post-list.html
+          git diff --exit-code
+      - name: Chromium layout and filter regression tests
+        run: |
+          python3 -m pip install playwright
+          python3 -m playwright install chromium
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory /tmp/layout-baseline >/tmp/layout-base.log 2>&1 &
+          python3 -m http.server 8766 --bind 127.0.0.1 --directory /tmp/layout-candidate >/tmp/layout-candidate.log 2>&1 &
+          sleep 2
+          mkdir -p /tmp/layout-screens
+          python3 - <<'PY'
+          from playwright.sync_api import sync_playwright
+          from pathlib import Path
+          import json
+          slugs=['homeschool-weekly-learning-portfolio','maths-revision-equation-error-log','learn-project-status-updates','help-teen-after-practice-quiz','plan-first-tutoring-session-quiz','verify-ai-meeting-summaries','open-book-university-exam']
+          def measure(page,port,path,width,height):
+              page.set_viewport_size({'width':width,'height':height})
+              page.goto(f'http://127.0.0.1:{port}{path}',wait_until='domcontentloaded')
+              page.wait_for_function("document.querySelector('.wrap') !== null")
+              page.wait_for_timeout(250)
+              return page.evaluate("""() => {
+                const bound = (s) => { const e=document.querySelector(s); if(!e)return null;const r=e.getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height} };
+                const list=document.querySelector('#search-results'), cards=list ? [...list.querySelectorAll('.search-card:not([hidden])')] : [];
+                return {viewport:innerWidth,scroll:document.documentElement.scrollWidth,dir:document.dir||document.documentElement.dir,main:bound('main.wrap'),header:bound('.header-row'),footer:bound('.site-footer .wrap'),grid:bound('#search-results'),columns:list ? getComputedStyle(list).gridTemplateColumns.split(' ').length : null,post:bound('article.post'),card:cards.slice(0,3).map(c=>{const r=c.querySelector('a').getBoundingClientRect();return {x:r.x,y:r.y,w:r.width,h:r.height}}),count:cards.length,hrefs:cards.map(c=>c.querySelector('a').getAttribute('href')),form:bound('#search-form'),subscribe:bound('.subscribe-compact')};
+              }""")
+          with sync_playwright() as p:
+              b=p.chromium.launch()
+              page=b.new_page()
+              # The test exercises the site itself; avoid external ad/tracking traffic and submissions.
+              page.route('**/*',lambda r:r.continue_() if r.request.url.startswith('http://127.0.0.1:') else r.abort())
+              for lang in ('en','ar','es','fr','de'):
+                  path='/' if lang=='en' else f'/{lang}/'
+                  sizes=[(1920,1080),(1440,900),(1024,768),(390,844)] if lang in ('en','ar') else [(1440,900)]
+                  for w,h in sizes:
+                      old=measure(page,8765,path,w,h);new=measure(page,8766,path,w,h)
+                      assert new['scroll']<=w+1,(lang,w,new['scroll'])
+                      assert new['count']==old['count'] and new['hrefs']==old['hrefs']
+                      assert all(f'/{lang}/2026/12/{s}/' in new['hrefs'] for s in slugs),(lang,w)
+                      assert new['header']['w']==old['header']['w'] and new['footer']['w']==old['footer']['w']
+                      assert new['form'] and new['subscribe']
+                      if w>=1200:
+                          assert new['columns']==2 and old['columns']==1
+                          assert new['grid']['w']/w>=.88,(lang,w,new['grid'])
+                          assert new['card'][0]['w']>=500
+                          assert abs(new['card'][0]['y']-new['card'][1]['y'])<=1
+                          assert new['card'][2]['y']>new['card'][0]['y']
+                          assert (new['card'][0]['x']>new['card'][1]['x'])==(lang=='ar')
+                      else:
+                          assert new['columns']==old['columns']==1
+                          assert new['main']['w']==old['main']['w']
+                          assert new['card'][0]['w']==old['card'][0]['w']
+                      assert new['dir']==('rtl' if lang=='ar' else 'ltr')
+                      for href in new['hrefs'][:7]:
+                          img=page.locator(f'.search-card a[href="{href}"] img')
+                          assert img.count()==1,(lang,href)
+                          img.scroll_into_view_if_needed()
+                          page.wait_for_function("(href)=>{const i=document.querySelector('.search-card a[href=\"'+href+'\"] img');return i&&i.complete&&i.naturalWidth>0;}",arg=href,timeout=15000)
+                          assert img.evaluate('e=>e.getBoundingClientRect().width')<=img.evaluate('e=>e.naturalWidth')
+                      page.evaluate('window.scrollTo(0,0)')
+                      page.screenshot(path=f'/tmp/layout-screens/{lang}-{w}.png',full_page=False)
+                      # Search filtering, zero results, clear and full original order on the listing.
+                      page.locator('#q').fill('zzzznonexistenttoken987654')
+                      page.wait_for_function("document.querySelectorAll('.search-card:not([hidden])').length===0")
+                      assert page.locator('#search-empty').is_visible()
+                      page.locator('#search-clear').click()
+                      page.wait_for_function('(count)=>document.querySelectorAll(".search-card:not([hidden])").length===count',arg=new['count'])
+                      ranked=[x.get_attribute('href') for x in page.locator('.search-card a').all()]
+                      assert ranked==new['hrefs']
+                      print('PASS',lang,w,'main',round(old['main']['w']),'->',round(new['main']['w']),'grid',round(old['grid']['w']),'->',round(new['grid']['w']),'columns',new['columns'],'cards',new['count'],flush=True)
+              for path in ('/search/','/ar/search/','/en/2026/12/open-book-university-exam/','/ar/2026/12/open-book-university-exam/'):
+                  for w,h in ((1920,1080),(390,844)):
+                      old=measure(page,8765,path,w,h);new=measure(page,8766,path,w,h)
+                      for key in ('main','header','footer','grid','post','columns','card'):
+                          assert old[key]==new[key],(path,w,key,old[key],new[key])
+                      print('UNCHANGED',path,w,flush=True)
+              b.close()
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-blog-layout-screens
+          path: /tmp/layout-screens/
+          retention-days: 3
