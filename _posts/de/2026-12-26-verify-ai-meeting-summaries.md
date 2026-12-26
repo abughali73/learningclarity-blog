@@ -127,3 +127,5 @@ Neris nutzt [Quiz Mode (Quizmodus)](https://www.learningclarity.ai/help/quiz-mod
 Ein Übungsquiz kann helfen, das Verständnis einzuschätzen. Es ist aber kein Nachweis für die Richtigkeit eines realen Besprechungsprotokolls. Ein Mensch muss weiterhin die Quelle überprüfen und entscheiden, ob das Dokument geteilt werden darf.
 
 Wer diese Kenntnisse erweitern möchte, findet Anregungen in unserem [Beitrag zur KI-Kompetenz im Beruf](/de/2026/12/ai-literacy-at-work-myth/). Beachten Sie vor der Nutzung der Plattform die [Nutzungsbedingungen](https://www.learningclarity.ai/termsofservice/). Beginnen Sie mit einer erfundenen Besprechung, einer nicht belegten Aussage und einer sorgfältigen Korrektur. Es ist wichtiger, den Grund für einen Fehler verständlich erklären zu können, als einen möglichst glatten Satz zu schreiben.
+
+Weitere strukturierte Lernmöglichkeiten finden Sie unter [KI-Kompetenz im Arbeitsalltag](https://www.learningclarity.ai/for/de/ai-skills-at-work/).
