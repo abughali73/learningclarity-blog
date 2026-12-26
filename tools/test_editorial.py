@@ -1,0 +1,62 @@
+import tempfile
+import unittest
+from pathlib import Path
+from editorial import audience_plan, validate, TERMS
+from verify_live_post import check_page
+import json
+import yaml
+
+class EditorialTests(unittest.TestCase):
+    def test_rotation(self):
+        self.assertEqual(audience_plan([]), "homeschooling")
+        self.assertEqual(audience_plan([("new", {"audience":"homeschooling"})]), "high-school")
+        docs = [(str(i), {"audience": a}) for i,a in enumerate(("homeschooling","high-school","parents","private-tutors","university","adult-professionals"))]
+        self.assertEqual(audience_plan(docs), "homeschooling")
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.root = Path(self.tmp.name)
+        for lang in ("en","ar","es","fr","de"):
+            d = self.root / "_posts" / lang
+            d.mkdir(parents=True)
+            (d / "2026-12-01-old-guide.md").write_text("---\naudience: adult-professionals\nintent_key: adult-study-guide\n---\nold")
+        self.name = "2026-12-26-new-guide.md"
+        self.help = "https://www.learningclarity.ai/help/credits/"
+        self.posts = {}
+        for lang in ("en","ar","es","fr","de"):
+            fm = {"audience":"homeschooling","editorial_format":"guide","intent_key":"homeschool-practice-review","ref":"new-guide","date":"2026-12-26 10:00:00 +0200","keywords":["AI study app","review","homeschool","quiz"],"faq":[{"q":"How?"},{"q":"When?"}],"verified_sources":[{"url":TERMS,"checked_on":"2026-12-26","claim":"age"},{"url":self.help,"checked_on":"2026-12-26","claim":"trial"}]}
+            body = f"[previous](/"+lang+"/2026/12/old-guide/) [terms]("+TERMS+") [help]("+self.help+")"
+            self.posts[lang] = fm, body
+    def tearDown(self): self.tmp.cleanup()
+    def errors(self, verify=lambda u: True):
+        return validate(self.name,self.posts,self.root,verify,today="2026-12-26")
+    def test_valid(self):
+        self.assertEqual(self.errors(),[])
+    def test_dead_link(self):
+        self.assertTrue(any("not publicly verified" in e for e in self.errors(lambda u: u != self.help)))
+    def test_stale_source(self):
+        self.posts["ar"][0]["verified_sources"][0]["checked_on"]="2026-12-25"
+        self.assertTrue(any("today" in e for e in self.errors()))
+    def test_duplicate_intent(self):
+        for fm, _ in self.posts.values(): fm["intent_key"]="adult-study-guide"
+        self.assertTrue(any("already used" in e for e in self.errors()))
+    def test_missing_localized_link(self):
+        fm,b = self.posts["de"]; self.posts["de"]=fm,b.replace("/de/","/en/")
+        self.assertTrue(any("cross-language" in e for e in self.errors()))
+    def test_wrong_landing_locale(self):
+        fm,b=self.posts["ar"];self.posts["ar"]=fm,b+" [landing](https://www.learningclarity.ai/for/homeschooling/)"
+        self.assertTrue(any("wrong locale" in e for e in self.errors()))
+    def test_wrong_rotation(self):
+        for fm,_ in self.posts.values(): fm["audience"]="university"
+        self.assertTrue(any("next audience" in e for e in self.errors()))
+    def test_rendered_page_check(self):
+        url="https://blog.learningclarity.ai/en/2026/12/new-guide/"
+        expected={"en":url,"ar":url.replace("/en/","/ar/")}
+        fm={"title":"A guide","date":"2026-12-26","hero_image":{"src":"/assets/img/posts/new-cinematic.webp"},"faq":[{"q":"How?"}]}
+        schema=[{"@type":"BlogPosting","url":url,"headline":fm["title"],"dateModified":"2026-12-26"},{"@type":"FAQPage","mainEntity":[{}]}]
+        html=f'<h1>A guide</h1><link rel="canonical" href="{url}"><link rel="alternate" hreflang="en" href="{url}"><link rel="alternate" hreflang="ar" href="{expected["ar"]}"><script type="application/ld+json">{json.dumps(schema)}</script><img src="/assets/img/posts/new-cinematic.webp">'
+        self.assertEqual(check_page(html,url,fm,expected),[])
+        self.assertIn("hreflang",check_page(html.replace('hreflang="ar"','hreflang="fr"'),url,fm,expected))
+        self.assertIn("not rendered: /assets/img/posts/new-cinematic.webp",check_page(html.replace("<img","<div"),url,fm,expected))
+
+if __name__=="__main__": unittest.main()
