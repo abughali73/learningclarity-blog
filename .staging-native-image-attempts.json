@@ -120,6 +120,10 @@
     {
       "src": "/assets/img/posts/verify-ai-meeting-summaries-scene-3.webp",
       "status": "validated"
+    },
+    {
+      "src": "/assets/img/posts/verify-ai-meeting-summaries-scene-4.webp",
+      "status": "attempt_reserved"
     }
   ]
 }
