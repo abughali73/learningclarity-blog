@@ -37,7 +37,7 @@
   f.addEventListener("submit",async function(e){
     e.preventDefault(); if(!f.checkValidity()){ f.reportValidity();status.textContent=f.dataset.invalid;return; }
     button.disabled=true;status.textContent=f.dataset.sending;
-    const body={email:f.email.value,organization_name:f.organization_name.value,organization_type:f.organization_type.value,role:f.role.value,size_range:f.size_range.value,objective:f.objective.value,lang:f.dataset.lang,source:source(),adult_confirmed:f.adult_confirmed.checked,consent:f.consent.checked,hp:f.hp.value};
+    const field=function(name){return f.elements.namedItem(name);}; const body={email:field("email").value,organization_name:field("organization_name").value,organization_type:field("organization_type").value,role:field("role").value,size_range:field("size_range").value,objective:field("objective").value,lang:f.dataset.lang,source:source(),adult_confirmed:field("adult_confirmed").checked,consent:field("consent").checked,hp:field("hp").value};
     try {
       const res=await fetch(f.dataset.endpoint,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
       const d=await res.json().catch(function(){return{};});if(res.ok&&d.ok){status.textContent=f.dataset.success;f.reset();}
