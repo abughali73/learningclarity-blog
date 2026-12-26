@@ -1,5 +1,6 @@
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
 import { asLang, BLOG_URL, COPY, db, EMAIL_RE, json, LANG_HOME, sendMail, sha256Hex, verifyEmailHtml } from "../_shared/blog.ts";
+import { readSignupPreference } from "../_shared/newsletter-interest.ts";
 
 // POST {email, lang, hp, source} from the blog's subscribe form. Double opt-in: stores a pending
 // subscriber and emails a confirmation link (blog-verify). The answer is the same whether or not the
@@ -18,6 +19,7 @@ Deno.serve(async (req: Request) => {
     const text = await req.text();
     if (text.length > 2000) return json(req, { ok: false, error: "invalid" }, 400);
     body = JSON.parse(text);
+    if (!body || typeof body !== "object" || Array.isArray(body)) throw new Error("shape");
   } catch {
     return json(req, { ok: false, error: "invalid" }, 400);
   }
@@ -27,6 +29,8 @@ Deno.serve(async (req: Request) => {
 
   const email = String(body.email ?? "").trim().toLowerCase();
   if (!EMAIL_RE.test(email) || email.length > 254) return json(req, { ok: false, error: "email" }, 400);
+  const preference = readSignupPreference(body);
+  if (!preference.ok) return json(req, { ok: false, error: "preference" }, 400);
   const lang = asLang(body.lang);
   const source = String(body.source ?? "").slice(0, 300) || null;
 
@@ -59,15 +63,19 @@ Deno.serve(async (req: Request) => {
   const row = {
     email, lang, status: "pending", verify_token: token, verify_sent_at: new Date().toISOString(),
     signup_source: source, signup_ip_hash: ipHash, updated_at: new Date().toISOString(),
-    unsubscribed_at: null,
+    unsubscribed_at: null, interest: preference.interest,
+    preferences_token: crypto.randomUUID(),
   };
-  const { error: writeErr } = existing
-    ? await supabase.from("blog_subscribers").update(row).eq("id", existing.id)
-    : await supabase.from("blog_subscribers").insert(row);
+  const { data: written, error: writeErr } = existing
+    ? await supabase.from("blog_subscribers").update(row).eq("id", existing.id).neq("status", "active").select("id").maybeSingle()
+    : await supabase.from("blog_subscribers").insert(row).select("id").maybeSingle();
   if (writeErr) {
     console.error("blog-subscribe write:", writeErr.message);
     return json(req, { ok: false, error: "server" }, 500);
   }
+
+  // A concurrent confirmation may already have made the row active. Do not overwrite or send again.
+  if (!written) return json(req, { ok: true });
 
   // The link opens the blog page, which confirms only on a click (see blog-verify): link scanners can't confirm.
   const verifyUrl = `${BLOG_URL}${LANG_HOME[lang]}subscribed/?t=${token}`;
@@ -80,7 +88,7 @@ Deno.serve(async (req: Request) => {
   if (err) {
     console.error("blog-subscribe mail:", err);
     // Let the visitor try again straight away.
-    await supabase.from("blog_subscribers").update({ verify_sent_at: null }).eq("email", email);
+    await supabase.from("blog_subscribers").update({ verify_sent_at: null }).eq("email", email).eq("status", "pending").eq("verify_token", token);
     return json(req, { ok: false, error: "mail" }, 502);
   }
   return json(req, { ok: true });

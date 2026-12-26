@@ -1,0 +1,4 @@
+{%- assign n = site.data.newsletter_i18n[include.lang] -%}
+<option value="">{{ n.all | escape }}</option>
+{%- assign topics = "homeschooling,high-school,career-advancement,parents,private-tutors,workplace-ai,university,adult-professionals" | split: "," -%}
+{%- for topic in topics -%}<option value="{{ topic }}">{{ n[topic] | escape }}</option>{%- endfor -%}

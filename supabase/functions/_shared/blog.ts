@@ -175,7 +175,7 @@ export const COPY: Record<Lang, Copy> = {
     rtl: false,
     verifySubject: "Confirm your subscription to the Learning Clarity Blog",
     verifyHeading: "One click to confirm",
-    verifyIntro: "Thanks for subscribing to the Learning Clarity Blog. Please confirm your email address, and we'll let you know whenever a new post is published.",
+    verifyIntro: "Thanks for subscribing to the Learning Clarity Blog. Please confirm your email address, and we'll let you know when new posts match your selected topic, or about all new posts if you chose all.",
     verifyButton: "Confirm my subscription",
     verifyIgnore: "Didn't ask for this? Just ignore this email and you won't be subscribed.",
     newPostEyebrow: "New on the Learning Clarity Blog",
@@ -189,7 +189,7 @@ export const COPY: Record<Lang, Copy> = {
     rtl: true,
     verifySubject: "أكِّد اشتراكك في مدونة Learning Clarity",
     verifyHeading: "نقرة واحدة للتأكيد",
-    verifyIntro: "شكرًا لاشتراكك في مدونة Learning Clarity. يُرجى تأكيد بريدك الإلكتروني، وسنُعلمك كلما نُشر مقال جديد.",
+    verifyIntro: "شكرًا لاشتراكك في مدونة Learning Clarity. يُرجى تأكيد بريدك الإلكتروني، وسنُعلمك بالمقالات الجديدة في الموضوع الذي اخترته، أو بجميع المقالات الجديدة إذا اخترت الكل.",
     verifyButton: "تأكيد اشتراكي",
     verifyIgnore: "لم تطلب ذلك؟ تجاهل هذه الرسالة ولن يتم اشتراكك.",
     newPostEyebrow: "جديد في مدونة Learning Clarity",
@@ -203,7 +203,7 @@ export const COPY: Record<Lang, Copy> = {
     rtl: false,
     verifySubject: "Confirma tu suscripción al blog de Learning Clarity",
     verifyHeading: "Un clic para confirmar",
-    verifyIntro: "Gracias por suscribirte al blog de Learning Clarity. Confirma tu dirección de correo y te avisaremos cada vez que publiquemos un artículo nuevo.",
+    verifyIntro: "Gracias por suscribirte al blog de Learning Clarity. Confirma tu dirección de correo y te avisaremos de los nuevos artículos de tu tema elegido, o de todos si elegiste todos los temas.",
     verifyButton: "Confirmar mi suscripción",
     verifyIgnore: "¿No lo has pedido tú? Ignora este correo y no quedarás suscrito.",
     newPostEyebrow: "Nuevo en el blog de Learning Clarity",
@@ -217,7 +217,7 @@ export const COPY: Record<Lang, Copy> = {
     rtl: false,
     verifySubject: "Confirmez votre abonnement au blog Learning Clarity",
     verifyHeading: "Un clic pour confirmer",
-    verifyIntro: "Merci de vous être abonné au blog Learning Clarity. Confirmez votre adresse e-mail et nous vous préviendrons à chaque nouvel article.",
+    verifyIntro: "Merci de vous être abonné au blog Learning Clarity. Confirmez votre adresse e-mail et nous vous préviendrons des nouveaux articles de votre thème choisi, ou de tous si vous avez choisi tous les thèmes.",
     verifyButton: "Confirmer mon abonnement",
     verifyIgnore: "Vous n'avez rien demandé ? Ignorez simplement cet e-mail : vous ne serez pas abonné.",
     newPostEyebrow: "Nouveau sur le blog Learning Clarity",
@@ -231,7 +231,7 @@ export const COPY: Record<Lang, Copy> = {
     rtl: false,
     verifySubject: "Bitte bestätigen Sie Ihr Abonnement des Learning Clarity Blogs",
     verifyHeading: "Ein Klick zur Bestätigung",
-    verifyIntro: "Vielen Dank, dass Sie den Learning Clarity Blog abonniert haben. Bitte bestätigen Sie Ihre E-Mail-Adresse, dann informieren wir Sie über jeden neuen Beitrag.",
+    verifyIntro: "Vielen Dank, dass Sie den Learning Clarity Blog abonniert haben. Bitte bestätigen Sie Ihre E-Mail-Adresse, dann informieren wir Sie über neue Beiträge zu Ihrem gewählten Thema oder über alle neuen Beiträge, wenn Sie alle gewählt haben.",
     verifyButton: "Abonnement bestätigen",
     verifyIgnore: "Sie haben das nicht angefordert? Dann ignorieren Sie diese E-Mail einfach, und Sie werden nicht angemeldet.",
     newPostEyebrow: "Neu im Learning Clarity Blog",
@@ -281,7 +281,7 @@ export function verifyEmailHtml(lang: Lang, verifyUrl: string): string {
 
 export interface PostInfo { url: string; title: string; description: string; image: string | null; eyebrow?: string }
 
-export function newPostEmailHtml(lang: Lang, post: PostInfo, unsubscribeUrl: string): string {
+export function newPostEmailHtml(lang: Lang, post: PostInfo, unsubscribeUrl: string, preferencesLink?: string): string {
   const c = COPY[lang];
   const align = c.rtl ? "right" : "left";
   const img = post.image
@@ -297,9 +297,16 @@ export function newPostEmailHtml(lang: Lang, post: PostInfo, unsubscribeUrl: str
 </td></tr>`;
   const footer = `<p style="margin:0 0 12px;font-size:11px;line-height:1.5;color:#94a3b8;">${esc(c.whyReceiving)}</p>
 <a href="${esc(unsubscribeUrl)}" style="display:inline-block;border:1px solid #cbd5e1;color:#475569;font-size:12px;font-weight:700;text-decoration:none;padding:7px 18px;border-radius:6px;">${esc(c.unsubscribe)}</a>`;
-  return shell(lang, inner, footer);
+  const labels: Record<Lang, string> = { en: "Manage topics", ar: "إدارة الموضوعات", es: "Gestionar temas", fr: "Gérer les thèmes", de: "Themen verwalten" };
+  const manage = preferencesLink ? ` <a href="${esc(preferencesLink)}" style="display:inline-block;border:1px solid #cbd5e1;color:#475569;font-size:12px;font-weight:700;text-decoration:none;padding:7px 18px;border-radius:6px;">${esc(labels[lang])}</a>` : "";
+  return shell(lang, inner, footer + manage);
 }
 
 export function unsubscribeUrl(lang: Lang, token: string): string {
   return `${BLOG_URL}${LANG_HOME[lang]}unsubscribe/?t=${token}`;
+}
+
+/** A dedicated opaque preference link: fragment is not sent to the web host. */
+export function preferencesUrl(lang: Lang, token: string): string {
+  return `${BLOG_URL}${LANG_HOME[lang]}preferences/#t=${encodeURIComponent(token)}`;
 }

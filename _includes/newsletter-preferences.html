@@ -1,0 +1,54 @@
+{%- assign lang = page.lang -%}{%- assign n = site.data.newsletter_i18n[lang] -%}
+<!doctype html>
+<html lang="{{ lang }}" dir="{% if lang == 'ar' %}rtl{% else %}ltr{% endif %}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<title>{{ n.preferences_title | escape }} | Learning Clarity</title>
+<link rel="stylesheet" href="{{ '/assets/css/newsletter.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body>
+<main class="newsletter-preferences" data-endpoint="{{ site.subscribe.endpoint }}/blog-preferences"
+ data-invalid="{{ n.invalid | escape }}" data-failed="{{ n.failed | escape }}" data-saved="{{ n.saved | escape }}" data-loading="{{ n.loading | escape }}">
+<h1>{{ n.preferences_title | escape }}</h1>
+<p>{{ n.preferences_text | escape }}</p>
+<button id="pref-load" type="button">{{ n.load | escape }}</button>
+<form id="pref-form" hidden>
+<label for="pref-interest">{{ n.topic | escape }}</label>
+<select id="pref-interest" name="interest">{% include newsletter-interest-options.html lang=lang %}</select>
+<button type="submit">{{ n.save | escape }}</button>
+</form>
+<p id="pref-status" role="status" aria-live="polite"></p>
+<a href="{% if lang == 'en' %}/{% else %}/{{ lang }}/{% endif %}">{{ n.home | escape }}</a>
+</main>
+<script>
+(function () {
+  var root = document.querySelector(".newsletter-preferences"), load = document.getElementById("pref-load"), form = document.getElementById("pref-form"), status = document.getElementById("pref-status");
+  var token = new URLSearchParams(location.hash.slice(1)).get("t") || "";
+  // Neither the host nor third parties receive the fragment; remove it before requests.
+  if (location.hash) history.replaceState(null, "", location.pathname);
+  if (!/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(token)) { load.disabled = true; status.textContent = root.dataset.invalid; return; }
+  async function request(action, interest) {
+    const body = { action: action, token: token };
+    if (action === "save") body.interest = interest;
+    const res = await fetch(root.dataset.endpoint, { method: "POST", headers: {"Content-Type":"application/json"}, body: JSON.stringify(body), referrerPolicy: "no-referrer", cache: "no-store" });
+    const result = await res.json().catch(function () { return {}; });
+    if (!res.ok || !result.ok) throw new Error(res.status === 404 || res.status === 400 ? "invalid" : "failed");
+    return result;
+  }
+  load.addEventListener("click", async function () {
+    load.disabled = true; status.textContent = root.dataset.loading;
+    try { const data = await request("read"); form.interest.value = data.interest || ""; form.hidden = false; load.hidden = true; status.textContent = ""; }
+    catch (e) { status.textContent = e.message === "invalid" ? root.dataset.invalid : root.dataset.failed; }
+    finally { load.disabled = false; }
+  });
+  form.addEventListener("submit", async function (e) {
+    e.preventDefault(); const button = form.querySelector("button"); button.disabled = true; status.textContent = root.dataset.loading;
+    try { await request("save", form.interest.value); status.textContent = root.dataset.saved; }
+    catch (e) { status.textContent = e.message === "invalid" ? root.dataset.invalid : root.dataset.failed; }
+    finally { button.disabled = false; }
+  });
+})();
+</script>
+</body>
+</html>

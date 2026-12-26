@@ -8,20 +8,20 @@ permalink: /fr/privacy/
 
 # Politique de confidentialité du blog Learning Clarity
 
-**Date d'entrée en vigueur :** 4 novembre 2026
+**Date d'entrée en vigueur :** 26 décembre 2026
 
 Cette politique s'applique uniquement au blog Learning Clarity, à l'adresse blog.learningclarity.ai. L'application et le site web LearningClarity ont leur [propre politique de confidentialité](https://www.learningclarity.ai/privacypolicy/).
 
 ## En bref
 
-- La seule donnée personnelle que le blog collecte est **votre adresse e-mail**, et uniquement si vous choisissez de vous abonner.
+- Si vous choisissez de vous abonner, nous collectons **votre adresse e-mail**, votre langue et votre thème facultatif.
 - Nous la conservons **en toute sécurité** et la traitons de manière **strictement confidentielle**.
 - Nous ne **vendons, louons ni partageons jamais** votre adresse e-mail avec un tiers.
 - Vous pouvez **vous désabonner à tout moment** en un clic.
 
 ## Ce que nous collectons
 
-Lorsque vous vous abonnez aux nouveaux articles, nous collectons votre adresse e-mail et la langue dans laquelle vous vous êtes abonné. Nous ne vous demandons ni votre nom ni aucune autre information, et vous n'avez pas besoin de compte pour lire le blog.
+Lorsque vous vous abonnez aux nouveaux articles, nous collectons votre adresse e-mail, la langue de votre abonnement et votre thème facultatif. Les nouveaux abonnés confirment avoir au moins 15 ans et, s’ils ont entre 15 et 17 ans, avoir l’autorisation d’un parent ou tuteur légal ; nous ne collectons ni nom ni date de naissance, et vous n'avez pas besoin de compte pour lire le blog.
 
 Pour bloquer les inscriptions automatiques indésirables, le formulaire conserve également un court code obtenu en brouillant votre adresse réseau. Ce code est irréversible : il ne permet pas de retrouver votre adresse et il change chaque jour.
 
@@ -30,9 +30,13 @@ Pour bloquer les inscriptions automatiques indésirables, le formulaire conserve
 Nous l'utilisons pour deux choses seulement :
 
 1. Vous envoyer un e-mail vous demandant de confirmer votre abonnement.
-2. Vous prévenir lorsqu'un nouvel article est publié sur le blog, dans votre langue.
+2. Vous prévenir des nouveaux articles dans votre langue correspondant au thème choisi, ou de tous les thèmes si vous avez choisi tous les sujets.
 
 Nous ne l'utilisons pour rien d'autre : ni autre marketing, ni profilage, ni revente.
+
+## Demandes d’organisations
+
+Si vous demandez un échange concernant Learning Clarity pour votre organisation, nous collectons votre e-mail professionnel, le nom et le type de l’organisation, votre fonction, le nombre approximatif d’apprenants, l’objectif, la langue, votre confirmation expresse de majorité et de consentement au contact, ainsi qu’une catégorie générale de provenance si disponible. Nous utilisons ces données uniquement pour examiner votre demande et y répondre. Aucun compte ni abonnement à la newsletter n’est créé automatiquement. Nous conservons un pseudonyme quotidien de l’adresse réseau pour limiter les abus, sans conserver l’adresse brute. Le formulaire ne vérifie pas automatiquement l’e-mail ; notre équipe examine les demandes avant de les qualifier. Vous pouvez demander la suppression de votre demande via le contact de confidentialité ci-dessous.
 
 ## Comment nous la protégeons
 
@@ -44,7 +48,7 @@ Nous traitons votre adresse e-mail de manière strictement confidentielle et ne 
 
 ## Vous désabonner et supprimer vos données
 
-Chaque e-mail que nous envoyons contient un bouton **Se désabonner**. Dès que vous vous désabonnez, nous cessons de vous écrire. Nous conservons une brève trace de votre désabonnement, ainsi que les commentaires que vous avez choisi de nous laisser, afin de ne jamais vous recontacter par erreur. Si vous souhaitez que votre adresse soit entièrement supprimée, écrivez-nous à l'adresse ci-dessous et nous la supprimerons.
+Chaque e-mail annonçant un nouvel article contient un bouton **Se désabonner** et un lien sécurisé de gestion des thèmes, sans afficher votre adresse e-mail sur la page. Dès que vous vous désabonnez, nous cessons de vous écrire. Nous conservons une brève trace de votre désabonnement, ainsi que les commentaires que vous avez choisi de nous laisser, afin de ne jamais vous recontacter par erreur. Si vous souhaitez que votre adresse soit entièrement supprimée, écrivez-nous à l'adresse ci-dessous et nous la supprimerons.
 
 ## Publicité et cookies
 
