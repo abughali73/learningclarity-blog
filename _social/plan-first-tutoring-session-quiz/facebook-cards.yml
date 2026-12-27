@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "A first tutoring session. Where do you even start?"
+    points: ["\"Ratios\" is too broad a goal", "A long test tells you too little", "A score hides the reasoning"]
+    alt: "A tutor arranging blank cards and a notebook on a bright desk, with the words: A first tutoring session. Where do you even start?"
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "A short quiz that shows how the learner thinks."
+    points: ["Quiz Mode: pick subtopics and types", "\"I don't know\" instead of guessing", "Explain Mode: another example"]
+    alt: "A teenager writing in a notebook while a tutor sits opposite and listens, with the words: A short quiz that shows how the learner thinks."
+  - art: scene-4
+    kicker: "What you get"
+    headline: "One real gap found, one clear next step agreed."
+    points: ["A follow-up that fits one learner", "You keep the teaching judgement", "A free first week to try it"]
+    alt: "A teenager practising alone at a sunny desk while the tutor listens from a distance, with the words: One real gap found, one clear next step agreed."
