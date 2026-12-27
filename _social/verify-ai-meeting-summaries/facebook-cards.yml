@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "The AI meeting summary reads well. Is it right?"
+    points: ["\"Discussed\" quietly becomes \"confirmed\"", "Deadlines appear that nobody agreed", "Owners get the wrong task"]
+    alt: "A young woman sorting practice meeting notes into piles beside a closed notebook, with the words: The AI meeting summary reads well. Is it right?"
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Learn to tell a decision from a suggestion."
+    points: ["Describe a topic, get it structured", "Explain Mode: lessons with checks", "Quiz Mode: practise, ask why"]
+    alt: "A young woman pausing with a pen as she reflects on a lesson at a study table, with the words: Learn to tell a decision from a suggestion."
+  - art: scene-3
+    kicker: "What you get"
+    headline: "Check every claim before you share the draft."
+    points: ["A simple claim, evidence, fix habit", "Practice on invented notes only", "A free first week to try it"]
+    alt: "A young woman comparing two paper sheets side by side, pointing at a line with a pen, with the words: Check every claim before you share the draft."
