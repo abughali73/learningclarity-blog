@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Your teen says the practice quiz went badly. Now what?"
+    points: ["Asking for the score can shut them down", "A low mark is not a verdict", "Advice lands better after a pause"]
+    alt: "A mother setting down two cups beside her teenager at a bright kitchen table, with the words: Your teen says the practice quiz went badly. Now what?"
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Find the one idea that is missing, then practise it."
+    points: ["Quiz Mode: review answers to revisit", "Explain Mode: clarify the concept", "The learner owns the revision"]
+    alt: "A teenager revising on her own at a sunny desk beside an open notebook, with the words: Find the one idea that is missing, then practise it."
+  - art: scene-4
+    kicker: "What you get"
+    headline: "Calm support that respects their independence."
+    points: ["One clear next step, not a lecture", "A check-in your teen agrees to", "A free first week to try it"]
+    alt: "A teenager and her mother sharing tea at a kitchen table in the evening, with the words: Calm support that respects their independence."
