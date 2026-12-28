@@ -312,3 +312,58 @@ ideas:
     takeaway: "Explanations pitched at each learner's age let a parent and a young child learn one idea side by side."
     cta: "Type your child's latest big question as a topic on both your accounts and compare what you each learned."
     blog_ref: 2026-12-21-explain-gravity-to-a-child
+
+  # ---------- added 28 Dec 2026 (fewer than 5 unused ideas) ----------
+  - id: yp-status-update-before-promotion
+    audience: young-professional
+    angle: "Preparing for more responsibility: learn the reporting skill a manager relies on before the new title arrives."
+    hook: "Your first weekly status update as a team lead is due Friday, and nobody ever taught you what a manager needs from one."
+    capabilities: [describe-topic, explain-mode, quiz-mode, revise]
+    takeaway: "Describe the skill gap, learn the distinctions page by page with a fictional brief, check yourself with a quiz, then write the real update yourself."
+    cta: "Describe one work skill your next role will expect of you and study its first subtopic this week."
+    blog_ref: 2026-12-26-learn-project-status-updates
+
+  - id: yp-say-it-out-loud-interview
+    audience: young-professional
+    angle: "Knowing your work is not the same as explaining it: rehearse out loud before an interview or a first presentation."
+    hook: "You know your project inside out. Then the interviewer says \"Talk me through it\" and the first sentence will not come."
+    capabilities: [talk-to-this, explain-mode, quiz-mode]
+    takeaway: "A live voice tutor that always replies aloud lets you practise saying it, not just knowing it, on the web, iPhone or Android."
+    cta: "Open Talk to This on the topic you will be asked about and explain it aloud three times before the day."
+    blog_ref: 2026-12-09-graduate-interview-practice-out-loud
+
+  - id: sp-check-the-ai-summary
+    audience: seasoned-professional
+    angle: "Experienced professionals adopting AI tools: the new skill is checking the output, not producing it."
+    hook: "The AI summary of the meeting looked perfect. It also gave the action to the wrong person and moved the deadline by a week."
+    capabilities: [describe-topic, explain-mode, quiz-mode]
+    takeaway: "Practise verification on fictional material first, then follow your employer's policy before using real work material in any AI tool."
+    cta: "Study one short topic on checking AI output with an invented example before your next team meeting."
+    blog_ref: 2026-12-26-verify-ai-meeting-summaries
+
+  - id: sp-new-rules-in-your-field
+    audience: seasoned-professional
+    angle: "Your field's rules changed: study the official text itself, in its own structure, instead of a summary of a summary."
+    hook: "Twenty years in the field, and a new 300-page guidance document lands with a note: \"Effective next quarter.\""
+    capabilities: [upload-material, explain-mode, quiz-mode, revise]
+    takeaway: "Uploading the document builds lessons that follow its own headings, and a quiz with Revise shows which sections have not sunk in."
+    cta: "Upload the one document your work now depends on and take a short quiz on its first section."
+    blog_ref: 2026-11-25-how-to-study-law-course-reader
+
+  - id: pa-after-a-bad-quiz
+    audience: parent
+    angle: "A disappointing practice quiz is information, not a verdict: one calm conversation and one next step."
+    hook: "The practice quiz came back at 48%, and your teenager has gone quiet. What you say in the next five minutes matters more than the score."
+    capabilities: [quiz-mode, revise, progress, supervision]
+    takeaway: "Mastery per subtopic and Revise turn a low score into one concept to revisit, chosen by the learner, not the parent."
+    cta: "Ask your teenager which one subtopic they want to revise first, and let them set the time to check in."
+    blog_ref: 2026-12-26-help-teen-after-practice-quiz
+
+  - id: pa-two-learners-one-budget
+    audience: parent
+    angle: "Supporting two older children on one budget: real plan prices, the free first week and one report for each."
+    hook: "Two teenagers, two subjects, one family budget, and the weekly tutoring bill that no longer fits."
+    capabilities: [subscription, supervision, explain-mode, quiz-mode]
+    takeaway: "Each eligible learner gets their own account, plan and progress, and a Supervision report shows a parent where each one is stuck."
+    cta: "Start the free first week on each eligible child's account with your permission, and set one report for each."
+    blog_ref: 2026-12-24-affordable-tutoring-alternative-two-kids
