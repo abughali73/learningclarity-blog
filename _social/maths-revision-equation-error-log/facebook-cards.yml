@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Wrong answer again. But where did it actually go wrong?"
+    points: ["Copying the model answer teaches little", "\"Bad at algebra\" is not a plan", "Often one early line breaks it all"]
+    alt: "A student pausing over blurred handwritten equations at a bright desk, with the words: Wrong answer again. But where did it actually go wrong?"
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Study the one rule you missed, then practise it."
+    points: ["Explain Mode: the idea, page by page", "Quiz Mode: ask why an answer is wrong", "Check every answer in your own working"]
+    alt: "A student reading a short explanation on a laptop, then working on paper, with the words: Study the one rule you missed, then practise it."
+  - art: scene-4
+    kicker: "What you get"
+    headline: "A fresh equation, solved and checked on your own."
+    points: ["An error log with clear next steps", "Proof that the correction stuck", "A free first week to try it"]
+    alt: "A student closing his notebook after finishing a new equation in warm evening light, with the words: A fresh equation, solved and checked on your own."
