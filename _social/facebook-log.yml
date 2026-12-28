@@ -57,3 +57,4 @@
 - {date: 2026-12-26, slot: evening, ref: open-book-university-exam, en: 6b300ba39150bd720acf81f5, ar: 6b300bb99150bd720acf8a9a}
 - {date: 2026-12-27, slot: morning, ref: verify-ai-meeting-summaries, en: 6b30eca6cd21efd262829107, ar: 6b30ecbf099bea9d03f7ecb6}
 - {date: 2026-12-27, slot: evening, ref: plan-first-tutoring-session-quiz, en: 6b315d59ff2c8162da80036a, ar: 6b315d6f65381f754b51b279}
+- {date: 2026-12-28, slot: morning, ref: help-teen-after-practice-quiz, en: 6b323e3071989f398814485e, ar: 6b323e471ba997d51641f8a3}
