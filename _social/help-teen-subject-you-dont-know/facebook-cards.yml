@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "\"How's school?\" \"Fine.\" But you never studied that subject."
+    points: ["You can't judge the homework yourself", "\"Fine\" doesn't say what is hard", "A test is coming up soon"]
+    alt: "A father asking a question across the dinner table while his teenage daughter looks down at her plate, with the words: \"How's school?\" \"Fine.\" But you never studied that subject."
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "Your teen invites you, and the report shows the weak spots."
+    points: ["Supervision starts with their invitation", "Read-only: topics, quizzes, progress", "Reports in your own app language"]
+    alt: "A father reading an email on his phone in his truck at dawn, with the words: Your teen invites you, and the report shows the weak spots."
+  - art: hero
+    kicker: "What you get"
+    headline: "One precise question at dinner, not a lecture."
+    points: ["Ask about the exact weak spot", "Practice goes to the learner", "The specific question goes to the teacher"]
+    alt: "A teenage girl explaining something in her notebook to her smiling father at the dinner table, with the words: One precise question at dinner, not a lecture."
