@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "A full homeschool week. But what did your teen actually learn?"
+    points: ["A checklist shows time, not understanding", "\"Did science\" tells you very little", "Piles of notes are hard to review"]
+    alt: "A teenage girl opening a blank notebook at a home desk beside a small balance scale, with the words: A full homeschool week. But what did your teen actually learn?"
+  - art: scene-3
+    kicker: "How LearningClarity helps"
+    headline: "One clear goal, focused study and an honest self-check."
+    points: ["Describe a narrow topic to study", "Quiz Mode: practise and ask why", "Progress shows topics and quiz history"]
+    alt: "A teenage girl at her laptop pausing to write one correction in her paper notebook, with the words: One clear goal, focused study and an honest self-check."
+  - art: scene-4
+    kicker: "What you get"
+    headline: "A one-page weekly record and a clear next step."
+    points: ["Dated work that shows the reasoning", "One open question to work on next", "A free first week to try it"]
+    alt: "A teenage girl and her mother reviewing notebook pages and a portfolio folder over tea, with the words: A one-page weekly record and a clear next step."
