@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "Two teens, two levels, and a blank week every Sunday night"
+    points: ["One needs exam-level biology", "The other needs algebra basics", "Curriculum packs give pages, not a week"]
+    alt: "A mother alone at night between two open notebooks and a stack of printouts, with the words: Two teens, two levels, and a blank week every Sunday night"
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "One learning plan per teen, built from what each one studies"
+    points: ["Upload a syllabus or notes, or describe it", "Courses follow the material's own headings", "It can suggest the best order to study"]
+    alt: "A teenage girl photographing her biology notes with her phone at her desk, with the words: One learning plan per teen, built from what each one studies"
+  - art: scene-4
+    kicker: "What you get"
+    headline: "Evenings back for the teaching only you can do"
+    points: ["\"I don't know\" shows a real gap", "Mastery shows what needs another look", "A free first week to try it"]
+    alt: "A mother and her two daughters examining pond water under a microscope at the kitchen table, with the words: Evenings back for the teaching only you can do"
