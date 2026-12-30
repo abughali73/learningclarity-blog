@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "A new job abroad in four weeks, in a language you barely speak"
+    points: ["Phrasebooks teach you to order a croissant", "The job needs fast, spoken answers"]
+    alt: "A young chef on the back step of a restaurant at night, looking at his phone in surprise, with the words: A new job abroad in four weeks, in a language you barely speak"
+  - art: hero
+    kicker: "How LearningClarity helps"
+    headline: "Describe the job's language, then practise it out loud"
+    points: ["Set French as the learning language", "Short spoken calls with Talk to This", "Speak, or type when you freeze"]
+    alt: "A young chef chopping herbs at home and speaking out loud with earbuds in, with the words: Describe the job's language, then practise it out loud"
+  - art: scene-6
+    kicker: "What you get"
+    headline: "Words that come out on time, when the job needs them"
+    points: ["Transcripts show the words you avoid", "Practise them first in the next call", "A free first week to start"]
+    alt: "A chef at the pass of a busy bistro kitchen answering the sous-chef with a confident smile, with the words: Words that come out on time, when the job needs them"
