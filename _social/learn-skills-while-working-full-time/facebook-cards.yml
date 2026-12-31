@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "A new skill to learn, a full-time job, and six weeks"
+    points: ["Forty open tabs, nothing sticks", "A long video you never finish", "One bad week and the plan falls apart"]
+    alt: "A young support agent reading a notice on an office cork board, with the words: A new skill to learn, a full-time job, and six weeks"
+  - art: scene-4
+    kicker: "How LearningClarity helps"
+    headline: "Fifteen minutes a day, starting with yesterday's mistakes"
+    points: ["Describe the skill, get a roadmap", "Press I don't know instead of guessing", "Revise what you missed before new pages"]
+    alt: "A young woman back at her desk on a rainy morning with a mug and a laptop, with the words: Fifteen minutes a day, starting with yesterday's mistakes"
+  - art: scene-5
+    kicker: "What you get"
+    headline: "Knowledge that stays, even after a busy week"
+    points: ["Missed questions come back in Review", "Strong areas and weak areas at a glance", "A free first week to start"]
+    alt: "A young woman explaining her method with open hands in a small glass-walled meeting room, with the words: Knowledge that stays, even after a busy week"
