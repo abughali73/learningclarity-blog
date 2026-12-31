@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "You track every task. Then you have to explain it in a meeting."
+    points: ["Updates that list activity, not progress", "Risks hidden behind polite wording", "A manager left with nothing to decide"]
+    alt: "A young analyst reading a paper project brief at her desk in the morning, with the words: You track every task. Then you have to explain it in a meeting."
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Learn the difference between a risk and an issue first"
+    points: ["Describe the skill in your own words", "Lessons written for your level", "Short quizzes with open-ended questions"]
+    alt: "A young analyst learning at a laptop and sketching in her notebook, with the words: Learn the difference between a risk and an issue first"
+  - art: scene-4
+    kicker: "What you get"
+    headline: "Updates that say what changed, who acts next and what to decide"
+    points: ["Practise on invented examples first", "See what needs review after each quiz", "A free first week to start"]
+    alt: "A young analyst rehearsing an explanation before a meeting in warm afternoon light, with the words: Updates that say what changed, who acts next and what to decide"
