@@ -64,3 +64,4 @@
 - {date: 2026-12-30, slot: morning, ref: homeschool-curriculum-two-teens, en: 6b34e134816c717eb798e2ec, ar: 6b34e14a929979eff7bba4bb}
 - {date: 2026-12-30, slot: evening, ref: learn-french-for-work-chef, en: 6b355193066df54c82a71038, ar: 6b3551a8bb0f54f22d736a81}
 - {date: 2026-12-31, slot: morning, ref: learn-skills-while-working-full-time, en: 6b3632b52d966fc1e32150b9, ar: 6b3632cabb0f54f22dcf10a9}
+- {date: 2026-12-31, slot: evening, ref: learn-project-status-updates, en: 6b36a3361ce30ac4b7a0cdb9, ar: 6b36a349bb0f54f22d070765}
