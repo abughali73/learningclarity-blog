@@ -5,6 +5,7 @@
 {%- endcomment -%}
 {%- assign lang = include.lang | default: page.lang | default: site.lang -%}
 {%- assign t = site.data.i18n[lang] -%}
+{%- assign n = site.data.newsletter_i18n[lang] -%}
 {%- assign privacy_url = "/privacy/" -%}{%- for l in site.languages -%}{%- if l.code == lang -%}{%- assign privacy_url = l.home | append: "privacy/" -%}{%- endif -%}{%- endfor -%}
 {%- capture privacy_link -%}<a href="{{ privacy_url }}">{{ t.privacy }}</a>{%- endcapture -%}
 {%- if include.compact -%}
@@ -17,18 +18,23 @@
   <div class="subscribe-body">
     <h2 id="subscribe-title">{{ t.subscribe_title }}</h2>
 {%- endif %}
-    <p>{{ t.subscribe_text }}</p>
+    <p>{{ n.intro | escape }}</p>
     <form class="subscribe-form" data-endpoint="{{ site.subscribe.endpoint }}/blog-subscribe" data-lang="{{ lang }}"
           data-ok="{{ t.subscribe_ok | escape }}" data-err-email="{{ t.subscribe_err_email | escape }}"
           data-err-rate="{{ t.subscribe_err_rate | escape }}" data-err="{{ t.subscribe_err_generic | escape }}"
-          data-sending="{{ t.subscribe_sending | escape }}" novalidate>
+          data-sending="{{ t.subscribe_sending | escape }}" data-err-eligibility="{{ n.required | escape }}" data-subscribe-note="{{ n.subscribe_note | escape }}" novalidate>
       <label class="visually-hidden" for="subscribe-email">{{ t.subscribe_label }}</label>
       <input id="subscribe-email" type="email" name="email" required autocomplete="email" inputmode="email" maxlength="254" placeholder="{{ t.subscribe_placeholder }}" dir="ltr">
+      <div class="newsletter-options">
+        <label for="subscribe-interest">{{ n.topic | escape }}</label>
+        <select id="subscribe-interest" name="interest">{% include newsletter-interest-options.html lang=lang %}</select>
+      </div>
+      <label class="newsletter-eligibility"><input type="checkbox" name="eligible" required> <span>{{ n.eligible | escape }}</span></label>
       <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn" type="submit">{{ t.subscribe_button }}</button>
     </form>
     <p class="subscribe-status" role="status" aria-live="polite"></p>
-    <p class="subscribe-consent">{{ t.subscribe_consent | replace: "[privacy]", privacy_link }}</p>
+    <p class="subscribe-consent">{{ n.subscribe_note | escape }} {{ privacy_link }}</p>
   </div>
 </section>
 <script>
@@ -41,10 +47,11 @@
     e.preventDefault();
     var email = f.email.value.trim();
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { say(f.dataset.errEmail, false); f.email.focus(); return; }
+    if (!f.eligible.checked) { say(f.dataset.errEligibility, false); f.eligible.focus(); return; }
     btn.disabled = true; say(f.dataset.sending, true);
     fetch(f.dataset.endpoint, {
       method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ email: email, lang: f.dataset.lang, hp: f.website.value, source: location.pathname })
+      body: JSON.stringify({ email: email, lang: f.dataset.lang, hp: f.website.value, source: location.pathname, newsletter_version: 2, interest: f.interest.value, eligible: f.eligible.checked })
     }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (d) { return { s: r.status, d: d }; }); })
       .then(function (x) {
         if (x.d && x.d.ok) { say(f.dataset.ok, true); f.reset(); return; }

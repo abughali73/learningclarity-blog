@@ -1,0 +1,46 @@
+---
+layout: default
+---
+{%- assign gh = site.data.growth_hubs[page.audience_hub] -%}
+{%- assign gl = gh.locales[page.lang] -%}
+{%- assign gt = site.data.growth_i18n[page.lang] -%}
+{%- assign gposts = site.posts | where: "lang", page.lang -%}
+{%- assign lead = gposts | where: "ref", gh.featured | first -%}
+{%- assign topical = gposts | where: "audience", page.audience_hub -%}
+{%- assign already = "" | split: "" -%}
+<section class="hero growth-hub-intro">
+  <h1>{{ gl.title }}</h1>
+  <p>{{ gl.description }}</p>
+  <p>{{ gl.intro }}</p>
+</section>
+{% include growth-hub-links.html lang=page.lang %}
+{%- if lead %}
+<section class="growth-hub-featured">
+  <h2>{{ gt.featured }}</h2>
+  <ul class="search-results">{% include post-card.html post=lead i=0 %}</ul>
+  {%- if site.data.growth_resources[lead.ref].locales[page.lang] %}
+  <p><a class="btn btn-small" href="{{ lead.url }}#practice-resource">{{ gt.resource }}</a></p>
+  {%- endif %}
+</section>
+{%- assign already = already | push: lead.ref -%}
+{%- endif %}
+<section class="growth-hub-related">
+  <h2>{{ gt.more }}</h2>
+  <ul class="search-results">
+  {%- for p in topical -%}
+    {%- unless already contains p.ref -%}
+      {% include post-card.html post=p i=2 %}
+      {%- assign already = already | push: p.ref -%}
+    {%- endunless -%}
+  {%- endfor -%}
+  {%- for ref in gh.related -%}
+    {%- unless already contains ref -%}
+      {%- assign p = gposts | where: "ref", ref | first -%}
+      {%- if p -%}{% include post-card.html post=p i=2 %}{%- assign already = already | push: p.ref -%}{%- endif -%}
+    {%- endunless -%}
+  {%- endfor -%}
+  </ul>
+</section>
+{%- if page.audience_hub == 'homeschooling' or page.audience_hub == 'high-school' or page.audience_hub == 'parents' or page.audience_hub == 'private-tutors' %}
+<p class="growth-eligibility">{{ gt.eligibility }} <a href="{{ site.legal.terms }}">{{ gt.terms }}</a></p>
+{%- endif %}

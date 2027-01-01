@@ -1,0 +1,17 @@
+{%- assign gp_lang = page.lang | default: site.lang -%}
+{%- assign gp_t = site.data.growth_i18n[gp_lang] -%}
+{%- assign gp_home = "/" -%}{%- for gp_l in site.languages -%}{%- if gp_l.code == gp_lang -%}{%- assign gp_home = gp_l.home -%}{%- endif -%}{%- endfor -%}
+{%- capture gp_links -%}
+{%- for gp in site.data.growth_hubs -%}
+{%- assign gk = gp[0] -%}{%- assign gd = gp[1] -%}
+{%- if page.audience == gk or gd.featured == page.ref or gd.related contains page.ref -%}
+<li><a href="{{ gp_home | append: 'topics/' | append: gk | append: '/' }}">{{ gd.locales[gp_lang].label }}</a></li>
+{%- endif -%}
+{%- endfor -%}
+{%- endcapture -%}
+{%- if gp_links != "" %}
+<nav class="growth-hub-links growth-post-links" aria-label="{{ gp_t.hub_links | escape }}">
+  <h2>{{ gp_t.hub_links }}</h2>
+  <ul>{{ gp_links }}</ul>
+</nav>
+{%- endif %}

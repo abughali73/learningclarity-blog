@@ -1,0 +1,20 @@
+.newsletter-options, .newsletter-eligibility { flex: 1 1 100%; min-width: 0; }
+.newsletter-options label { display: block; font-weight: 600; font-size: .9rem; margin-bottom: 5px; }
+.newsletter-options select, .newsletter-preferences select { display: block; width: 100%; box-sizing: border-box; min-height: 44px; padding: 8px 12px; border: 1px solid #cbd5e1; border-radius: 12px; color: #1e293b; background: #fff; font: inherit; }
+.newsletter-eligibility { display: flex; align-items: flex-start; gap: 8px; font-size: .85rem; color: #334155; line-height: 1.45; }
+.newsletter-eligibility input { flex-shrink: 0; margin-top: 4px; }
+.newsletter-options select:focus-visible, .newsletter-eligibility input:focus-visible, .newsletter-preferences button:focus-visible { outline: 2px solid #1d3b8b; outline-offset: 2px; }
+.newsletter-preferences { max-width: 40rem; margin: 4rem auto; padding: 1.5rem; font: 1rem/1.6 system-ui, sans-serif; color: #1e293b; }
+.newsletter-preferences button { margin-block: 1rem; min-height: 44px; padding: 0 1.2rem; border: 0; border-radius: 12px; background: #1d3b8b; color: white; font: inherit; cursor: pointer; }
+.newsletter-preferences button:disabled { opacity: .6; cursor: default; }
+.newsletter-preferences a { color: #1d3b8b; }
+/* Keep the existing anti-spam input in the DOM, without off-screen overflow in RTL. */
+.subscribe-box, .institutional-form { position: relative; }
+.subscribe-form .hp, .institutional-form .hp { position: absolute; left: auto; inset-inline-start: 0; top: 0; width: 1px; height: 1px; opacity: 0; clip-path: inset(50%); overflow: hidden; pointer-events: none; }
+.institutional-form { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; margin-block: 1.5rem; }
+.institutional-form label { display: block; font-weight: 600; margin-bottom: .25rem; }
+.institutional-form input:not([type=checkbox]), .institutional-form select { box-sizing: border-box; width: 100%; min-height: 44px; padding: .65rem .75rem; border: 1px solid #cbd5e1; border-radius: 12px; font: inherit; color: #1e293b; background: #fff; }
+.institutional-form .full { grid-column: 1 / -1; }
+.institutional-form .newsletter-eligibility { font-weight: 400; }
+.institutional-form input:focus-visible, .institutional-form select:focus-visible { outline: 2px solid #1d3b8b; outline-offset: 2px; }
+@media (max-width: 600px) { .institutional-form { grid-template-columns: minmax(0,1fr); } }

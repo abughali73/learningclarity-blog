@@ -1,0 +1,39 @@
+{%- assign gr = site.data.growth_resources[page.ref] -%}
+{%- assign r = gr.locales[page.lang] -%}
+{%- assign rt = site.data.growth_i18n[page.lang] -%}
+{%- if r %}
+<section class="practice-resource" id="practice-resource" aria-labelledby="practice-resource-title">
+  <p class="growth-kicker">{{ rt.practice }}</p>
+  <h2 id="practice-resource-title">{{ r.title }}</h2>
+  <p>{{ r.intro }}</p>
+  <ol>{% for item in r.checklist %}<li>{{ item }}</li>{% endfor %}</ol>
+  <h3>{{ rt.example }}</h3>
+  <p>{{ r.example }}</p>
+  <h3>{{ rt.template }}</h3>
+  <div class="growth-template" id="growth-blank-template">{% assign fields = r.blank_prompt | split: ' | ' %}{% for field in fields %}<div>{{ field }}</div>{% endfor %}</div>
+  <p>{{ rt.ungated }}</p>
+  <div class="growth-resource-actions" hidden>
+    <button class="btn btn-small" type="button" id="growth-print">{{ rt.print }}</button>
+    <button class="btn btn-small growth-copy" type="button" id="growth-copy">{{ rt.copy }}</button>
+    <span id="growth-copy-status" role="status" aria-live="polite" data-success="{{ rt.copied | escape }}" data-failed="{{ rt.copy_failed | escape }}"></span>
+  </div>
+</section>
+<script>
+(function () {
+  var actions=document.querySelector('.growth-resource-actions');
+  if (!actions) return;
+  actions.hidden=false;
+  document.getElementById('growth-print').addEventListener('click', function () {
+    document.body.classList.add('print-practice-resource');
+    window.print();
+  });
+  window.addEventListener('afterprint', function () { document.body.classList.remove('print-practice-resource'); });
+  document.getElementById('growth-copy').addEventListener('click', function () {
+    var status=document.getElementById('growth-copy-status');
+    var template=document.getElementById('growth-blank-template').innerText;
+    if (!navigator.clipboard || !navigator.clipboard.writeText) { status.textContent=status.dataset.failed; return; }
+    navigator.clipboard.writeText(template).then(function(){status.textContent=status.dataset.success;},function(){status.textContent=status.dataset.failed;});
+  });
+})();
+</script>
+{%- endif %}
