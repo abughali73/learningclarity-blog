@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "You want a new career. Where do you even start?"
+    points: ["Too many courses, no clear order", "Long shifts, little free time", "Not sure what to learn first"]
+    alt: "A man sitting on a crate in a supermarket stockroom after a late shift, lost in thought, with the words: You want a new career. Where do you even start?"
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Write one goal. Get a full curriculum of courses."
+    points: ["Describe the goal in plain words", "Plan > Course > Topic > Subtopic", "A suggested order to study in"]
+    alt: "A man typing at his home desk in the evening by the light of a desk lamp, with the words: Write one goal. Get a full curriculum of courses."
+  - art: scene-4
+    kicker: "What you get"
+    headline: "Always know what comes next, even on a busy week"
+    points: ["Progress tracked at every level", "Exams on a topic or a whole course", "Certificates for qualifying results"]
+    alt: "A man smiling to himself on a rainy morning bus, with the words: Always know what comes next, even on a busy week"
