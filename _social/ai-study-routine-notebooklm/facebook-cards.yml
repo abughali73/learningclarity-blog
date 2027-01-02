@@ -1,0 +1,16 @@
+cards:
+  - art: hero
+    kicker: "The situation"
+    headline: "Notes ready, tea ready. So why is it hard to begin?"
+    points: ["Too many chapters to choose from", "Reading feels like studying", "No idea what to do next"]
+    alt: "A student at her desk at dusk with a lamp lit, notebook and textbook ready, with the words: Notes ready, tea ready. So why is it hard to begin?"
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Understand one idea, then test yourself honestly"
+    points: ["Explain Mode: one short section at a time", "Quiz Mode with an I don't know option", "Exam Mode when you want a wider check"]
+    alt: "A student on her bed at night pausing thoughtfully over a practice question, with the words: Understand one idea, then test yourself honestly"
+  - art: scene-4
+    kicker: "What you get"
+    headline: "A clear next step every time you sit down"
+    points: ["Mastery shown for every subtopic", "Gaps collected in your Review list", "Understand, practise, assess, improve"]
+    alt: "A student at her desk the next evening tapping her notebook as she picks one topic, with the words: A clear next step every time you sit down"
