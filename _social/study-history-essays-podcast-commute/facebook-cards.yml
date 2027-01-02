@@ -1,0 +1,16 @@
+cards:
+  - art: scene-1
+    kicker: "The situation"
+    headline: "An essay in two weeks, a job most evenings. When do you study?"
+    points: ["Free time is a 40-minute bus ride", "Dates you know but cannot argue with", "No energy left for long reading"]
+    alt: "A student at her classroom desk looking up as her teacher announces an essay, with the words: An essay in two weeks, a job most evenings. When do you study?"
+  - art: scene-2
+    kicker: "How LearningClarity helps"
+    headline: "Listen on the bus, connect the causes at home"
+    points: ["AI podcast: a host and an expert guest", "Saved episodes you can replay", "Explain Mode links ideas back together"]
+    alt: "A student on a morning bus listening with headphones and looking out of the window, with the words: Listen on the bus, connect the causes at home"
+  - art: scene-5
+    kicker: "What you get"
+    headline: "Commute time that turns into an argument of your own"
+    points: ["Honest quizzes with I don't know", "Know why an answer was wrong", "Your notes as a PDF to write from"]
+    alt: "A student handing her handwritten essay to her teacher with a proud smile, with the words: Commute time that turns into an argument of your own"
